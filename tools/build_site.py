@@ -472,6 +472,11 @@ SHELVES = [
      ["HB251", "HB252", "HB189", "HB242", "HB259", "HB260"]),
 ]
 
+# Unpublished (下架) SKUs stay in data but are skipped in curated shelves/collections.
+KIDS_HOME = [s for s in KIDS_HOME if s in BY_SKU]
+KIDS_ALL = [s for s in KIDS_ALL if s in BY_SKU]
+SHELVES = [t[:6] + ([x for x in t[6] if x in BY_SKU],) for t in SHELVES]
+
 def home():
     root = ""
     # Validate no duplicate SKUs across shelves and all exist with photos preferred
