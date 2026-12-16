@@ -49,11 +49,13 @@ SHIP_WM = "西马邮寄 RM15 任买（需填写邮寄资料）"
 SHIP_LINE = "自取（Sutera Mall）；Lalamove（联系客服安排，新山区运费自付）；西马邮寄 RM15 任买（需填写邮寄资料）。"
 
 e = lambda s: html.escape(str(s if s is not None else ""), quote=True)
-def rm(x): return "RM{:,.2f}".format(x)
+def rm(x):
+    x = float(x)
+    return "RM{:,.0f}".format(x) if x == int(x) else "RM{:,.2f}".format(x)
 
 # ---- 散装 / 整盒 pricing (fields written by tools/apply_loose_pricing.py) ----
 # sale_mode "dual":   N/1 with N>1 → 散装 loose_price /件 + 整盒 carton_price /盒
-# sale_mode "single": 1/1          → one unit, loose_price (= 箱价 × 1.40) /件
+# sale_mode "single": 1/1          → one unit, loose_price (= 箱价 × 1.30，进位到整数令吉) /件
 # sale_mode "carton": other packing → 整盒 only at carton_price; 散装件数待确认
 def mode(p): return p.get("sale_mode") or "carton"
 def carton(p): return p.get("carton_price", p["price"])
@@ -156,7 +158,7 @@ def footer(root, active=None):
 <p>👍 Facebook：<a href="{FB}" target="_blank" rel="noopener">{SHOP}</a></p>
 <p>🕒 营业时间：Facebook 主页显示 Always open，来取货前请先 WhatsApp 约时间。</p></address></div>
 <div><h3>产品分类</h3><p class="cats">{cats}</p><p><a href="{root}about.html">关于我们 · 下单方式</a></p></div>
-<p class="legal">温馨提示：燃放烟花请遵守当地法律法规及燃放时间、地点规定；购买前请自行确认所选产品在您所在地区允许使用。整盒按价目表箱价；散装卖价 = 箱价 ÷ 一盒件数 × 1.40（PACKING 为原表包装规格）。最终价格、数量与送货安排以 WhatsApp 店家确认为准。本站为 {SHOP} 店铺网站，并非 Hunter Boom 品牌总部官网。© {datetime.date.today().year} {BRAND}</p>
+<p class="legal">温馨提示：燃放烟花请遵守当地法律法规及燃放时间、地点规定；购买前请自行确认所选产品在您所在地区允许使用。整盒卖价 = 价目表箱价 × 1.30；单件商品（包装 1/1）卖价 = 价目表箱价 × 1.30；散装卖价 = 价目表散装价 × 1.50；卖价进位到整数令吉（PACKING 为原表包装规格）。最终价格、数量与送货安排以 WhatsApp 店家确认为准。本站为 {SHOP} 店铺网站，并非 Hunter Boom 品牌总部官网。© {datetime.date.today().year} {BRAND}</p>
 </div></footer>
 <button class="fc" id="fc" type="button" data-open-cart aria-label="打开购物车">{IC_CART.replace('<svg','<svg width="20" height="20"')}<span>0 项</span></button>
 <nav class="bn" aria-label="底部导航">
@@ -526,7 +528,7 @@ def home():
 <div class="btns"><a class="btn wa" href="{WA}" target="_blank" rel="noopener">{IC_WA.replace('<svg','<svg width="18" height="18"')} WhatsApp {PHONE_D}</a><a class="btn gd" href="#hot">看精选推荐</a></div>
 </section>
 <nav class="ic" aria-label="分类快捷入口">{icons}</nav>
-<div class="info"><div><b>🏮 散装 · 整盒</b>散装按件买，整盒按价目表箱价</div><div><b>🚚 取货 / 送货</b>自取 Sutera Mall · Lalamove 联系客服 · 西马邮寄 RM15</div><div><b>🧾 网站下单</b>选好产品、填好取货方式，一键提交订单</div></div>
+<div class="info"><div><b>🏮 散装 · 整盒</b>散装按件买，整盒卖价 = 价目表箱价 × 1.30</div><div><b>🚚 取货 / 送货</b>自取 Sutera Mall · Lalamove 联系客服 · 西马邮寄 RM15</div><div><b>🧾 网站下单</b>选好产品、填好取货方式，一键提交订单</div></div>
 <section class="ship" id="ship" aria-labelledby="h-ship">
 <h2 id="h-ship">🚚 送货方式</h2>
 <ul>
@@ -569,7 +571,7 @@ def catpages():
 <main class="wrap">
 <nav class="bc" aria-label="面包屑"><a href="../index.html">首页</a> › <span>{e(c['name'])}</span></nav>
 <section class="sec"><h1 style="font-size:21px;margin:4px 2px 4px;color:#8f0d13">{c['icon']} {e(c['name'])} · 新山烟花炮竹 <small style="font-size:13px;color:#8a5a4a">({len(items)} 款)</small></h1>
-<p style="margin:0 2px 12px;color:#8a5a4a;font-size:13.5px">Hunter BOOM JOHOR 总代理{e(c['name'])}，新山、柔佛烟花炮竹批发零售，售价 {rm(min(prices))} – {rm(max(prices))}（包装 N/1 的可买散装或整盒；散装卖价 = 箱价 ÷ 件数 × 1.40）。依斯干达公主城出货，官网 hunterboom.my 网上就能订。</p>
+<p style="margin:0 2px 12px;color:#8a5a4a;font-size:13.5px">Hunter BOOM JOHOR 总代理{e(c['name'])}，新山、柔佛烟花炮竹批发零售，售价 {rm(min(prices))} – {rm(max(prices))}（包装 N/1 的可买散装或整盒；整盒卖价 = 箱价 × 1.30；散装卖价 = 价目表散装价 × 1.50）。依斯干达公主城出货，官网 hunterboom.my 网上就能订。</p>
 <div class="g">{''.join(card(p, root, i) for i, p in enumerate(items))}</div></section>
 <p style="font-size:13px;margin:0 2px 20px">其他分类：{others}</p>
 </main>
@@ -664,7 +666,7 @@ def pd_price(p):
 
 def pd_note(p):
     m = mode(p)
-    if m == "dual": return f"散装按件卖（{p['piece_qty']}件一盒），也可整盒买（整盒按价目表箱价）。"
+    if m == "dual": return f"散装按件卖（{p['piece_qty']}件一盒），也可整盒买（整盒卖价 = 价目表箱价 × 1.30）。"
     if m == "single": return "单件卖价。"
     return f"整盒价 · 包装 {p['packing']}。散装件数待确认，暂时只卖整盒，散装请 WhatsApp 询问。"
 
@@ -676,10 +678,10 @@ def pd_rows(p):
     if m == "dual":
         return (f'<tr><th>一盒件数</th><td>{p["piece_qty"]} 件</td></tr>'
                 f'<tr><th>散装卖价</th><td>{rm(p["loose_price"])} / 件</td></tr>'
-                f'<tr><th>整盒价</th><td>{rm(carton(p))} / 盒（价目表箱价）</td></tr>')
+                f'<tr><th>整盒价</th><td>{rm(carton(p))} / 盒（价目表箱价 × 1.30）</td></tr>')
     if m == "single":
         return f'<tr><th>卖价</th><td>{rm(p["loose_price"])} / 件</td></tr>'
-    return (f'<tr><th>整盒价</th><td>{rm(carton(p))} / 盒（价目表箱价）</td></tr>'
+    return (f'<tr><th>整盒价</th><td>{rm(carton(p))} / 盒（价目表箱价 × 1.30）</td></tr>'
             f'<tr><th>散装</th><td>件数待确认，暂只卖整盒</td></tr>')
 
 def products():
@@ -750,7 +752,7 @@ def about():
     faq = [("新山哪里可以买烟花炮竹？", "Hunter BOOM JOHOR 总代理在官网 hunterboom.my 就能订新山烟花、新山炮竹和柔佛鞭炮，不用只靠跑店。自取在 Sutera Mall；新山也可请客服安排 Lalamove（运费自付）；西马邮寄 RM15。WhatsApp 017-789 1688。"),
            ("可以网上买烟花、网上买炮吗？", "可以。打开 hunterboom.my，选好烟花或炮竹，填写取货方式后提交订单即可。客服确认款项后才会备货及出货。"),
            ("怎么下单？", "在网站挑选产品，选散装或整盒加入购物车；打开购物车选好取货方式（自取 Sutera Mall / Lalamove / 邮寄，邮寄需填写邮寄资料），填写姓名和电话（邮寄需填写邮寄资料），点「提交订单」。网站会记录订单并显示单号，同时打开 WhatsApp 方便你把「下单成功」和单号发给客服 017-789 1688。客服确认款项后才会备货及出货。"),
-           ("散装和整盒有什么分别？", "包装为 N/1 的产品可以按件买散装，也可以买整盒。整盒按价目表箱价；散装卖价 = 价目表箱价 ÷ 一盒件数 × 1.40。1/1 的产品本身就是单件。其他包装规格的散装件数待确认，暂时只卖整盒，散装请 WhatsApp 询问。"),
+           ("散装和整盒有什么分别？", "包装为 N/1 的产品可以按件买散装，也可以买整盒。整盒卖价 = 价目表箱价 × 1.30；散装卖价 = 价目表散装价 × 1.50。1/1 的产品本身就是单件，卖价 = 价目表箱价 × 1.30。卖价进位到整数令吉。其他包装规格的散装件数待确认，暂时只卖整盒，散装请 WhatsApp 询问。"),
            ("有送货吗？", "下单时选一项：" + SHIP_FACE + "；" + SHIP_JB + "；" + SHIP_WM + "。"),
            ("价格是最终价格吗？", "网站价格为参考价，产品价格以店家确认为准。邮寄西马一律 RM15（任买），会算进参考合计；Lalamove 新山区运费自付，由客服联系安排。")]
     ld = [STORE_LD, {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": a}} for q, a in faq]},

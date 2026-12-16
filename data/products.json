@@ -1,7 +1,7 @@
 {
  "currency": "MYR",
  "source": "Hunter Boom supply/agent price list PDF (价目表)",
- "price_note": "价目表价为整盒（箱）价。散装卖价 = 价目表箱价 ÷ 一盒件数 × 1.40（四舍五入到 RM0.01）；整盒按价目表箱价。包装为 N/1 的产品可买散装或整盒（1/1 为单件，只卖散装卖价）；其他包装规格的散装件数待确认，暂时只卖整盒。实际价格与数量以 WhatsApp 店家确认为准。",
+ "price_note": "整盒/整箱卖价 = 价目表箱价 × 1.30；散装卖价 = 价目表散装价（LOOSE）× 1.50；单件商品（包装 1/1）卖价 = 价目表箱价 × 1.30。所有卖价进位到整数令吉。其他包装规格只卖整盒（× 1.30）。实际价格与数量以 WhatsApp 店家确认为准。",
  "categories": [
   {
    "id": "hongpao",
@@ -71,7 +71,7 @@
    "title": "8尺红炮",
    "name_en": "8 FT RED",
    "packing": "40/1",
-   "price": 219.0,
+   "price": 228.0,
    "category": "hongpao",
    "source_line": "8尺红炮                    8 FT RED           40/1     RM200.00",
    "image": "img/p/HB001.webp",
@@ -91,11 +91,12 @@
    "video_orientation": "vertical",
    "video_title": "八尺红炮 条装 8 KAKI",
    "video_source": "Hunter Boom CNY 2026 catalog p.3, link on product card",
-   "carton_price": 219.0,
+   "carton_price": 228.0,
    "piece_qty": 40,
-   "loose_price": 7.67,
+   "loose_price": 9.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 175.0
   },
   {
    "sku": "HB002",
@@ -103,7 +104,7 @@
    "title": "8尺红炮 - 礼盒+彩箱",
    "name_en": "8 FT RED BOX",
    "packing": "40/1",
-   "price": 228.0,
+   "price": 237.0,
    "category": "hongpao",
    "source_line": "8尺红炮 - 礼盒+彩箱              8 FT RED BOX          40/1     RM238.00",
    "image": "img/p/HB002.webp",
@@ -123,11 +124,12 @@
    "video_orientation": "vertical",
    "video_title": "八尺红炮彩盒 8 KAKI BOX",
    "video_source": "Hunter Boom CNY 2026 catalog p.3, link on product card",
-   "carton_price": 228.0,
+   "carton_price": 237.0,
    "piece_qty": 40,
-   "loose_price": 7.98,
+   "loose_price": 9.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 182.0
   },
   {
    "sku": "HB003",
@@ -135,7 +137,7 @@
    "title": "8尺特红(1.0)",
    "name_en": "8 FT RED 1.0",
    "packing": "30/1",
-   "price": 360.0,
+   "price": 375.0,
    "category": "hongpao",
    "source_line": "8尺特红(1.0)               8 FT RED 1.0         30/1     RM348.00",
    "image": "img/p/HB003.webp",
@@ -155,11 +157,12 @@
    "video_orientation": "vertical",
    "video_title": "八尺特红1.0 - 8 kaki 1.0 Red",
    "video_source": "Hunter Boom CNY 2026 catalog p.3, link on product card",
-   "carton_price": 360.0,
+   "carton_price": 375.0,
    "piece_qty": 30,
-   "loose_price": 16.8,
+   "loose_price": 18.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 288.0
   },
   {
    "sku": "HB004",
@@ -167,7 +170,7 @@
    "title": "8尺玫瑰红(1.0)",
    "name_en": "8 FT ROSE 1.0",
    "packing": "30/1",
-   "price": 360.0,
+   "price": 375.0,
    "category": "hongpao",
    "source_line": "8尺玫瑰红(1.0)              8 FT ROSE 1.0         30/1     RM348.00",
    "image": "img/p/HB004.webp",
@@ -187,11 +190,12 @@
    "video_orientation": "horizontal",
    "video_title": "八尺玫瑰1.0 - 8 kaki 1.0 Rose",
    "video_source": "Hunter Boom CNY 2026 catalog p.3, link on product card",
-   "carton_price": 360.0,
+   "carton_price": 375.0,
    "piece_qty": 30,
-   "loose_price": 16.8,
+   "loose_price": 18.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 288.0
   },
   {
    "sku": "HB005",
@@ -199,7 +203,7 @@
    "title": "8尺满地黄金(1.0)",
    "name_en": "8 FT EMAS 1.0",
    "packing": "30/1",
-   "price": 375.0,
+   "price": 390.0,
    "category": "hongpao",
    "source_line": "8尺满地黄金(1.0)              8 FT EMAS 1.0         30/1     RM360.00",
    "image": "img/p/HB005.webp",
@@ -219,11 +223,12 @@
    "video_orientation": "vertical",
    "video_title": "八尺满地黄金1.0 - 8 kaki 1.0 Gold",
    "video_source": "Hunter Boom CNY 2026 catalog p.3, link on product card",
-   "carton_price": 375.0,
+   "carton_price": 390.0,
    "piece_qty": 30,
-   "loose_price": 17.5,
+   "loose_price": 20.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 300.0
   },
   {
    "sku": "HB006",
@@ -231,7 +236,7 @@
    "title": "8尺王红炮(2.0)",
    "name_en": "8 FT KING RED 2.0",
    "packing": "12/1",
-   "price": 438.0,
+   "price": 455.0,
    "category": "hongpao",
    "source_line": "8尺王红炮(2.0)            8 FT KING RED 2.0       12/1     RM368.00",
    "image": "img/p/HB006.webp",
@@ -251,11 +256,12 @@
    "video_orientation": "vertical",
    "video_title": "八尺王2.0 - 8 Kaki 2.0",
    "video_source": "Hunter Boom CNY 2026 catalog p.3, link on product card",
-   "carton_price": 438.0,
+   "carton_price": 455.0,
    "piece_qty": 12,
-   "loose_price": 51.1,
+   "loose_price": 56.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 350.0
   },
   {
    "sku": "HB007",
@@ -263,7 +269,7 @@
    "title": "8尺特红(1.0) - 礼盒",
    "name_en": "8 FT RED 1.0 BOX",
    "packing": "30/1",
-   "price": 384.0,
+   "price": 400.0,
    "category": "hongpao",
    "source_line": "8尺特红(1.0) - 礼盒          8 FT RED 1.0 BOX       30/1     RM360.00",
    "image": "img/p/HB007.webp",
@@ -283,11 +289,12 @@
    "video_orientation": "vertical",
    "video_title": "八尺特红1.0 - 8 kaki 1.0 Red",
    "video_source": "Hunter Boom CNY 2026 catalog p.3, link on product card",
-   "carton_price": 384.0,
+   "carton_price": 400.0,
    "piece_qty": 30,
-   "loose_price": 17.92,
+   "loose_price": 20.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 307.0
   },
   {
    "sku": "HB008",
@@ -295,7 +302,7 @@
    "title": "8尺玫瑰红(1.0) - 礼盒",
    "name_en": "8 FT ROSE 1.0 BOX",
    "packing": "30/1",
-   "price": 392.0,
+   "price": 407.0,
    "category": "hongpao",
    "source_line": "8尺玫瑰红(1.0) - 礼盒         8 FT ROSE 1.0 BOX       30/1     RM368.00",
    "image": "img/p/HB008.webp",
@@ -315,11 +322,12 @@
    "video_orientation": "horizontal",
    "video_title": "八尺玫瑰1.0 - 8 kaki 1.0 Rose",
    "video_source": "Hunter Boom CNY 2026 catalog p.3, link on product card",
-   "carton_price": 392.0,
+   "carton_price": 407.0,
    "piece_qty": 30,
-   "loose_price": 18.29,
+   "loose_price": 21.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 313.0
   },
   {
    "sku": "HB009",
@@ -327,7 +335,7 @@
    "title": "8尺满地黄金(1.0) - 礼盒",
    "name_en": "8 FT EMAS 1.0 BOX",
    "packing": "30/1",
-   "price": 399.0,
+   "price": 415.0,
    "category": "hongpao",
    "source_line": "8尺满地黄金(1.0) - 礼盒         8 FT EMAS 1.0 BOX       30/1     RM378.00",
    "image": "img/p/HB009.webp",
@@ -347,11 +355,12 @@
    "video_orientation": "vertical",
    "video_title": "八尺满地黄金1.0 - 8 kaki 1.0 Gold",
    "video_source": "Hunter Boom CNY 2026 catalog p.3, link on product card",
-   "carton_price": 399.0,
+   "carton_price": 415.0,
    "piece_qty": 30,
-   "loose_price": 18.62,
+   "loose_price": 21.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 319.0
   },
   {
    "sku": "HB010",
@@ -359,7 +368,7 @@
    "title": "8尺(1.0) 五色混装 (蓝紫橙青红)",
    "name_en": "8FT 5 COLOUR",
    "packing": "30/1",
-   "price": 454.0,
+   "price": 472.0,
    "category": "hongpao",
    "source_line": "8尺(1.0) 五色混装 (蓝紫橙青红)         8FT 5 COLOUR          30/1     RM418.00",
    "image": "img/p/HB010.webp",
@@ -379,11 +388,12 @@
    "video_orientation": "vertical",
    "video_title": "8尺 1.0 五色混装",
    "video_source": "Hunter Boom CNY 2026 catalog p.4, link on product card",
-   "carton_price": 454.0,
+   "carton_price": 472.0,
    "piece_qty": 30,
-   "loose_price": 21.19,
+   "loose_price": 24.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 363.0
   },
   {
    "sku": "HB011",
@@ -391,7 +401,7 @@
    "title": "五万头礼炮",
    "name_en": "50,000 MERCUN BOX",
    "packing": "4/1",
-   "price": 548.0,
+   "price": 570.0,
    "category": "hongpao",
    "source_line": "五万头礼炮               50,000 MERCUN BOX         4/1     RM478.00",
    "image": "img/p/HB011.webp",
@@ -411,11 +421,12 @@
    "video_orientation": "vertical",
    "video_title": "五万头礼炮 50000 MERCUN",
    "video_source": "Hunter Boom CNY 2026 catalog p.4, link on product card",
-   "carton_price": 548.0,
+   "carton_price": 570.0,
    "piece_qty": 4,
-   "loose_price": 191.8,
+   "loose_price": 206.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 438.0
   },
   {
    "sku": "HB012",
@@ -423,7 +434,7 @@
    "title": "十万头礼炮",
    "name_en": "100,000 MERCUN BOX",
    "packing": "2/1",
-   "price": 532.0,
+   "price": 553.0,
    "category": "hongpao",
    "source_line": "十万头礼炮              100,000 MERCUN BOX         2/1     RM448.00",
    "image": "img/p/HB012.webp",
@@ -443,11 +454,12 @@
    "video_orientation": "vertical",
    "video_title": "十万头礼炮 100,000 MERCUN",
    "video_source": "Hunter Boom CNY 2026 catalog p.4, link on product card",
-   "carton_price": 532.0,
+   "carton_price": 553.0,
    "piece_qty": 2,
-   "loose_price": 372.4,
+   "loose_price": 399.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 425.0
   },
   {
    "sku": "HB013",
@@ -455,7 +467,7 @@
    "title": "网红爆款 东方巨龙 - 特红礼炮",
    "name_en": "EASTERN RED DRAGON BOX",
    "packing": "3/1",
-   "price": 375.0,
+   "price": 390.0,
    "category": "hongpao",
    "source_line": "网红爆款 东方巨龙 - 特红礼炮       EASTERN RED DRAGON BOX       3/1     RM378.00",
    "image": "img/p/HB013.webp",
@@ -475,11 +487,12 @@
    "video_orientation": "vertical",
    "video_title": "东方巨龙 特红礼炮",
    "video_source": "Hunter Boom CNY 2026 catalog p.4, link on product card",
-   "carton_price": 375.0,
+   "carton_price": 390.0,
    "piece_qty": 3,
-   "loose_price": 175.0,
+   "loose_price": 188.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 300.0
   },
   {
    "sku": "HB014",
@@ -487,7 +500,7 @@
    "title": "网红爆款 东方巨龙 - 玫瑰礼炮",
    "name_en": "EASTERN PINK DRAGON BOX",
    "packing": "3/1",
-   "price": 375.0,
+   "price": 390.0,
    "category": "hongpao",
    "source_line": "网红爆款 东方巨龙 - 玫瑰礼炮       EASTERN PINK DRAGON BOX      3/1     RM378.00",
    "image": "img/p/HB014.webp",
@@ -507,11 +520,12 @@
    "video_orientation": "vertical",
    "video_title": "东方巨龙 玫瑰礼炮",
    "video_source": "Hunter Boom CNY 2026 catalog p.4, link on product card",
-   "carton_price": 375.0,
+   "carton_price": 390.0,
    "piece_qty": 3,
-   "loose_price": 175.0,
+   "loose_price": 188.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 300.0
   },
   {
    "sku": "HB015",
@@ -519,7 +533,7 @@
    "title": "网红爆款 东方巨龙 - 黄金礼炮",
    "name_en": "EASTERN GOLD DRAGON BOX",
    "packing": "3/1",
-   "price": 375.0,
+   "price": 390.0,
    "category": "hongpao",
    "source_line": "网红爆款 东方巨龙 - 黄金礼炮       EASTERN GOLD DRAGON BOX      3/1     RM378.00",
    "image": "img/p/HB015.webp",
@@ -539,11 +553,12 @@
    "video_orientation": "vertical",
    "video_title": "东方巨龙 黄金礼炮",
    "video_source": "Hunter Boom CNY 2026 catalog p.4, link on product card",
-   "carton_price": 375.0,
+   "carton_price": 390.0,
    "piece_qty": 3,
-   "loose_price": 175.0,
+   "loose_price": 188.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 300.0
   },
   {
    "sku": "HB016",
@@ -551,7 +566,7 @@
    "title": "网红爆款 东方巨龙 - 五彩礼炮",
    "name_en": "EASTERN 5C DRAGON BOX",
    "packing": "3/1",
-   "price": 375.0,
+   "price": 390.0,
    "category": "hongpao",
    "source_line": "网红爆款 东方巨龙 - 五彩礼炮        EASTERN 5C DRAGON BOX       3/1     RM378.00",
    "image": "img/p/HB016.webp",
@@ -571,11 +586,12 @@
    "video_orientation": "vertical",
    "video_title": "东方巨龙 五彩礼炮",
    "video_source": "Hunter Boom CNY 2026 catalog p.4, link on product card",
-   "carton_price": 375.0,
+   "carton_price": 390.0,
    "piece_qty": 3,
-   "loose_price": 175.0,
+   "loose_price": 188.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 300.0
   },
   {
    "sku": "HB017",
@@ -583,7 +599,7 @@
    "title": "18尺特红",
    "name_en": "18 FT RED",
    "packing": "18/1",
-   "price": 469.0,
+   "price": 488.0,
    "category": "hongpao",
    "source_line": "18尺特红                   18 FT RED           18/1     RM408.00",
    "image": "img/p/HB017.webp",
@@ -603,11 +619,12 @@
    "video_orientation": "horizontal",
    "video_title": "18尺特红 - 18 Kaki Red",
    "video_source": "Hunter Boom CNY 2026 catalog p.4, link on product card",
-   "carton_price": 469.0,
+   "carton_price": 488.0,
    "piece_qty": 18,
-   "loose_price": 36.48,
+   "loose_price": 41.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 375.0
   },
   {
    "sku": "HB018",
@@ -615,7 +632,7 @@
    "title": "18尺玫瑰红",
    "name_en": "18 FT ROSE",
    "packing": "18/1",
-   "price": 478.0,
+   "price": 497.0,
    "category": "hongpao",
    "source_line": "18尺玫瑰红                  18 FT ROSE           18/1     RM428.00",
    "image": "img/p/HB018.webp",
@@ -635,11 +652,12 @@
    "video_orientation": "vertical",
    "video_title": "18尺玫瑰 - 18 Kaki Rose",
    "video_source": "Hunter Boom CNY 2026 catalog p.4, link on product card",
-   "carton_price": 478.0,
+   "carton_price": 497.0,
    "piece_qty": 18,
-   "loose_price": 37.18,
+   "loose_price": 41.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 382.0
   },
   {
    "sku": "HB019",
@@ -647,7 +665,7 @@
    "title": "18尺满地黄金",
    "name_en": "18 FT EMAS",
    "packing": "18/1",
-   "price": 485.0,
+   "price": 505.0,
    "category": "hongpao",
    "source_line": "18尺满地黄金                  18 FT EMAS           18/1     RM448.00",
    "image": "img/p/HB019.webp",
@@ -667,11 +685,12 @@
    "video_orientation": "vertical",
    "video_title": "18尺满地黄金 - 18 Kaki Gold",
    "video_source": "Hunter Boom CNY 2026 catalog p.5, link on product card",
-   "carton_price": 485.0,
+   "carton_price": 505.0,
    "piece_qty": 18,
-   "loose_price": 37.72,
+   "loose_price": 41.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 388.0
   },
   {
    "sku": "HB020",
@@ -679,7 +698,7 @@
    "title": "18尺王红炮(2.0)",
    "name_en": "18 FT KING RED 2.0 BOX",
    "packing": "4/1",
-   "price": 438.0,
+   "price": 455.0,
    "category": "hongpao",
    "source_line": "18尺王红炮(2.0)         18 FT KING RED 2.0 BOX     4/1     RM378.00",
    "image": "img/p/HB020.webp",
@@ -699,11 +718,12 @@
    "video_orientation": "vertical",
    "video_title": "18尺王2.0 - 18 Kaki 2.0",
    "video_source": "Hunter Boom CNY 2026 catalog p.5, link on product card",
-   "carton_price": 438.0,
+   "carton_price": 455.0,
    "piece_qty": 4,
-   "loose_price": 153.3,
+   "loose_price": 165.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 350.0
   },
   {
    "sku": "HB021",
@@ -711,7 +731,7 @@
    "title": "18尺特红(彩盒)",
    "name_en": "18 FT RED BOX",
    "packing": "12/1",
-   "price": 438.0,
+   "price": 455.0,
    "category": "hongpao",
    "source_line": "18尺特红(彩盒)               18 FT RED BOX         12/1     RM368.00",
    "image": "img/p/HB021.webp",
@@ -731,11 +751,12 @@
    "video_orientation": "horizontal",
    "video_title": "18尺特红 礼盒装 - 18 Kaki Red（Box）",
    "video_source": "Hunter Boom CNY 2026 catalog p.5, link on product card",
-   "carton_price": 438.0,
+   "carton_price": 455.0,
    "piece_qty": 12,
-   "loose_price": 51.1,
+   "loose_price": 56.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 350.0
   },
   {
    "sku": "HB022",
@@ -743,7 +764,7 @@
    "title": "18尺玫瑰(彩盒)",
    "name_en": "18 FT PINK BOX",
    "packing": "12/1",
-   "price": 438.0,
+   "price": 455.0,
    "category": "hongpao",
    "source_line": "18尺玫瑰(彩盒)              18 FT PINK BOX         12/1     RM358.00",
    "image": "img/p/HB022.webp",
@@ -763,11 +784,12 @@
    "video_orientation": "vertical",
    "video_title": "18尺玫瑰 - 18 Kaki Rose",
    "video_source": "Hunter Boom CNY 2026 catalog p.5, link on product card",
-   "carton_price": 438.0,
+   "carton_price": 455.0,
    "piece_qty": 12,
-   "loose_price": 51.1,
+   "loose_price": 56.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 350.0
   },
   {
    "sku": "HB023",
@@ -775,7 +797,7 @@
    "title": "18尺黄金(彩盒)",
    "name_en": "18 FT GOLD BOX",
    "packing": "12/1",
-   "price": 454.0,
+   "price": 472.0,
    "category": "hongpao",
    "source_line": "18尺黄金(彩盒)              18 FT GOLD BOX         12/1     RM378.00",
    "image": "img/p/HB023.webp",
@@ -795,11 +817,12 @@
    "video_orientation": "vertical",
    "video_title": "18尺满地黄金 - 18 Kaki Gold",
    "video_source": "Hunter Boom CNY 2026 catalog p.5, link on product card",
-   "carton_price": 454.0,
+   "carton_price": 472.0,
    "piece_qty": 12,
-   "loose_price": 52.97,
+   "loose_price": 57.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 363.0
   },
   {
    "sku": "HB024",
@@ -807,7 +830,7 @@
    "title": "30尺七星报喜(七色精品礼盒装)",
    "name_en": "30 FT 7 COLOR BOX",
    "packing": "5/1",
-   "price": 579.0,
+   "price": 602.0,
    "category": "hongpao",
    "source_line": "30尺七星报喜(七色精品礼盒装)           30 FT 7 COLOR BOX        5/1     RM488.00",
    "image": "img/p/HB024.webp",
@@ -827,11 +850,12 @@
    "video_orientation": "vertical",
    "video_title": "30尺七星报喜 7 COLOR",
    "video_source": "Hunter Boom CNY 2026 catalog p.6, link on product card",
-   "carton_price": 579.0,
+   "carton_price": 602.0,
    "piece_qty": 5,
-   "loose_price": 162.12,
+   "loose_price": 174.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 463.0
   },
   {
    "sku": "HB025",
@@ -839,7 +863,7 @@
    "title": "38尺大红大紫",
    "name_en": "38 FT MIX RED & ROSE BOX",
    "packing": "5/1",
-   "price": 462.0,
+   "price": 480.0,
    "category": "hongpao",
    "source_line": "38尺大红大紫           38 FT MIX RED & ROSE BOX     5/1     RM418.00",
    "image": "img/p/HB025.webp",
@@ -859,11 +883,12 @@
    "video_orientation": "vertical",
    "video_title": "38尺大红大紫 RED & ROSE",
    "video_source": "Hunter Boom CNY 2026 catalog p.5, link on product card",
-   "carton_price": 462.0,
+   "carton_price": 480.0,
    "piece_qty": 5,
-   "loose_price": 129.36,
+   "loose_price": 140.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 369.0
   },
   {
    "sku": "HB026",
@@ -871,7 +896,7 @@
    "title": "38尺翡翠玫瑰",
    "name_en": "38 FT ROSE BOX",
    "packing": "5/1",
-   "price": 462.0,
+   "price": 480.0,
    "category": "hongpao",
    "source_line": "38尺翡翠玫瑰                38 FT ROSE BOX          5/1     RM390.00",
    "image": "img/p/HB026.webp",
@@ -891,11 +916,12 @@
    "video_orientation": "vertical",
    "video_title": "38尺翡翠玫瑰 ROSE",
    "video_source": "Hunter Boom CNY 2026 catalog p.5, link on product card",
-   "carton_price": 462.0,
+   "carton_price": 480.0,
    "piece_qty": 5,
-   "loose_price": 129.36,
+   "loose_price": 140.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 369.0
   },
   {
    "sku": "HB027",
@@ -903,7 +929,7 @@
    "title": "38尺满地黄金",
    "name_en": "38 FT GOLD BOX",
    "packing": "5/1",
-   "price": 469.0,
+   "price": 488.0,
    "category": "hongpao",
    "source_line": "38尺满地黄金                38 FT GOLD BOX          5/1     RM408.00",
    "image": "img/p/HB027.webp",
@@ -923,11 +949,12 @@
    "video_orientation": "vertical",
    "video_title": "38尺满地黄金 GOLD",
    "video_source": "Hunter Boom CNY 2026 catalog p.5, link on product card",
-   "carton_price": 469.0,
+   "carton_price": 488.0,
    "piece_qty": 5,
-   "loose_price": 131.32,
+   "loose_price": 141.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 375.0
   },
   {
    "sku": "HB028",
@@ -935,7 +962,7 @@
    "title": "88尺红宝石(特红)",
    "name_en": "88 FT RED BOX",
    "packing": "4/1",
-   "price": 540.0,
+   "price": 562.0,
    "category": "hongpao",
    "source_line": "88尺红宝石(特红)               88 FT RED BOX          4/1     RM448.00",
    "image": "img/p/HB028.webp",
@@ -955,11 +982,12 @@
    "video_orientation": "vertical",
    "video_title": "88尺红宝石特红 - 88 Kaki Red",
    "video_source": "Hunter Boom CNY 2026 catalog p.6, link on product card",
-   "carton_price": 540.0,
+   "carton_price": 562.0,
    "piece_qty": 4,
-   "loose_price": 189.0,
+   "loose_price": 203.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 432.0
   },
   {
    "sku": "HB029",
@@ -967,7 +995,7 @@
    "title": "88尺翡翠玫瑰",
    "name_en": "88 FT ROSE BOX",
    "packing": "4/1",
-   "price": 555.0,
+   "price": 578.0,
    "category": "hongpao",
    "source_line": "88尺翡翠玫瑰                88 FT ROSE BOX          4/1     RM460.00",
    "image": "img/p/HB029.webp",
@@ -987,11 +1015,12 @@
    "video_orientation": "horizontal",
    "video_title": "88尺翡翠玫瑰 - 88 Kaki Rose",
    "video_source": "Hunter Boom CNY 2026 catalog p.6, link on product card",
-   "carton_price": 555.0,
+   "carton_price": 578.0,
    "piece_qty": 4,
-   "loose_price": 194.25,
+   "loose_price": 209.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 444.0
   },
   {
    "sku": "HB030",
@@ -999,7 +1028,7 @@
    "title": "88尺黄金满地",
    "name_en": "88 FT EMAS BOX",
    "packing": "4/1",
-   "price": 572.0,
+   "price": 595.0,
    "category": "hongpao",
    "source_line": "88尺黄金满地                88 FT EMAS BOX          4/1     RM478.00",
    "image": "img/p/HB030.webp",
@@ -1019,11 +1048,12 @@
    "video_orientation": "horizontal",
    "video_title": "88尺满地黄金 - 88 Kaki Gold",
    "video_source": "Hunter Boom CNY 2026 catalog p.6, link on product card",
-   "carton_price": 572.0,
+   "carton_price": 595.0,
    "piece_qty": 4,
-   "loose_price": 200.2,
+   "loose_price": 215.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 457.0
   },
   {
    "sku": "HB031",
@@ -1031,7 +1061,7 @@
    "title": "88尺七星高照",
    "name_en": "88 KAKI 7 COLOR",
    "packing": "4/1",
-   "price": 685.0,
+   "price": 891.0,
    "category": "hongpao",
    "source_line": "88尺七星高照           88 KAKI 7 COLOR         4/1      RM685.00",
    "image": null,
@@ -1041,11 +1071,12 @@
    "video_orientation": "vertical",
    "video_title": "88尺七星高照 - 88 Kaki Seven Color",
    "video_source": "Hunter Boom official YouTube channel @HUNTERBOOMOFFICIAL, exact product title",
-   "carton_price": 685.0,
+   "carton_price": 891.0,
    "piece_qty": 4,
-   "loose_price": 239.75,
+   "loose_price": 257.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 685.0
   },
   {
    "sku": "HB032",
@@ -1053,7 +1084,7 @@
    "title": "88尺九五至尊(九色)",
    "name_en": "88 FT 9 COLOUR BOX",
    "packing": "4/1",
-   "price": 608.0,
+   "price": 791.0,
    "category": "hongpao",
    "source_line": "88尺九五至尊(九色)      88 FT 9 COLOUR BOX        4/1      RM608.00",
    "image": "img/p/HB032.webp",
@@ -1073,11 +1104,12 @@
    "video_orientation": "horizontal",
    "video_title": "88尺九五至尊 九色 - 88 KAKI 9 COLOF",
    "video_source": "Hunter Boom CNY 2026 catalog p.6, link on product card",
-   "carton_price": 608.0,
+   "carton_price": 791.0,
    "piece_qty": 4,
-   "loose_price": 212.8,
+   "loose_price": 228.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 608.0
   },
   {
    "sku": "HB033",
@@ -1085,7 +1117,7 @@
    "title": "108尺红宝石(特红)",
    "name_en": "108 FT RED BOX",
    "packing": "3/1",
-   "price": 548.0,
+   "price": 570.0,
    "category": "hongpao",
    "source_line": "108尺红宝石(特红)        108 FT RED BOX          3/1      RM448.00",
    "image": "img/p/HB033.webp",
@@ -1105,11 +1137,12 @@
    "video_orientation": "horizontal",
    "video_title": "108尺红宝石特红 - 108 Kaki Red",
    "video_source": "Hunter Boom CNY 2026 catalog p.6, link on product card",
-   "carton_price": 548.0,
+   "carton_price": 570.0,
    "piece_qty": 3,
-   "loose_price": 255.73,
+   "loose_price": 275.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 438.0
   },
   {
    "sku": "HB034",
@@ -1117,7 +1150,7 @@
    "title": "108尺翡翠玫瑰",
    "name_en": "108 FT ROSE BOX",
    "packing": "3/1",
-   "price": 555.0,
+   "price": 578.0,
    "category": "hongpao",
    "source_line": "108尺翡翠玫瑰          108 FT ROSE BOX         3/1      RM458.00",
    "image": "img/p/HB034.webp",
@@ -1137,11 +1170,12 @@
    "video_orientation": "horizontal",
    "video_title": "108尺翡翠玫瑰 - 108 Kaki Rose",
    "video_source": "Hunter Boom CNY 2026 catalog p.6, link on product card",
-   "carton_price": 555.0,
+   "carton_price": 578.0,
    "piece_qty": 3,
-   "loose_price": 259.0,
+   "loose_price": 278.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 444.0
   },
   {
    "sku": "HB035",
@@ -1149,7 +1183,7 @@
    "title": "108尺满地黄金",
    "name_en": "108 FT GOLD BOX",
    "packing": "3/1",
-   "price": 572.0,
+   "price": 595.0,
    "category": "hongpao",
    "source_line": "108尺满地黄金          108 FT GOLD BOX         3/1      RM468.00",
    "image": "img/p/HB035.webp",
@@ -1169,11 +1203,12 @@
    "video_orientation": "horizontal",
    "video_title": "108尺满地黄金 - 108 Kaki Gold",
    "video_source": "Hunter Boom CNY 2026 catalog p.6, link on product card",
-   "carton_price": 572.0,
+   "carton_price": 595.0,
    "piece_qty": 3,
-   "loose_price": 266.93,
+   "loose_price": 287.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 457.0
   },
   {
    "sku": "HB036",
@@ -1181,7 +1216,7 @@
    "title": "118尺大红大紫",
    "name_en": "118 FT MIX RED & ROSE",
    "packing": "3/1",
-   "price": 625.0,
+   "price": 650.0,
    "category": "hongpao",
    "source_line": "118尺大红大紫       118 FT MIX RED & ROSE      3/1      RM490.00",
    "image": "img/p/HB036.webp",
@@ -1195,11 +1230,12 @@
     400
    ],
    "image_source": "Hunter Boom CNY 2026 catalog page 7",
-   "carton_price": 625.0,
+   "carton_price": 650.0,
    "piece_qty": 3,
-   "loose_price": 291.67,
+   "loose_price": 314.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 500.0
   },
   {
    "sku": "HB037",
@@ -1207,7 +1243,7 @@
    "title": "168尺红宝石(特红)",
    "name_en": "168 FT RED BOX",
    "packing": "2/1",
-   "price": 610.0,
+   "price": 635.0,
    "category": "hongpao",
    "source_line": "168尺红宝石(特红)        168 FT RED BOX          2/1      RM508.00",
    "image": "img/p/HB037.webp",
@@ -1221,11 +1257,12 @@
     400
    ],
    "image_source": "Hunter Boom CNY 2026 catalog page 7",
-   "carton_price": 610.0,
+   "carton_price": 635.0,
    "piece_qty": 2,
-   "loose_price": 427.0,
+   "loose_price": 458.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 488.0
   },
   {
    "sku": "HB038",
@@ -1233,7 +1270,7 @@
    "title": "168尺翡翠玫瑰",
    "name_en": "168 FT ROSE BOX",
    "packing": "2/1",
-   "price": 610.0,
+   "price": 635.0,
    "category": "hongpao",
    "source_line": "168尺翡翠玫瑰          168 FT ROSE BOX         2/1      RM508.00",
    "image": "img/p/HB038.webp",
@@ -1247,11 +1284,12 @@
     400
    ],
    "image_source": "Hunter Boom CNY 2026 catalog page 7",
-   "carton_price": 610.0,
+   "carton_price": 635.0,
    "piece_qty": 2,
-   "loose_price": 427.0,
+   "loose_price": 458.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 488.0
   },
   {
    "sku": "HB039",
@@ -1259,7 +1297,7 @@
    "title": "168尺 满地黄金",
    "name_en": "168 FT GOLD BOX",
    "packing": "2/1",
-   "price": 625.0,
+   "price": 650.0,
    "category": "hongpao",
    "source_line": "168尺 满地黄金         168 FT GOLD BOX         2/1      RM518.00",
    "image": "img/p/HB039.webp",
@@ -1273,11 +1311,12 @@
     400
    ],
    "image_source": "Hunter Boom CNY 2026 catalog page 7",
-   "carton_price": 625.0,
+   "carton_price": 650.0,
    "piece_qty": 2,
-   "loose_price": 437.5,
+   "loose_price": 470.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 500.0
   },
   {
    "sku": "HB040",
@@ -1285,7 +1324,7 @@
    "title": "小沙炮 POP POP",
    "name_en": "POP POP KECIL",
    "packing": "12/40/35",
-   "price": 368.0,
+   "price": 383.0,
    "category": "poppop",
    "source_line": "小沙炮 POP POP        POP POP KECIL        12/50/35   RM278.00",
    "image": "img/p/HB040.webp",
@@ -1305,11 +1344,12 @@
    "video_orientation": "horizontal",
    "video_title": "彩色砂炮 - POP POP KECIL",
    "video_source": "Hunter Boom CNY 2026 catalog p.8, link on product card",
-   "carton_price": 368.0,
+   "carton_price": 383.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 294.0
   },
   {
    "sku": "HB041",
@@ -1317,7 +1357,7 @@
    "title": "大沙炮 POP POP",
    "name_en": "POP POP BESAR",
    "packing": "12/30/20",
-   "price": 375.0,
+   "price": 390.0,
    "category": "poppop",
    "source_line": "大沙炮 POP POP        POP POP BESAR        12/40/20   RM290.00",
    "image": "img/p/HB041.webp",
@@ -1337,11 +1377,12 @@
    "video_orientation": "horizontal",
    "video_title": "彩色大砂炮 - POP POP BESAR",
    "video_source": "Hunter Boom CNY 2026 catalog p.8, link on product card",
-   "carton_price": 375.0,
+   "carton_price": 390.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 300.0
   },
   {
    "sku": "HB042",
@@ -1349,7 +1390,7 @@
    "title": "超级雷神沙炮",
    "name_en": "SUPER POP POP",
    "packing": "12/12/20",
-   "price": 313.0,
+   "price": 325.0,
    "category": "poppop",
    "source_line": "超级雷神沙炮            SUPER POP POP         12/12/20   RM278.00",
    "image": "img/p/HB042.webp",
@@ -1369,11 +1410,12 @@
    "video_orientation": "horizontal",
    "video_title": "超级雷神砂炮 - SUPER POP POP",
    "video_source": "Hunter Boom CNY 2026 catalog p.8, link on product card",
-   "carton_price": 313.0,
+   "carton_price": 325.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 250.0
   },
   {
    "sku": "HB043",
@@ -1381,7 +1423,7 @@
    "title": "莲花开",
    "name_en": "LOTUS BLOOMING",
    "packing": "30/12",
-   "price": 454.0,
+   "price": 472.0,
    "category": "fountain",
    "source_line": "莲花开           LOTUS BLOOMING          30/12     RM398.00",
    "image": "img/p/HB043.webp",
@@ -1401,11 +1443,12 @@
    "video_orientation": "horizontal",
    "video_title": "莲花开 - Lotus",
    "video_source": "Hunter Boom CNY 2026 catalog p.9, link on product card",
-   "carton_price": 454.0,
+   "carton_price": 472.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 363.0
   },
   {
    "sku": "HB044",
@@ -1413,7 +1456,7 @@
    "title": "炸珠大地花开（包装 50/50）",
    "name_en": "GASING",
    "packing": "50/50",
-   "price": 610.0,
+   "price": 635.0,
    "category": "fountain",
    "source_line": "炸珠大地花开                GASING             50/50     RM498.00",
    "image": "img/p/HB044.webp",
@@ -1433,11 +1476,12 @@
    "video_orientation": "horizontal",
    "video_title": "炸珠大地花开 - Gasing",
    "video_source": "Hunter Boom CNY 2026 catalog p.9, link on product card",
-   "carton_price": 610.0,
+   "carton_price": 635.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 488.0
   },
   {
    "sku": "HB045",
@@ -1445,7 +1489,7 @@
    "title": "炸珠大地花开（包装 80/30）",
    "name_en": "GASING",
    "packing": "80/30",
-   "price": 585.0,
+   "price": 761.0,
    "category": "fountain",
    "source_line": "炸珠大地花开                GASING             80/30     RM585.00",
    "image": "img/p/HB045.webp",
@@ -1465,11 +1509,12 @@
    "video_orientation": "horizontal",
    "video_title": "炸珠大地花开 - Gasing",
    "video_source": "Hunter Boom CNY 2026 catalog p.9, link on product card",
-   "carton_price": 585.0,
+   "carton_price": 761.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 585.0
   },
   {
    "sku": "HB046",
@@ -1477,7 +1522,7 @@
    "title": "彩烟陀螺",
    "name_en": "SMOKE GASING",
    "packing": "48/12",
-   "price": 375.0,
+   "price": 390.0,
    "category": "fountain",
    "source_line": "彩烟陀螺             SMOKE GASING          48/12     RM320.00",
    "image": "img/p/HB046.webp",
@@ -1497,11 +1542,12 @@
    "video_orientation": "vertical",
    "video_title": "彩烟陀螺 GASING SMOKE",
    "video_source": "Hunter Boom CNY 2026 catalog p.9, link on product card",
-   "carton_price": 375.0,
+   "carton_price": 390.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 300.0
   },
   {
    "sku": "HB047",
@@ -1509,7 +1555,7 @@
    "title": "东方明珠塔",
    "name_en": "ORIENTAL PEARL CAMELIA",
    "packing": "16/1",
-   "price": 360.0,
+   "price": 468.0,
    "category": "fountain",
    "source_line": "东方明珠塔        ORIENTAL PEARL CAMELIA      16/1     RM360.00",
    "image": "img/p/HB047.webp",
@@ -1529,11 +1575,12 @@
    "video_orientation": "vertical",
    "video_title": "东方明珠塔 ORIENTAL PEARL CAMELIA",
    "video_source": "Hunter Boom CNY 2026 catalog p.9, link on product card",
-   "carton_price": 360.0,
+   "carton_price": 468.0,
    "piece_qty": 16,
-   "loose_price": 31.5,
+   "loose_price": 34.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 360.0
   },
   {
    "sku": "HB048",
@@ -1541,7 +1588,7 @@
    "title": "小霞光",
    "name_en": "SUNSET",
    "packing": "60/4/25",
-   "price": 603.0,
+   "price": 627.0,
    "category": "handheld",
    "source_line": "小霞光                SUNSET            60/4/25    RM478.00",
    "image": "img/p/HB048.webp",
@@ -1561,11 +1608,12 @@
    "video_orientation": "horizontal",
    "video_title": "小霞光 - Sunset Kecil",
    "video_source": "Hunter Boom CNY 2026 catalog p.10, link on product card",
-   "carton_price": 603.0,
+   "carton_price": 627.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 482.0
   },
   {
    "sku": "HB049",
@@ -1573,7 +1621,7 @@
    "title": "大霞光",
    "name_en": "SUNSET BAR",
    "packing": "40/100",
-   "price": 548.0,
+   "price": 570.0,
    "category": "handheld",
    "source_line": "大霞光              SUNSET BAR          40/100     RM448.00",
    "image": "img/p/HB049.webp",
@@ -1593,11 +1641,12 @@
    "video_orientation": "horizontal",
    "video_title": "大霞光 - Sunset Bar",
    "video_source": "Hunter Boom CNY 2026 catalog p.10, link on product card",
-   "carton_price": 548.0,
+   "carton_price": 570.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 438.0
   },
   {
    "sku": "HB050",
@@ -1605,7 +1654,7 @@
    "title": "超级变变变",
    "name_en": "SUPER DUPER SUNSET",
    "packing": "60/10",
-   "price": 423.0,
+   "price": 440.0,
    "category": "handheld",
    "source_line": "超级变变变          SUPER DUPER SUNSET       60/10     RM358.00",
    "image": "img/p/HB050.webp",
@@ -1625,11 +1674,12 @@
    "video_orientation": "vertical",
    "video_title": "超级变变变 SUPER SUNSET",
    "video_source": "Hunter Boom CNY 2026 catalog p.10, link on product card",
-   "carton_price": 423.0,
+   "carton_price": 440.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 338.0
   },
   {
    "sku": "HB051",
@@ -1637,7 +1687,7 @@
    "title": "四色花",
    "name_en": "SUNSET 4 COLOR",
    "packing": "30/4/30",
-   "price": 500.0,
+   "price": 520.0,
    "category": "handheld",
    "source_line": "四色花            SUNSET 4 COLOR        30/4/30    RM408.00",
    "image": "img/p/HB051.webp",
@@ -1657,11 +1707,12 @@
    "video_orientation": "horizontal",
    "video_title": "四色花 - Sunset 4 Color",
    "video_source": "Hunter Boom CNY 2026 catalog p.10, link on product card",
-   "carton_price": 500.0,
+   "carton_price": 520.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 400.0
   },
   {
    "sku": "HB052",
@@ -1669,7 +1720,7 @@
    "title": "大号手持瀑布",
    "name_en": "SUNSET DIAMOND (90 SEC)",
    "packing": "60/5",
-   "price": 407.0,
+   "price": 423.0,
    "category": "handheld",
    "source_line": "大号手持瀑布        SUNSET DIAMOND (90 SEC)     60/5     RM438.00",
    "image": "img/p/HB052.webp",
@@ -1689,11 +1740,12 @@
    "video_orientation": "vertical",
    "video_title": "大号手持瀑布 SUNSET DIAMOND",
    "video_source": "Hunter Boom CNY 2026 catalog p.10, link on product card",
-   "carton_price": 407.0,
+   "carton_price": 423.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 325.0
   },
   {
    "sku": "HB053",
@@ -1701,7 +1753,7 @@
    "title": "彩色棒",
    "name_en": "ASAP COLOUR",
    "packing": "100/2/25",
-   "price": 524.0,
+   "price": 545.0,
    "category": "handheld",
    "source_line": "彩色棒             ASAP COLOUR          100/2/25   RM438.00",
    "image": "img/p/HB053.webp",
@@ -1721,11 +1773,12 @@
    "video_orientation": "horizontal",
    "video_title": "彩色棒 - Asap Color",
    "video_source": "Hunter Boom CNY 2026 catalog p.10, link on product card",
-   "carton_price": 524.0,
+   "carton_price": 545.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 419.0
   },
   {
    "sku": "HB054",
@@ -1733,7 +1786,7 @@
    "title": "7寸金色电光花",
    "name_en": "7\" BESI",
    "packing": "30/50/8",
-   "price": 500.0,
+   "price": 520.0,
    "category": "handheld",
    "source_line": "7寸金色电光花               7\" BESI           30/50/8    RM388.00",
    "image": "img/p/HB054.webp",
@@ -1753,11 +1806,12 @@
    "video_orientation": "horizontal",
    "video_title": "7寸金色电光花 - 7 inch Besi",
    "video_source": "Hunter Boom CNY 2026 catalog p.10, link on product card",
-   "carton_price": 500.0,
+   "carton_price": 520.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 400.0
   },
   {
    "sku": "HB055",
@@ -1765,7 +1819,7 @@
    "title": "14寸金色电光花（包装 20/20/8）",
    "name_en": "14\" BESI",
    "packing": "20/20/8",
-   "price": 500.0,
+   "price": 520.0,
    "category": "handheld",
    "source_line": "14寸金色电光花              14\" BESI          20/20/8    RM408.00",
    "image": "img/p/HB055.webp",
@@ -1785,11 +1839,12 @@
    "video_orientation": "horizontal",
    "video_title": "14寸金色电光花 - 14 inch Besi",
    "video_source": "Hunter Boom CNY 2026 catalog p.10, link on product card",
-   "carton_price": 500.0,
+   "carton_price": 520.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 400.0
   },
   {
    "sku": "HB056",
@@ -1797,7 +1852,7 @@
    "title": "14寸金色电光花（包装 20/20/6）",
    "name_en": "14\" BESI",
    "packing": "20/20/6",
-   "price": 360.0,
+   "price": 468.0,
    "category": "handheld",
    "source_line": "14寸金色电光花              14\" BESI          20/20/6    RM360.00",
    "image": "img/p/HB056.webp",
@@ -1817,11 +1872,12 @@
    "video_orientation": "horizontal",
    "video_title": "14寸金色电光花 - 14 inch Besi",
    "video_source": "Hunter Boom CNY 2026 catalog p.10, link on product card",
-   "carton_price": 360.0,
+   "carton_price": 468.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 360.0
   },
   {
    "sku": "HB057",
@@ -1829,7 +1885,7 @@
    "title": "18寸金色电光花",
    "name_en": "18''BESI",
    "packing": "20/20/6",
-   "price": 517.0,
+   "price": 537.0,
    "category": "handheld",
    "source_line": "18寸金色电光花              18''BESI          20/20/6    RM408.00",
    "image": "img/p/HB057.webp",
@@ -1849,11 +1905,12 @@
    "video_orientation": "horizontal",
    "video_title": "18寸彩色电光花 - 18 inch Besi",
    "video_source": "Hunter Boom CNY 2026 catalog p.10, link on product card",
-   "carton_price": 517.0,
+   "carton_price": 537.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 413.0
   },
   {
    "sku": "HB058",
@@ -1861,7 +1918,7 @@
    "title": "18寸彩色喷漆电光花",
    "name_en": "18INCI BESI MIX COLOUR",
    "packing": "100/5",
-   "price": 375.0,
+   "price": 390.0,
    "category": "handheld",
    "source_line": "18寸彩色喷漆电光花      18INCI BESI MIX COLOUR    100/5     RM328.00",
    "image": "img/p/HB058.webp",
@@ -1881,11 +1938,12 @@
    "video_orientation": "vertical",
    "video_title": "18寸彩色电光花 18 INCI COLOR BESI",
    "video_source": "Hunter Boom CNY 2026 catalog p.11, link on product card",
-   "carton_price": 375.0,
+   "carton_price": 390.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 300.0
   },
   {
    "sku": "HB059",
@@ -1893,7 +1951,7 @@
    "title": "精品10波流星雨",
    "name_en": "VIP DAS 10",
    "packing": "30/4",
-   "price": 493.0,
+   "price": 513.0,
    "category": "handheld",
    "source_line": "精品10波流星雨             VIP DAS 10           30/4     RM408.00",
    "image": "img/p/HB059.webp",
@@ -1913,11 +1971,12 @@
    "video_orientation": "horizontal",
    "video_title": "精品10波流星雨 - 10 Das VIP",
    "video_source": "Hunter Boom CNY 2026 catalog p.11, link on product card",
-   "carton_price": 493.0,
+   "carton_price": 513.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 394.0
   },
   {
    "sku": "HB060",
@@ -1925,7 +1984,7 @@
    "title": "10波霹雳雨",
    "name_en": "DAS 10",
    "packing": "40/6",
-   "price": 368.0,
+   "price": 383.0,
    "category": "handheld",
    "source_line": "10波霹雳雨               DAS 10              40/6     RM308.00",
    "image": "img/p/HB060.webp",
@@ -1945,11 +2004,12 @@
    "video_orientation": "horizontal",
    "video_title": "10波霹雳雨 - 10 Das Pili",
    "video_source": "Hunter Boom CNY 2026 catalog p.11, link on product card",
-   "carton_price": 368.0,
+   "carton_price": 383.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 294.0
   },
   {
    "sku": "HB061",
@@ -1957,7 +2017,7 @@
    "title": "15波奇幻魔术棒",
    "name_en": "DAS 15",
    "packing": "80/12",
-   "price": 524.0,
+   "price": 545.0,
    "category": "handheld",
    "source_line": "15波奇幻魔术棒              DAS 15             80/12     RM418.00",
    "image": "img/p/HB061.webp",
@@ -1971,11 +2031,12 @@
     390
    ],
    "image_source": "Hunter Boom CNY 2026 catalog page 11",
-   "carton_price": 524.0,
+   "carton_price": 545.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 419.0
   },
   {
    "sku": "HB062",
@@ -1983,7 +2044,7 @@
    "title": "20波奇幻魔术棒",
    "name_en": "DAS 20",
    "packing": "48/12",
-   "price": 415.0,
+   "price": 432.0,
    "category": "handheld",
    "source_line": "20波奇幻魔术棒                 DAS 20              48/12   RM348.00",
    "image": "img/p/HB062.webp",
@@ -2003,11 +2064,12 @@
    "video_orientation": "vertical",
    "video_title": "20波奇幻魔术弹 - 20 Das",
    "video_source": "Hunter Boom CNY 2026 catalog p.11, link on product card",
-   "carton_price": 415.0,
+   "carton_price": 432.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 332.0
   },
   {
    "sku": "HB063",
@@ -2015,7 +2077,7 @@
    "title": "30波奇幻魔术棒",
    "name_en": "DAS 30",
    "packing": "36/12",
-   "price": 407.0,
+   "price": 423.0,
    "category": "handheld",
    "source_line": "30波奇幻魔术棒                 DAS 30              36/12   RM348.00",
    "image": "img/p/HB063.webp",
@@ -2035,11 +2097,12 @@
    "video_orientation": "vertical",
    "video_title": "30波奇幻魔术弹 - 30 Das",
    "video_source": "Hunter Boom CNY 2026 catalog p.11, link on product card",
-   "carton_price": 407.0,
+   "carton_price": 423.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 325.0
   },
   {
    "sku": "HB064",
@@ -2047,7 +2110,7 @@
    "title": "舞龙棒",
    "name_en": "DRAGON FIREWORK",
    "packing": "40/1",
-   "price": 360.0,
+   "price": 375.0,
    "category": "handheld",
    "source_line": "舞龙棒              DRAGON FIREWORK           40/1    RM288.00",
    "image": "img/p/HB064.webp",
@@ -2067,11 +2130,12 @@
    "video_orientation": "vertical",
    "video_title": "舞龙棒 - Dragon Fireworks",
    "video_source": "Hunter Boom CNY 2026 catalog p.11, link on product card",
-   "carton_price": 360.0,
+   "carton_price": 375.0,
    "piece_qty": 40,
-   "loose_price": 12.6,
+   "loose_price": 14.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 288.0
   },
   {
    "sku": "HB065",
@@ -2079,7 +2143,7 @@
    "title": "手持五彩火炬",
    "name_en": "5C DRAGON FIREWORK",
    "packing": "40/2",
-   "price": 360.0,
+   "price": 375.0,
    "category": "handheld",
    "source_line": "手持五彩火炬           5C DRAGON FIREWORK          40/2    RM308.00",
    "image": "img/p/HB065.webp",
@@ -2099,11 +2163,12 @@
    "video_orientation": "vertical",
    "video_title": "手持五彩炬火 5 COLOR FIREWORKS",
    "video_source": "Hunter Boom CNY 2026 catalog p.11, link on product card",
-   "carton_price": 360.0,
+   "carton_price": 375.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 288.0
   },
   {
    "sku": "HB066",
@@ -2111,7 +2176,7 @@
    "title": "复仇联盟灭霸",
    "name_en": "TANUS VIP DAS",
    "packing": "8/1",
-   "price": 508.0,
+   "price": 661.0,
    "category": "handheld",
    "source_line": "复仇联盟灭霸               TANUS VIP DAS            8/1    RM508.00",
    "image": "img/p/HB066.webp",
@@ -2131,11 +2196,12 @@
    "video_orientation": "vertical",
    "video_title": "灭霸 THANOS",
    "video_source": "Hunter Boom CNY 2026 catalog p.12, link on product card",
-   "carton_price": 508.0,
+   "carton_price": 661.0,
    "piece_qty": 8,
-   "loose_price": 88.9,
+   "loose_price": 96.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 508.0
   },
   {
    "sku": "HB067",
@@ -2143,7 +2209,7 @@
    "title": "如意金箍棒",
    "name_en": "JIN GU STICK",
    "packing": "20/2",
-   "price": 594.0,
+   "price": 618.0,
    "category": "handheld",
    "source_line": "如意金箍棒                JIN GU STICK           20/2    RM490.00",
    "image": "img/p/HB067.webp",
@@ -2163,11 +2229,12 @@
    "video_orientation": "vertical",
    "video_title": "如意金箍棒 JIN GU STICK",
    "video_source": "Hunter Boom CNY 2026 catalog p.11, link on product card",
-   "carton_price": 594.0,
+   "carton_price": 618.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 475.0
   },
   {
    "sku": "HB068",
@@ -2175,7 +2242,7 @@
    "title": "拉环五色烟雾",
    "name_en": "SMOKE DETECTOR",
    "packing": "50/1",
-   "price": 392.0,
+   "price": 407.0,
    "category": "handheld",
    "source_line": "拉环五色烟雾              SMOKE DETECTOR           50/1    RM328.00",
    "image": "img/p/HB068.webp",
@@ -2195,11 +2262,12 @@
    "video_orientation": "vertical",
    "video_title": "拉环五色烟雾 5 COLOR SMOKE",
    "video_source": "Hunter Boom CNY 2026 catalog p.12, link on product card",
-   "carton_price": 392.0,
+   "carton_price": 407.0,
    "piece_qty": 50,
-   "loose_price": 10.98,
+   "loose_price": 12.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 313.0
   },
   {
    "sku": "HB069",
@@ -2207,7 +2275,7 @@
    "title": "888蓝色海洋加特林",
    "name_en": "888 SHOOT GATLING GUN",
    "packing": "12/1",
-   "price": 578.0,
+   "price": 752.0,
    "category": "fountain",
    "source_line": "888蓝色海洋加特林       888 SHOOT GATLING GUN        12/1    RM578.00",
    "image": null,
@@ -2217,11 +2285,12 @@
    "video_orientation": "vertical",
    "video_title": "888 蓝色海洋 加特林 Gatling",
    "video_source": "Hunter Boom official YouTube channel @HUNTERBOOMOFFICIAL, exact product title",
-   "carton_price": 578.0,
+   "carton_price": 752.0,
    "piece_qty": 12,
-   "loose_price": 67.43,
+   "loose_price": 73.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 578.0
   },
   {
    "sku": "HB070",
@@ -2229,7 +2298,7 @@
    "title": "1088黄金瀑布加特林",
    "name_en": "1088 SHOOT GATLING GUN",
    "packing": "12/1",
-   "price": 618.0,
+   "price": 804.0,
    "category": "fountain",
    "source_line": "1088黄金瀑布加特林      1088 SHOOT GATLING GUN       12/1    RM618.00",
    "image": null,
@@ -2239,11 +2308,12 @@
    "video_orientation": "vertical",
    "video_title": "1088 黄金瀑布 加特林 Gatling",
    "video_source": "Hunter Boom official YouTube channel @HUNTERBOOMOFFICIAL, exact product title",
-   "carton_price": 618.0,
+   "carton_price": 804.0,
    "piece_qty": 12,
-   "loose_price": 72.1,
+   "loose_price": 78.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 618.0
   },
   {
    "sku": "HB071",
@@ -2251,7 +2321,7 @@
    "title": "加特林 - 天降黄金",
    "name_en": "1088 GATLING GOLD EFFECT",
    "packing": "12/1",
-   "price": 532.0,
+   "price": 553.0,
    "category": "fountain",
    "source_line": "加特林 - 天降黄金      1088 GATLING GOLD EFFECT      12/1    RM438.00",
    "image": "img/p/HB071.webp",
@@ -2271,11 +2341,12 @@
    "video_orientation": "vertical",
    "video_title": "1088 加特林 天降黄金（GOLD）",
    "video_source": "Hunter Boom CNY 2026 catalog p.12, link on product card",
-   "carton_price": 532.0,
+   "carton_price": 553.0,
    "piece_qty": 12,
-   "loose_price": 62.07,
+   "loose_price": 68.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 425.0
   },
   {
    "sku": "HB072",
@@ -2283,7 +2354,7 @@
    "title": "加特林 - 大展红图",
    "name_en": "1288 GATLING RED EFFECT",
    "packing": "12/1",
-   "price": 548.0,
+   "price": 570.0,
    "category": "fountain",
    "source_line": "加特林 - 大展红图       1288 GATLING RED EFFECT      12/1    RM448.00",
    "image": "img/p/HB072.webp",
@@ -2303,11 +2374,12 @@
    "video_orientation": "vertical",
    "video_title": "1288 加特林 大展红图（RED）",
    "video_source": "Hunter Boom CNY 2026 catalog p.12, link on product card",
-   "carton_price": 548.0,
+   "carton_price": 570.0,
    "piece_qty": 12,
-   "loose_price": 63.93,
+   "loose_price": 69.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 438.0
   },
   {
    "sku": "HB073",
@@ -2315,7 +2387,7 @@
    "title": "加特林 - 粉色浪漫",
    "name_en": "1388 GATLING PINK EFFECT",
    "packing": "12/1",
-   "price": 563.0,
+   "price": 585.0,
    "category": "fountain",
    "source_line": "加特林 - 粉色浪漫       1388 GATLING PINK EFFECT     12/1    RM448.00",
    "image": "img/p/HB073.webp",
@@ -2335,11 +2407,12 @@
    "video_orientation": "vertical",
    "video_title": "1388 加特林 粉色浪漫（PINK）",
    "video_source": "Hunter Boom CNY 2026 catalog p.12, link on product card",
-   "carton_price": 563.0,
+   "carton_price": 585.0,
    "piece_qty": 12,
-   "loose_price": 65.68,
+   "loose_price": 71.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 450.0
   },
   {
    "sku": "HB074",
@@ -2347,7 +2420,7 @@
    "title": "一触即发 - 金钛柳墙",
    "name_en": "GOLDEN BLUE WALL EFFECT",
    "packing": "10/1",
-   "price": 517.0,
+   "price": 537.0,
    "category": "fountain",
    "source_line": "一触即发 - 金钛柳墙     GOLDEN BLUE WALL EFFECT        8/1    RM390.00",
    "image": "img/p/HB074.webp",
@@ -2367,11 +2440,12 @@
    "video_orientation": "vertical",
    "video_title": "一触即发 8/1 GOLDEN BLUE WALL",
    "video_source": "Hunter Boom CNY 2026 catalog p.12, link on product card",
-   "carton_price": 517.0,
+   "carton_price": 537.0,
    "piece_qty": 10,
-   "loose_price": 72.38,
+   "loose_price": 78.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 413.0
   },
   {
    "sku": "HB075",
@@ -2379,7 +2453,7 @@
    "title": "7寸冰淇淋",
    "name_en": "7'' ICE CREAM",
    "packing": "24/4",
-   "price": 618.0,
+   "price": 643.0,
    "category": "fountain",
    "source_line": "7寸冰淇淋                7'' ICE CREAM          24/4    RM488.00",
    "image": "img/p/HB075.webp",
@@ -2399,11 +2473,12 @@
    "video_orientation": "vertical",
    "video_title": "7寸冰淇淋 - 7 inch Ice Cream",
    "video_source": "Hunter Boom CNY 2026 catalog p.13, link on product card",
-   "carton_price": 618.0,
+   "carton_price": 643.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 494.0
   },
   {
    "sku": "HB076",
@@ -2411,7 +2486,7 @@
    "title": "10寸锥形花筒",
    "name_en": "10'' ICE CREAM",
    "packing": "10/2",
-   "price": 360.0,
+   "price": 375.0,
    "category": "fountain",
    "source_line": "10寸锥形花筒              10'' ICE CREAM          10/2    RM348.00",
    "image": "img/p/HB076.webp",
@@ -2431,11 +2506,12 @@
    "video_orientation": "vertical",
    "video_title": "10寸冰淇淋 10” ICE CREAM",
    "video_source": "Hunter Boom CNY 2026 catalog p.13, link on product card",
-   "carton_price": 360.0,
+   "carton_price": 375.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 288.0
   },
   {
    "sku": "HB077",
@@ -2443,7 +2519,7 @@
    "title": "13寸锥形花筒",
    "name_en": "13'' ICE CREAM",
    "packing": "8/2",
-   "price": 390.0,
+   "price": 507.0,
    "category": "fountain",
    "source_line": "13寸锥形花筒              13'' ICE CREAM           8/2    RM390.00",
    "image": "img/p/HB077.webp",
@@ -2463,11 +2539,12 @@
    "video_orientation": "vertical",
    "video_title": "13寸冰淇淋 - 13 inch Ice Cream",
    "video_source": "Hunter Boom CNY 2026 catalog p.13, link on product card",
-   "carton_price": 390.0,
+   "carton_price": 507.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 390.0
   },
   {
    "sku": "HB078",
@@ -2475,7 +2552,7 @@
    "title": "15寸锥形花筒",
    "name_en": "15'' ICE CREAM",
    "packing": "6/2",
-   "price": 415.0,
+   "price": 432.0,
    "category": "fountain",
    "source_line": "15寸锥形花筒              15'' ICE CREAM           6/2    RM360.00",
    "image": "img/p/HB078.webp",
@@ -2495,11 +2572,12 @@
    "video_orientation": "vertical",
    "video_title": "15寸冰淇淋 - 15 inch Ice Cream",
    "video_source": "Hunter Boom CNY 2026 catalog p.13, link on product card",
-   "carton_price": 415.0,
+   "carton_price": 432.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 332.0
   },
   {
    "sku": "HB079",
@@ -2507,7 +2585,7 @@
    "title": "巴黎铁塔喷泉13'",
    "name_en": "PARIS EIFFEL FOUNTAIN 13'",
    "packing": "16/1",
-   "price": 563.0,
+   "price": 585.0,
    "category": "fountain",
    "source_line": "巴黎铁塔喷泉13’       PARIS EIFFEL FOUNTAIN 13‘    16/1    RM420.00",
    "image": "img/p/HB079.webp",
@@ -2527,11 +2605,12 @@
    "video_orientation": "vertical",
    "video_title": "巴黎铁塔喷泉13寸",
    "video_source": "Hunter Boom CNY 2026 catalog p.13, link on product card",
-   "carton_price": 563.0,
+   "carton_price": 585.0,
    "piece_qty": 16,
-   "loose_price": 49.26,
+   "loose_price": 54.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 450.0
   },
   {
    "sku": "HB080",
@@ -2539,7 +2618,7 @@
    "title": "发财树",
    "name_en": "POKOK RAYA",
    "packing": "72/6",
-   "price": 572.0,
+   "price": 595.0,
    "category": "fountain",
    "source_line": "发财树                 POKOK RAYA             72/6    RM428.00",
    "image": "img/p/HB080.webp",
@@ -2559,11 +2638,12 @@
    "video_orientation": "horizontal",
    "video_title": "发财树 - Pokok Raya",
    "video_source": "Hunter Boom CNY 2026 catalog p.13, link on product card",
-   "carton_price": 572.0,
+   "carton_price": 595.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 457.0
   },
   {
    "sku": "HB081",
@@ -2571,7 +2651,7 @@
    "title": "超大发财树",
    "name_en": "POKOK RAYA BESAR",
    "packing": "40/4",
-   "price": 634.0,
+   "price": 660.0,
    "category": "fountain",
    "source_line": "超大发财树             POKOK RAYA BESAR          40/4    RM498.00",
    "image": "img/p/HB081.webp",
@@ -2591,11 +2671,12 @@
    "video_orientation": "vertical",
    "video_title": "超大发财树 POKOK RAYA BESAR",
    "video_source": "Hunter Boom CNY 2026 catalog p.13, link on product card",
-   "carton_price": 634.0,
+   "carton_price": 660.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 507.0
   },
   {
    "sku": "HB082",
@@ -2603,7 +2684,7 @@
    "title": "超级和生财",
    "name_en": "TRIANGLE FOUNTAIN",
    "packing": "40/1",
-   "price": 447.0,
+   "price": 465.0,
    "category": "fountain",
    "source_line": "超级和生财            TRIANGLE FOUNTAIN          40/1    RM348.00",
    "image": "img/p/HB082.webp",
@@ -2623,11 +2704,12 @@
    "video_orientation": "horizontal",
    "video_title": "和生财 - Fountain Tiga Segi",
    "video_source": "Hunter Boom CNY 2026 catalog p.13, link on product card",
-   "carton_price": 447.0,
+   "carton_price": 465.0,
    "piece_qty": 40,
-   "loose_price": 15.65,
+   "loose_price": 18.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 357.0
   },
   {
    "sku": "HB083",
@@ -2635,7 +2717,7 @@
    "title": "惊喜双色-红蓝",
    "name_en": "SURPRISE FOUNTAIN RED BLUE",
    "packing": "18/1",
-   "price": 447.0,
+   "price": 465.0,
    "category": "fountain",
    "source_line": "惊喜双色-红蓝       SURPRISE FOUNTAIN RED BLUE     18/1    RM378.00",
    "image": "img/p/HB083.webp",
@@ -2655,11 +2737,12 @@
    "video_orientation": "vertical",
    "video_title": "惊喜双色 BLUE & RED FOUNTAIN",
    "video_source": "Hunter Boom CNY 2026 catalog p.13, link on product card",
-   "carton_price": 447.0,
+   "carton_price": 465.0,
    "piece_qty": 18,
-   "loose_price": 34.77,
+   "loose_price": 38.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 357.0
   },
   {
    "sku": "HB084",
@@ -2667,7 +2750,7 @@
    "title": "孔雀开屏 '6管",
    "name_en": "PEACOCK '6 ROLL",
    "packing": "24/1",
-   "price": 418.0,
+   "price": 544.0,
    "category": "fountain",
    "source_line": "孔雀开屏 '6管            PEACOCK '6 ROLL          24/1    RM418.00",
    "image": "img/p/HB084.webp",
@@ -2687,11 +2770,12 @@
    "video_orientation": "vertical",
    "video_title": "孔雀开屏 - Peacock Fountain",
    "video_source": "Hunter Boom CNY 2026 catalog p.14, link on product card",
-   "carton_price": 418.0,
+   "carton_price": 544.0,
    "piece_qty": 24,
-   "loose_price": 24.38,
+   "loose_price": 27.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 418.0
   },
   {
    "sku": "HB085",
@@ -2699,7 +2783,7 @@
    "title": "孔雀下蛋",
    "name_en": "PEACOCK BERTELUR",
    "packing": "24/1",
-   "price": 532.0,
+   "price": 553.0,
    "category": "fountain",
    "source_line": "孔雀下蛋             PEACOCK BERTELUR          24/1    RM430.00",
    "image": "img/p/HB085.webp",
@@ -2719,11 +2803,12 @@
    "video_orientation": "vertical",
    "video_title": "孔雀下蛋 PEACOCK BERTELUR",
    "video_source": "Hunter Boom CNY 2026 catalog p.14, link on product card",
-   "carton_price": 532.0,
+   "carton_price": 553.0,
    "piece_qty": 24,
-   "loose_price": 31.03,
+   "loose_price": 35.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 425.0
   },
   {
    "sku": "HB086",
@@ -2731,7 +2816,7 @@
    "title": "母鸡下蛋",
    "name_en": "AYAM BERTELUR",
    "packing": "36/10",
-   "price": 454.0,
+   "price": 472.0,
    "category": "fountain",
    "source_line": "母鸡下蛋              AYAM BERTELUR            36/10   RM388.00",
    "image": "img/p/HB086.webp",
@@ -2751,11 +2836,12 @@
    "video_orientation": "vertical",
    "video_title": "母鸡下蛋 - Ayam Bertelur",
    "video_source": "Hunter Boom CNY 2026 catalog p.14, link on product card",
-   "carton_price": 454.0,
+   "carton_price": 472.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 363.0
   },
   {
    "sku": "HB087",
@@ -2763,7 +2849,7 @@
    "title": "满地珍珠",
    "name_en": "MINI ICE CREAM - PEARL",
    "packing": "48/10",
-   "price": 438.0,
+   "price": 455.0,
    "category": "fountain",
    "source_line": "满地珍珠           MINI ICE CREAM - PEARL      60/10   RM408.00",
    "image": "img/p/HB087.webp",
@@ -2783,11 +2869,12 @@
    "video_orientation": "vertical",
    "video_title": "满地珍珠 FULL OF PEARL",
    "video_source": "Hunter Boom CNY 2026 catalog p.14, link on product card",
-   "carton_price": 438.0,
+   "carton_price": 455.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 350.0
   },
   {
    "sku": "HB088",
@@ -2795,7 +2882,7 @@
    "title": "超级MILO罐",
    "name_en": "TIN MILO FOUNTAIN",
    "packing": "8/1",
-   "price": 320.0,
+   "price": 416.0,
    "category": "fountain",
    "source_line": "超级MILO罐           TIN MILO FOUNTAIN          8/1    RM320.00",
    "image": "img/p/HB088.webp",
@@ -2815,11 +2902,12 @@
    "video_orientation": "vertical",
    "video_title": "超级MILO罐 MILO GONG",
    "video_source": "Hunter Boom CNY 2026 catalog p.14, link on product card",
-   "carton_price": 320.0,
+   "carton_price": 416.0,
    "piece_qty": 8,
-   "loose_price": 56.0,
+   "loose_price": 60.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 320.0
   },
   {
    "sku": "HB089",
@@ -2827,7 +2915,7 @@
    "title": "微醺多巴胺(精品)",
    "name_en": "TIPSY DOPAMINE FOUNTAIN (PRO)",
    "packing": "3/12",
-   "price": 517.0,
+   "price": 537.0,
    "category": "fountain",
    "source_line": "微醺多巴胺(精品)     TIPSY DOPAMINE FOUNTAIN (PRO)   3/12    RM428.00",
    "image": "img/p/HB089.webp",
@@ -2847,11 +2935,12 @@
    "video_orientation": "vertical",
    "video_title": "微醺多巴胺喷泉 TIPSY DUOBA FOUNTAIN",
    "video_source": "Hunter Boom CNY 2026 catalog p.14, link on product card",
-   "carton_price": 517.0,
+   "carton_price": 537.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 413.0
   },
   {
    "sku": "HB090",
@@ -2859,7 +2948,7 @@
    "title": "魔法风车",
    "name_en": "MAGIC WINDMILL",
    "packing": "24/1",
-   "price": 517.0,
+   "price": 537.0,
    "category": "fountain",
    "source_line": "魔法风车              MAGIC WINDMILL           24/1    RM428.00",
    "image": "img/p/HB090.webp",
@@ -2879,11 +2968,12 @@
    "video_orientation": "vertical",
    "video_title": "魔法风车 MAGIC WINDMILL",
    "video_source": "Hunter Boom CNY 2026 catalog p.14, link on product card",
-   "carton_price": 517.0,
+   "carton_price": 537.0,
    "piece_qty": 24,
-   "loose_price": 30.16,
+   "loose_price": 33.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 413.0
   },
   {
    "sku": "HB091",
@@ -2891,7 +2981,7 @@
    "title": "南马四方来财",
    "name_en": "SOUTERN MAGIC CUBE",
    "packing": "18/1",
-   "price": 642.0,
+   "price": 667.0,
    "category": "fountain",
    "source_line": "南马四方来财            SOUTERN MAGIC CUBE         18/1    RM508.00",
    "image": "img/p/HB091.webp",
@@ -2911,11 +3001,12 @@
    "video_orientation": "vertical",
    "video_title": "南马四方来财 SOUTHERN MAGIC CUBE",
    "video_source": "Hunter Boom CNY 2026 catalog p.14, link on product card",
-   "carton_price": 642.0,
+   "carton_price": 667.0,
    "piece_qty": 18,
-   "loose_price": 49.93,
+   "loose_price": 54.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 513.0
   },
   {
    "sku": "HB092",
@@ -2923,7 +3014,7 @@
    "title": "南方虎金三角",
    "name_en": "SOUTERN TIGER EXTRA TRIANGLE",
    "packing": "12/1",
-   "price": 508.0,
+   "price": 661.0,
    "category": "fountain",
    "source_line": "南方虎金三角       SOUTERN TIGER EXTRA TRIANGLE    12/1    RM508.00",
    "image": "img/p/HB092.webp",
@@ -2943,11 +3034,12 @@
    "video_orientation": "vertical",
    "video_title": "南方虎金三角 TRIANGLE",
    "video_source": "Hunter Boom CNY 2026 catalog p.14, link on product card",
-   "carton_price": 508.0,
+   "carton_price": 661.0,
    "piece_qty": 12,
-   "loose_price": 59.27,
+   "loose_price": 64.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 508.0
   },
   {
    "sku": "HB093",
@@ -2955,7 +3047,7 @@
    "title": "上海京剧喷泉",
    "name_en": "PEKING OPERA FOUNTAIN",
    "packing": "25/1",
-   "price": 388.0,
+   "price": 505.0,
    "category": "fountain",
    "source_line": "上海京剧喷泉      PEKING OPERA FOUNTAIN     25/1      RM388.00",
    "image": "img/p/HB093.webp",
@@ -2975,11 +3067,12 @@
    "video_orientation": "vertical",
    "video_title": "京剧喷泉 PEKIN OPERA",
    "video_source": "Hunter Boom CNY 2026 catalog p.15, link on product card",
-   "carton_price": 388.0,
+   "carton_price": 505.0,
    "piece_qty": 25,
-   "loose_price": 21.73,
+   "loose_price": 24.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 388.0
   },
   {
    "sku": "HB094",
@@ -2987,7 +3080,7 @@
    "title": "火山爆发",
    "name_en": "VOLCANO FOUNTAIN",
    "packing": "18/1",
-   "price": 407.0,
+   "price": 423.0,
    "category": "fountain",
    "source_line": "火山爆发        VOLCANO FOUNTAIN         18/1      RM348.00",
    "image": "img/p/HB094.webp",
@@ -3007,11 +3100,12 @@
    "video_orientation": "vertical",
    "video_title": "火山爆发 VOLCANO FOUNTAIN",
    "video_source": "Hunter Boom CNY 2026 catalog p.15, link on product card",
-   "carton_price": 407.0,
+   "carton_price": 423.0,
    "piece_qty": 18,
-   "loose_price": 31.66,
+   "loose_price": 35.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 325.0
   },
   {
    "sku": "HB095",
@@ -3019,7 +3113,7 @@
    "title": "超级黄金树",
    "name_en": "GOLDEN TREE FOUNTAIN",
    "packing": "24/1",
-   "price": 517.0,
+   "price": 537.0,
    "category": "fountain",
    "source_line": "超级黄金树       GOLDEN TREE FOUNTAIN      24/1      RM430.00",
    "image": "img/p/HB095.webp",
@@ -3039,11 +3133,12 @@
    "video_orientation": "vertical",
    "video_title": "黄金树 GOLDEN TREE",
    "video_source": "Hunter Boom CNY 2026 catalog p.15, link on product card",
-   "carton_price": 517.0,
+   "carton_price": 537.0,
    "piece_qty": 24,
-   "loose_price": 30.16,
+   "loose_price": 33.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 413.0
   },
   {
    "sku": "HB096",
@@ -3051,7 +3146,7 @@
    "title": "狼嚎喷泉",
    "name_en": "WOLF KING FOUNTAIN",
    "packing": "12/1",
-   "price": 469.0,
+   "price": 488.0,
    "category": "fountain",
    "source_line": "狼嚎喷泉        WOLF KING FOUNTAIN       12/1      RM318.00",
    "image": "img/p/HB096.webp",
@@ -3071,11 +3166,12 @@
    "video_orientation": "vertical",
    "video_title": "狼嚎喷泉花筒 WOLF FOUNTAIN",
    "video_source": "Hunter Boom CNY 2026 catalog p.15, link on product card",
-   "carton_price": 469.0,
+   "carton_price": 488.0,
    "piece_qty": 12,
-   "loose_price": 54.72,
+   "loose_price": 60.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 375.0
   },
   {
    "sku": "HB097",
@@ -3083,7 +3179,7 @@
    "title": "爱情伞",
    "name_en": "LOVE UMBRELLA",
    "packing": "6/2",
-   "price": 490.0,
+   "price": 637.0,
    "category": "fountain",
    "source_line": "爱情伞          LOVE UMBRELLA           6/2      RM490.00",
    "image": "img/p/HB097.webp",
@@ -3103,11 +3199,12 @@
    "video_orientation": "vertical",
    "video_title": "爱情伞 LOVE UMBRELLA",
    "video_source": "Hunter Boom CNY 2026 catalog p.15, link on product card",
-   "carton_price": 490.0,
+   "carton_price": 637.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 490.0
   },
   {
    "sku": "HB098",
@@ -3115,7 +3212,7 @@
    "title": "龙蛋",
    "name_en": "NAGA (1.0)",
    "packing": "72/12/12",
-   "price": 594.0,
+   "price": 618.0,
    "category": "fountain",
    "source_line": "龙蛋              NAGA (1.0)        72/12/12    RM460.00",
    "image": "img/p/HB098.webp",
@@ -3135,11 +3232,12 @@
    "video_orientation": "horizontal",
    "video_title": "龙蛋 - Naga",
    "video_source": "Hunter Boom CNY 2026 catalog p.16, link on product card",
-   "carton_price": 594.0,
+   "carton_price": 618.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 475.0
   },
   {
    "sku": "HB099",
@@ -3147,7 +3245,7 @@
    "title": "超大龙蛋",
    "name_en": "NAGA BESAR (1.4)",
    "packing": "36/12/12",
-   "price": 579.0,
+   "price": 602.0,
    "category": "fountain",
    "source_line": "超大龙蛋          NAGA BESAR (1.4)     36/12/12    RM448.00",
    "image": "img/p/HB099.webp",
@@ -3167,11 +3265,12 @@
    "video_orientation": "horizontal",
    "video_title": "超大龙蛋 - Naga Besar",
    "video_source": "Hunter Boom CNY 2026 catalog p.16, link on product card",
-   "carton_price": 579.0,
+   "carton_price": 602.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 463.0
   },
   {
    "sku": "HB100",
@@ -3179,7 +3278,7 @@
    "title": "金玉满堂",
    "name_en": "NAGA (3 MINIT)",
    "packing": "60/6",
-   "price": 415.0,
+   "price": 432.0,
    "category": "fountain",
    "source_line": "金玉满堂           NAGA (3 MINIT)        60/6      RM348.00",
    "image": "img/p/HB100.webp",
@@ -3199,11 +3298,12 @@
    "video_orientation": "vertical",
    "video_title": "金玉满堂 - Naga 3 Minit",
    "video_source": "Hunter Boom CNY 2026 catalog p.16, link on product card",
-   "carton_price": 415.0,
+   "carton_price": 432.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 332.0
   },
   {
    "sku": "HB101",
@@ -3211,7 +3311,7 @@
    "title": "超大金玉满堂",
    "name_en": "NAGA BESAR (3 MINIT)",
    "packing": "30/4",
-   "price": 478.0,
+   "price": 497.0,
    "category": "fountain",
    "source_line": "超大金玉满堂       NAGA BESAR (3 MINIT)     30/4      RM398.00",
    "image": "img/p/HB101.webp",
@@ -3231,11 +3331,12 @@
    "video_orientation": "vertical",
    "video_title": "大号金玉满堂 NAGA BESAR 3MIN",
    "video_source": "Hunter Boom CNY 2026 catalog p.16, link on product card",
-   "carton_price": 478.0,
+   "carton_price": 497.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 382.0
   },
   {
    "sku": "HB102",
@@ -3243,7 +3344,7 @@
    "title": "坦克车",
    "name_en": "TANK",
    "packing": "30/12",
-   "price": 548.0,
+   "price": 570.0,
    "category": "fly",
    "source_line": "坦克车               TANK             30/12      RM598.00",
    "image": "img/p/HB102.webp",
@@ -3263,11 +3364,12 @@
    "video_orientation": "vertical",
    "video_title": "坦克车带炸 TANK",
    "video_source": "Hunter Boom CNY 2026 catalog p.16, link on product card",
-   "carton_price": 548.0,
+   "carton_price": 570.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 438.0
   },
   {
    "sku": "HB103",
@@ -3275,7 +3377,7 @@
    "title": "悟空",
    "name_en": "WU KONG",
    "packing": "45/30",
-   "price": 500.0,
+   "price": 520.0,
    "category": "fly",
    "source_line": "悟空              WU KONG            45/30      RM420.00",
    "image": "img/p/HB103.webp",
@@ -3295,11 +3397,12 @@
    "video_orientation": "vertical",
    "video_title": "悟空 WUKONG",
    "video_source": "Hunter Boom CNY 2026 catalog p.17, link on product card",
-   "carton_price": 500.0,
+   "carton_price": 520.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 400.0
   },
   {
    "sku": "HB104",
@@ -3307,7 +3410,7 @@
    "title": "超级大黄蜂",
    "name_en": "SUPER BEE",
    "packing": "60/12",
-   "price": 430.0,
+   "price": 559.0,
    "category": "fly",
    "source_line": "超级大黄蜂             SUPER BEE          60/12      RM430.00",
    "image": "img/p/HB104.webp",
@@ -3327,11 +3430,12 @@
    "video_orientation": "vertical",
    "video_title": "大黄峰 - Super Bee",
    "video_source": "Hunter Boom CNY 2026 catalog p.17, link on product card",
-   "carton_price": 430.0,
+   "carton_price": 559.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 430.0
   },
   {
    "sku": "HB105",
@@ -3339,7 +3443,7 @@
    "title": "响天雷(小)",
    "name_en": "THUNDER CLAP (SMALL)",
    "packing": "40/20/3",
-   "price": 678.0,
+   "price": 882.0,
    "category": "fly",
    "source_line": "响天雷(小)     THUNDER CLAP (SMALL)     40/20/3    RM678.00",
    "image": "img/p/HB105.webp",
@@ -3359,11 +3463,12 @@
    "video_orientation": "horizontal",
    "video_title": "炸珠响天雷 （小） - Thunder Clap S",
    "video_source": "Hunter Boom CNY 2026 catalog p.17, link on product card",
-   "carton_price": 678.0,
+   "carton_price": 882.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 678.0
   },
   {
    "sku": "HB106",
@@ -3371,7 +3476,7 @@
    "title": "响天雷(大)",
    "name_en": "THUNDER CLAP (BIG)",
    "packing": "30/20/3",
-   "price": 660.0,
+   "price": 858.0,
    "category": "fly",
    "source_line": "响天雷(大)       THUNDER CLAP (BIG)     30/20/3    RM660.00",
    "image": "img/p/HB106.webp",
@@ -3391,11 +3496,12 @@
    "video_orientation": "horizontal",
    "video_title": "炸珠响天雷 （大） - Thunder Clap B",
    "video_source": "Hunter Boom CNY 2026 catalog p.17, link on product card",
-   "carton_price": 660.0,
+   "carton_price": 858.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 660.0
   },
   {
    "sku": "HB107",
@@ -3403,7 +3509,7 @@
    "title": "消声月旅行",
    "name_en": "MOON",
    "packing": "48/12/12",
-   "price": 698.0,
+   "price": 908.0,
    "category": "fly",
    "source_line": "消声月旅行               MOON            48/12/12    RM698.00",
    "image": "img/p/HB107.webp",
@@ -3423,11 +3529,12 @@
    "video_orientation": "horizontal",
    "video_title": "消响月旅行 - Moon Rocket",
    "video_source": "Hunter Boom CNY 2026 catalog p.17, link on product card",
-   "carton_price": 698.0,
+   "carton_price": 908.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 698.0
   },
   {
    "sku": "HB108",
@@ -3435,7 +3542,7 @@
    "title": "50发飞天鼠",
    "name_en": "TIKUS 50",
    "packing": "30/2",
-   "price": 337.0,
+   "price": 350.0,
    "category": "fly",
    "source_line": "50发飞天鼠             TIKUS 50           30/2      RM318.00",
    "image": "img/p/HB108.webp",
@@ -3455,11 +3562,12 @@
    "video_orientation": "horizontal",
    "video_title": "50发飞天鼠 - 50 Tikus",
    "video_source": "Hunter Boom CNY 2026 catalog p.17, link on product card",
-   "carton_price": 337.0,
+   "carton_price": 350.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 269.0
   },
   {
    "sku": "HB109",
@@ -3467,7 +3575,7 @@
    "title": "100发星空美人",
    "name_en": "100 MAGIC TIKUS",
    "packing": "36/1",
-   "price": 493.0,
+   "price": 513.0,
    "category": "fly",
    "source_line": "100发星空美人        100 MAGIC TIKUS        36/1      RM398.00",
    "image": "img/p/HB109.webp",
@@ -3487,11 +3595,12 @@
    "video_orientation": "vertical",
    "video_title": "100发闪亮美人 - 100 Tikus",
    "video_source": "Hunter Boom CNY 2026 catalog p.17, link on product card",
-   "carton_price": 493.0,
+   "carton_price": 513.0,
    "piece_qty": 36,
-   "loose_price": 19.17,
+   "loose_price": 21.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 394.0
   },
   {
    "sku": "HB110",
@@ -3499,7 +3608,7 @@
    "title": "狼嚎火箭",
    "name_en": "WOLF ROCKET",
    "packing": "20/6",
-   "price": 548.0,
+   "price": 570.0,
    "category": "fly",
    "source_line": "狼嚎火箭           WOLF ROCKET           20/6      RM448.00",
    "image": "img/p/HB110.webp",
@@ -3519,11 +3628,12 @@
    "video_orientation": "vertical",
    "video_title": "狼嚎火箭 WOLF ROCKET",
    "video_source": "Hunter Boom CNY 2026 catalog p.17, link on product card",
-   "carton_price": 548.0,
+   "carton_price": 570.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 438.0
   },
   {
    "sku": "HB111",
@@ -3531,7 +3641,7 @@
    "title": "混合火箭",
    "name_en": "ROCKET MIX",
    "packing": "24/7",
-   "price": 579.0,
+   "price": 602.0,
    "category": "fly",
    "source_line": "混合火箭            ROCKET MIX           24/7      RM448.00",
    "image": "img/p/HB111.webp",
@@ -3551,11 +3661,12 @@
    "video_orientation": "vertical",
    "video_title": "混合火箭 ROCKET MIX",
    "video_source": "Hunter Boom CNY 2026 catalog p.17, link on product card",
-   "carton_price": 579.0,
+   "carton_price": 602.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 463.0
   },
   {
    "sku": "HB112",
@@ -3563,7 +3674,7 @@
    "title": "无人机",
    "name_en": "DRONE",
    "packing": "12/1",
-   "price": 438.0,
+   "price": 455.0,
    "category": "fly",
    "source_line": "无人机              DRONE              12/1      RM368.00",
    "image": "img/p/HB112.webp",
@@ -3583,11 +3694,12 @@
    "video_orientation": "vertical",
    "video_title": "无人机 DRONE",
    "video_source": "Hunter Boom CNY 2026 catalog p.18, link on product card",
-   "carton_price": 438.0,
+   "carton_price": 455.0,
    "piece_qty": 12,
-   "loose_price": 51.1,
+   "loose_price": 56.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 350.0
   },
   {
    "sku": "HB113",
@@ -3595,7 +3707,7 @@
    "title": "降落伞",
    "name_en": "PAYUNG TERJUN",
    "packing": "24/10",
-   "price": 348.0,
+   "price": 453.0,
    "category": "fly",
    "source_line": "降落伞          PAYUNG TERJUN         24/10      RM348.00",
    "image": "img/p/HB113.webp",
@@ -3615,11 +3727,12 @@
    "video_orientation": "vertical",
    "video_title": "降落伞 - Payung Terjun",
    "video_source": "Hunter Boom CNY 2026 catalog p.18, link on product card",
-   "carton_price": 348.0,
+   "carton_price": 453.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 348.0
   },
   {
    "sku": "HB114",
@@ -3627,7 +3740,7 @@
    "title": "蓄力闪频(加强版)",
    "name_en": "STROBE (EXTRA PRO)",
    "packing": "12/2",
-   "price": 748.0,
+   "price": 973.0,
    "category": "fly",
    "source_line": "蓄力闪频(加强版)      STROBE (EXTRA PRO)      12/2      RM748.00",
    "image": "img/p/HB114.webp",
@@ -3647,11 +3760,12 @@
    "video_orientation": "vertical",
    "video_title": "闪屏火箭 加强版 STROBE EXTRA PRO",
    "video_source": "Hunter Boom CNY 2026 catalog p.18, link on product card",
-   "carton_price": 748.0,
+   "carton_price": 973.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 748.0
   },
   {
    "sku": "HB115",
@@ -3659,7 +3773,7 @@
    "title": "三层飞机",
    "name_en": "THRIPLE FLY AEROPLANE",
    "packing": "24/4",
-   "price": 469.0,
+   "price": 488.0,
    "category": "fly",
    "source_line": "三层飞机       THRIPLE FLY AEROPLANE     36/4      RM528.00",
    "image": "img/p/HB115.webp",
@@ -3679,11 +3793,12 @@
    "video_orientation": "vertical",
    "video_title": "三层飞机 TRIPLE FLY AEROPLANE",
    "video_source": "Hunter Boom CNY 2026 catalog p.18, link on product card",
-   "carton_price": 469.0,
+   "carton_price": 488.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 375.0
   },
   {
    "sku": "HB116",
@@ -3691,7 +3806,7 @@
    "title": "一飞冲天",
    "name_en": "1 SHOT TO THE SKY",
    "packing": "36/24",
-   "price": 500.0,
+   "price": 520.0,
    "category": "fly",
    "source_line": "一飞冲天         1 SHOT TO THE SKY      36/24      RM408.00",
    "image": "img/p/HB116.webp",
@@ -3711,11 +3826,12 @@
    "video_orientation": "vertical",
    "video_title": "一飞冲天 1 SHOT TO THE SKY",
    "video_source": "Hunter Boom CNY 2026 catalog p.18, link on product card",
-   "carton_price": 500.0,
+   "carton_price": 520.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 400.0
   },
   {
    "sku": "HB117",
@@ -3723,7 +3839,7 @@
    "title": "甲壳虫",
    "name_en": "LADYBIRD",
    "packing": "60/3",
-   "price": 594.0,
+   "price": 618.0,
    "category": "fly",
    "source_line": "甲壳虫             LADYBIRD            60/3      RM488.00",
    "image": "img/p/HB117.webp",
@@ -3743,11 +3859,12 @@
    "video_orientation": "vertical",
    "video_title": "甲壳虫 LADYBIRD",
    "video_source": "Hunter Boom CNY 2026 catalog p.18, link on product card",
-   "carton_price": 594.0,
+   "carton_price": 618.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 475.0
   },
   {
    "sku": "HB118",
@@ -3755,7 +3872,7 @@
    "title": "水母",
    "name_en": "UFO",
    "packing": "20/10",
-   "price": 360.0,
+   "price": 375.0,
    "category": "fly",
    "source_line": "水母                 UFO             20/10      RM328.00",
    "image": "img/p/HB118.webp",
@@ -3775,11 +3892,12 @@
    "video_orientation": "horizontal",
    "video_title": "水母 - UFO",
    "video_source": "Hunter Boom CNY 2026 catalog p.18, link on product card",
-   "carton_price": 360.0,
+   "carton_price": 375.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 288.0
   },
   {
    "sku": "HB119",
@@ -3787,7 +3905,7 @@
    "title": "超级大水母",
    "name_en": "SUPER UFO",
    "packing": "20/5",
-   "price": 278.0,
+   "price": 362.0,
    "category": "fly",
    "source_line": "超级大水母             SUPER UFO           20/5      RM278.00",
    "image": "img/p/HB119.webp",
@@ -3807,11 +3925,12 @@
    "video_orientation": "vertical",
    "video_title": "超级大水母 SUPER UFO",
    "video_source": "Hunter Boom CNY 2026 catalog p.18, link on product card",
-   "carton_price": 278.0,
+   "carton_price": 362.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 278.0
   },
   {
    "sku": "HB120",
@@ -3819,7 +3938,7 @@
    "title": "49发花海 AB混装",
    "name_en": "49 MAGIC SHOOT CAKE",
    "packing": "18/1",
-   "price": 478.0,
+   "price": 497.0,
    "category": "cake",
    "source_line": "49发花海 AB混装    49 MAGIC SHOOT CAKE      18/1      RM390.00",
    "image": "img/p/HB120.webp",
@@ -3839,11 +3958,12 @@
    "video_orientation": "vertical",
    "video_title": "49发花海 B - 49 Magic Shots B",
    "video_source": "Hunter Boom CNY 2026 catalog p.18, link on product card",
-   "carton_price": 478.0,
+   "carton_price": 497.0,
    "piece_qty": 18,
-   "loose_price": 37.18,
+   "loose_price": 41.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 382.0
   },
   {
    "sku": "HB121",
@@ -3851,7 +3971,7 @@
    "title": "单响火柴炮 - 小箱",
    "name_en": "MATCHES (1)",
    "packing": "30/60/10",
-   "price": 360.0,
+   "price": 375.0,
    "category": "sound",
    "source_line": "单响火柴炮 - 小箱        MATCHES (1)        30/60/10    RM308.00",
    "image": "img/p/HB121.webp",
@@ -3871,11 +3991,12 @@
    "video_orientation": "horizontal",
    "video_title": "特响火柴炮 - Mancis",
    "video_source": "Hunter Boom CNY 2026 catalog p.19, link on product card",
-   "carton_price": 360.0,
+   "carton_price": 375.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 288.0
   },
   {
    "sku": "HB122",
@@ -3883,7 +4004,7 @@
    "title": "火柴炮 (双响)",
    "name_en": "MATCHES (2)",
    "packing": "50/10/20",
-   "price": 282.0,
+   "price": 293.0,
    "category": "sound",
    "source_line": "火柴炮 (双响)         MATCHES (2)        50/10/20    RM248.00",
    "image": "img/p/HB122.webp",
@@ -3897,11 +4018,12 @@
     391
    ],
    "image_source": "Hunter Boom CNY 2026 catalog page 19",
-   "carton_price": 282.0,
+   "carton_price": 293.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 225.0
   },
   {
    "sku": "HB123",
@@ -3909,7 +4031,7 @@
    "title": "顺利红",
    "name_en": "CILI PADI",
    "packing": "200/10/26",
-   "price": 375.0,
+   "price": 390.0,
    "category": "sound",
    "source_line": "顺利红              CILI PADI        300/10/26   RM428.00",
    "image": "img/p/HB123.webp",
@@ -3929,11 +4051,12 @@
    "video_orientation": "horizontal",
    "video_title": "顺利红 - Cili Padi",
    "video_source": "Hunter Boom CNY 2026 catalog p.19, link on product card",
-   "carton_price": 375.0,
+   "carton_price": 390.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 300.0
   },
   {
    "sku": "HB124",
@@ -3941,7 +4064,7 @@
    "title": "七色彩烟火柴炮 (1.0)",
    "name_en": "7 COLOUR SMOKE MANCIS (1.0)",
    "packing": "20/10/14",
-   "price": 375.0,
+   "price": 390.0,
    "category": "sound",
    "source_line": "七色彩烟火柴炮 (1.0)       7 COLOUR SMOKE MANCIS (1.0)      20/10/14   RM328.00",
    "image": "img/p/HB124.webp",
@@ -3961,11 +4084,12 @@
    "video_orientation": "vertical",
    "video_title": "七色彩烟火柴炮 7 COLOR MANCIS",
    "video_source": "Hunter Boom CNY 2026 catalog p.19, link on product card",
-   "carton_price": 375.0,
+   "carton_price": 390.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 300.0
   },
   {
    "sku": "HB125",
@@ -3973,7 +4097,7 @@
    "title": "小号雨打芭蕉",
    "name_en": "BANANA KECIL",
    "packing": "60/6",
-   "price": 392.0,
+   "price": 407.0,
    "category": "sound",
    "source_line": "小号雨打芭蕉                   BANANA KECIL               60/6     RM328.00",
    "image": "img/p/HB125.webp",
@@ -3993,11 +4117,12 @@
    "video_orientation": "horizontal",
    "video_title": "小号雨打芭蕉 - Banana Kecil",
    "video_source": "Hunter Boom CNY 2026 catalog p.19, link on product card",
-   "carton_price": 392.0,
+   "carton_price": 407.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 313.0
   },
   {
    "sku": "HB126",
@@ -4005,7 +4130,7 @@
    "title": "混合雨打芭蕉 (1.5)",
    "name_en": "BANANA BESAR (1.5)",
    "packing": "24/6",
-   "price": 563.0,
+   "price": 585.0,
    "category": "sound",
    "source_line": "混合雨打芭蕉 (1.5)            BANANA BESAR (1.5)            24/6     RM438.00",
    "image": "img/p/HB126.webp",
@@ -4025,11 +4150,12 @@
    "video_orientation": "horizontal",
    "video_title": "大号雨打芭蕉 - Banana Besar",
    "video_source": "Hunter Boom CNY 2026 catalog p.19, link on product card",
-   "carton_price": 563.0,
+   "carton_price": 585.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 450.0
   },
   {
    "sku": "HB127",
@@ -4037,7 +4163,7 @@
    "title": "飞天狼雨打芭蕉",
    "name_en": "WOLF BANANA HUJAN",
    "packing": "36/6",
-   "price": 704.0,
+   "price": 732.0,
    "category": "sound",
    "source_line": "飞天狼雨打芭蕉               WOLF BANANA HUJAN              36/6     RM578.00",
    "image": "img/p/HB127.webp",
@@ -4057,11 +4183,12 @@
    "video_orientation": "vertical",
    "video_title": "飞天狼雨打芭蕉（狼嚎） BANANA WOLF",
    "video_source": "Hunter Boom CNY 2026 catalog p.19, link on product card",
-   "carton_price": 704.0,
+   "carton_price": 732.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 563.0
   },
   {
    "sku": "HB128",
@@ -4069,7 +4196,7 @@
    "title": "一炮四响雨打芭蕉",
    "name_en": "ONE SHOT 4 SOUND BANANA",
    "packing": "24/1",
-   "price": 430.0,
+   "price": 448.0,
    "category": "sound",
    "source_line": "一炮四响雨打芭蕉           ONE SHOT 4 SOUND BANANA           24/1     RM390.00",
    "image": "img/p/HB128.webp",
@@ -4089,11 +4216,12 @@
    "video_orientation": "vertical",
    "video_title": "一炮四响 1 SHOT 4 SOUND",
    "video_source": "Hunter Boom CNY 2026 catalog p.19, link on product card",
-   "carton_price": 430.0,
+   "carton_price": 448.0,
    "piece_qty": 24,
-   "loose_price": 25.08,
+   "loose_price": 27.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 344.0
   },
   {
    "sku": "HB129",
@@ -4101,7 +4229,7 @@
    "title": "天地双响 (小)",
    "name_en": "THUNDER KING (SMALL)",
    "packing": "72/6",
-   "price": 438.0,
+   "price": 455.0,
    "category": "sound",
    "source_line": "天地双响 (小)             THUNDER KING (SMALL)           72/6     RM360.00",
    "image": "img/p/HB129.webp",
@@ -4121,11 +4249,12 @@
    "video_orientation": "vertical",
    "video_title": "天地双响 （小） - Thunder King Small",
    "video_source": "Hunter Boom CNY 2026 catalog p.20, link on product card",
-   "carton_price": 438.0,
+   "carton_price": 455.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 350.0
   },
   {
    "sku": "HB130",
@@ -4133,7 +4262,7 @@
    "title": "天地双响 (大)",
    "name_en": "THUNDER KING (BIG)",
    "packing": "48/6",
-   "price": 469.0,
+   "price": 488.0,
    "category": "sound",
    "source_line": "天地双响 (大)              THUNDER KING (BIG)            48/6     RM388.00",
    "image": "img/p/HB130.webp",
@@ -4153,11 +4282,12 @@
    "video_orientation": "vertical",
    "video_title": "天地双响（大） - Thunder King Big",
    "video_source": "Hunter Boom CNY 2026 catalog p.20, link on product card",
-   "carton_price": 469.0,
+   "carton_price": 488.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 375.0
   },
   {
    "sku": "HB131",
@@ -4165,7 +4295,7 @@
    "title": "8波罗马烛光",
    "name_en": "8 DAS ROMAN CANDLE",
    "packing": "30/3",
-   "price": 532.0,
+   "price": 553.0,
    "category": "fly",
    "source_line": "8波罗马烛光               8 DAS ROMAN CANDLE             30/3     RM438.00",
    "image": "img/p/HB131.webp",
@@ -4185,11 +4315,12 @@
    "video_orientation": "vertical",
    "video_title": "8波罗马烛光 - 8 Shots Roman Candal",
    "video_source": "Hunter Boom CNY 2026 catalog p.20, link on product card",
-   "carton_price": 532.0,
+   "carton_price": 553.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 425.0
   },
   {
    "sku": "HB132",
@@ -4197,7 +4328,7 @@
    "title": "1.75 小炮弹",
    "name_en": "OSAMA1.75",
    "packing": "12/12",
-   "price": 469.0,
+   "price": 488.0,
    "category": "sound",
    "source_line": "1.75 小炮弹                OSAMA1.75                12/12     RM398.00",
    "image": "img/p/HB132.webp",
@@ -4217,11 +4348,12 @@
    "video_orientation": "vertical",
    "video_title": "1.75寸 小炮弹 - Osama",
    "video_source": "Hunter Boom CNY 2026 catalog p.20, link on product card",
-   "carton_price": 469.0,
+   "carton_price": 488.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 375.0
   },
   {
    "sku": "HB133",
@@ -4229,16 +4361,17 @@
    "title": "(熊炮) 雷王",
    "name_en": "(Bearboom) THUNDER KING",
    "packing": "72/6",
-   "price": 460.0,
+   "price": 598.0,
    "category": "bear",
    "published": false,
    "source_line": "(熊炮) 雷王           (Bearboom) THUNDER KING          72/6     RM460.00",
    "image": null,
-   "carton_price": 460.0,
+   "carton_price": 598.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 460.0
   },
   {
    "sku": "HB134",
@@ -4246,16 +4379,17 @@
    "title": "(熊炮) 花开雪莲",
    "name_en": "(Bearboom) TAYCAN SPARKLE",
    "packing": "12/1",
-   "price": 648.0,
+   "price": 843.0,
    "category": "bear",
    "published": false,
    "source_line": "(熊炮) 花开雪莲          (Bearboom) TAYCAN SPARKLE         12/1     RM648.00",
    "image": null,
-   "carton_price": 648.0,
+   "carton_price": 843.0,
    "piece_qty": 12,
-   "loose_price": 75.6,
+   "loose_price": 81.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 648.0
   },
   {
    "sku": "HB135",
@@ -4263,16 +4397,17 @@
    "title": "(熊炮) 大风车",
    "name_en": "(Bearboom) KIPAS FOUNTAIN",
    "packing": "12/3",
-   "price": 640.0,
+   "price": 832.0,
    "category": "bear",
    "published": false,
    "source_line": "(熊炮) 大风车          (Bearboom) KIPAS FOUNTAIN         12/3     RM640.00",
    "image": null,
-   "carton_price": 640.0,
+   "carton_price": 832.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 640.0
   },
   {
    "sku": "HB136",
@@ -4280,16 +4415,17 @@
    "title": "(熊炮) 仙女棒喷泉",
    "name_en": "(Bearboom) MAGIC FOUNTAIN",
    "packing": "20/4",
-   "price": 710.0,
+   "price": 923.0,
    "category": "bear",
    "published": false,
    "source_line": "(熊炮) 仙女棒喷泉         (Bearboom) MAGIC FOUNTAIN         20/4     RM710.00",
    "image": null,
-   "carton_price": 710.0,
+   "carton_price": 923.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 710.0
   },
   {
    "sku": "HB137",
@@ -4297,16 +4433,17 @@
    "title": "(熊炮) 雪花瀑布",
    "name_en": "(Bearboom) WATERFALL SUNSET",
    "packing": "60/5",
-   "price": 510.0,
+   "price": 663.0,
    "category": "bear",
    "published": false,
    "source_line": "(熊炮) 雪花瀑布         (Bearboom) WATERFALL SUNSET        60/5     RM510.00",
    "image": null,
-   "carton_price": 510.0,
+   "carton_price": 663.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 510.0
   },
   {
    "sku": "HB138",
@@ -4314,16 +4451,17 @@
    "title": "(熊炮) 大蝴蝶",
    "name_en": "(Bearboom) BIG BUTTERFLY",
    "packing": "36/6",
-   "price": 485.0,
+   "price": 631.0,
    "category": "bear",
    "published": false,
    "source_line": "(熊炮) 大蝴蝶           (Bearboom) BIG BUTTERFLY         36/6     RM485.00",
    "image": null,
-   "carton_price": 485.0,
+   "carton_price": 631.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 485.0
   },
   {
    "sku": "HB139",
@@ -4331,16 +4469,17 @@
    "title": "(熊炮) 五色彩烟筒",
    "name_en": "(Bearboom) SMOKE 5 COLOR",
    "packing": "50/5",
-   "price": 648.0,
+   "price": 843.0,
    "category": "bear",
    "published": false,
    "source_line": "(熊炮) 五色彩烟筒          (Bearboom) SMOKE 5 COLOR         50/5     RM648.00",
    "image": null,
-   "carton_price": 648.0,
+   "carton_price": 843.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 648.0
   },
   {
    "sku": "HB140",
@@ -4348,7 +4487,7 @@
    "title": "纸筒4寸16发盆花 - 麒麟呈祥",
    "name_en": "4''16 SHOOT CAKE PAPER",
    "packing": "40/1",
-   "price": 418.0,
+   "price": 544.0,
    "category": "cake",
    "source_line": "纸筒4寸16发盆花 - 麒麟呈祥         4''16 SHOOT CAKE PAPER          40/1     RM418.00",
    "image": "img/p/HB140.webp",
@@ -4368,11 +4507,12 @@
    "video_orientation": "vertical",
    "video_title": "4寸高16发 麒麟呈祥 - 4inch H 16 Shots",
    "video_source": "Hunter Boom CNY 2026 catalog p.22, link on product card",
-   "carton_price": 418.0,
+   "carton_price": 544.0,
    "piece_qty": 40,
-   "loose_price": 14.63,
+   "loose_price": 16.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 418.0
   },
   {
    "sku": "HB141",
@@ -4380,7 +4520,7 @@
    "title": "纸筒4寸25发盆花 - 玄武庄重",
    "name_en": "4''25 SHOOT CAKE PAPER",
    "packing": "24/1",
-   "price": 478.0,
+   "price": 497.0,
    "category": "cake",
    "source_line": "纸筒4寸25发盆花 - 玄武庄重         4''25 SHOOT CAKE PAPER          24/1     RM378.00",
    "image": "img/p/HB141.webp",
@@ -4400,11 +4540,12 @@
    "video_orientation": "vertical",
    "video_title": "4寸高25发 玄武庄重 - 4inch H 25 Shots",
    "video_source": "Hunter Boom CNY 2026 catalog p.22, link on product card",
-   "carton_price": 478.0,
+   "carton_price": 497.0,
    "piece_qty": 24,
-   "loose_price": 27.88,
+   "loose_price": 30.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 382.0
   },
   {
    "sku": "HB142",
@@ -4412,7 +4553,7 @@
    "title": "纸筒4寸36发盆花 - 朱雀辉煌",
    "name_en": "4''36 SHOOT CAKE PAPER",
    "packing": "16/1",
-   "price": 462.0,
+   "price": 480.0,
    "category": "cake",
    "source_line": "纸筒4寸36发盆花 - 朱雀辉煌         4''36 SHOOT CAKE PAPER          16/1     RM368.00",
    "image": "img/p/HB142.webp",
@@ -4432,11 +4573,12 @@
    "video_orientation": "vertical",
    "video_title": "4寸高36发 朱雀辉煌 - 4 inch H 36 Shots",
    "video_source": "Hunter Boom CNY 2026 catalog p.22, link on product card",
-   "carton_price": 462.0,
+   "carton_price": 480.0,
    "piece_qty": 16,
-   "loose_price": 40.43,
+   "loose_price": 44.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 369.0
   },
   {
    "sku": "HB143",
@@ -4444,7 +4586,7 @@
    "title": "纸筒4寸49发盆花 - 白虎威武",
    "name_en": "4''49 SHOOT CAKE PAPER",
    "packing": "12/1",
-   "price": 485.0,
+   "price": 505.0,
    "category": "cake",
    "source_line": "纸筒4寸49发盆花 - 白虎威武         4''49 SHOOT CAKE PAPER          12/1     RM368.00",
    "image": "img/p/HB143.webp",
@@ -4464,11 +4606,12 @@
    "video_orientation": "vertical",
    "video_title": "4寸高49发 白虎威武 - 4 inch H 49 Shots",
    "video_source": "Hunter Boom CNY 2026 catalog p.22, link on product card",
-   "carton_price": 485.0,
+   "carton_price": 505.0,
    "piece_qty": 12,
-   "loose_price": 56.58,
+   "loose_price": 62.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 388.0
   },
   {
    "sku": "HB144",
@@ -4476,7 +4619,7 @@
    "title": "纸筒4寸138发盆花 - 青龙翱翔",
    "name_en": "4''138 SHOOT CAKE PAPER",
    "packing": "4/1",
-   "price": 478.0,
+   "price": 497.0,
    "category": "cake",
    "source_line": "纸筒4寸138发盆花 - 青龙翱翔        4''138 SHOOT CAKE PAPER         4/1      RM360.00",
    "image": "img/p/HB144.webp",
@@ -4496,11 +4639,12 @@
    "video_orientation": "vertical",
    "video_title": "4寸高138发 青龙翱翔 - 4 inch H 138 Shots",
    "video_source": "Hunter Boom CNY 2026 catalog p.22, link on product card",
-   "carton_price": 478.0,
+   "carton_price": 497.0,
    "piece_qty": 4,
-   "loose_price": 167.3,
+   "loose_price": 180.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 382.0
   },
   {
    "sku": "HB145",
@@ -4508,7 +4652,7 @@
    "title": "纸筒4寸138发盆花 AB - V形",
    "name_en": "4''138 SHOOT CAKE AB - V SHAPE",
    "packing": "4/1",
-   "price": 493.0,
+   "price": 513.0,
    "category": "cake",
    "source_line": "纸筒4寸138发盆花 AB - V形   4''138 SHOOT CAKE AB - V SHAPE     4/1      RM398.00",
    "image": "img/p/HB145.webp",
@@ -4528,11 +4672,12 @@
    "video_orientation": "vertical",
    "video_title": "4寸138发 V SHAPE AB",
    "video_source": "Hunter Boom CNY 2026 catalog p.23, link on product card",
-   "carton_price": 493.0,
+   "carton_price": 513.0,
    "piece_qty": 4,
-   "loose_price": 172.55,
+   "loose_price": 186.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 394.0
   },
   {
    "sku": "HB146",
@@ -4540,15 +4685,16 @@
    "title": "纸筒4寸276发盆花 AB - V形",
    "name_en": "4''276 SHOOT CAKE AB - V SHAPE",
    "packing": "2/2",
-   "price": 408.0,
+   "price": 531.0,
    "category": "cake",
    "source_line": "纸筒4寸276发盆花 AB - V形   4''276 SHOOT CAKE AB - V SHAPE     2/2      RM408.00",
    "image": null,
-   "carton_price": 408.0,
+   "carton_price": 531.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 408.0
   },
   {
    "sku": "HB147",
@@ -4556,7 +4702,7 @@
    "title": "纸筒5寸25发",
    "name_en": "5\"25 SHOOT CAKE PAPER",
    "packing": "24/1",
-   "price": 657.0,
+   "price": 683.0,
    "category": "cake",
    "source_line": "纸筒5寸25发             5\"25 SHOOT CAKE PAPER           24/1     RM408.00",
    "image": "img/p/HB147.webp",
@@ -4576,11 +4722,12 @@
    "video_orientation": "vertical",
    "video_title": "5寸25发 纸筒 5025 PAPERTUBE",
    "video_source": "Hunter Boom CNY 2026 catalog p.23, link on product card",
-   "carton_price": 657.0,
+   "carton_price": 683.0,
    "piece_qty": 24,
-   "loose_price": 38.33,
+   "loose_price": 42.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 525.0
   },
   {
    "sku": "HB148",
@@ -4588,7 +4735,7 @@
    "title": "纸筒5寸36发",
    "name_en": "5\"36 SHOOT CAKE PAPER",
    "packing": "12/1",
-   "price": 298.0,
+   "price": 388.0,
    "category": "cake",
    "source_line": "纸筒5寸36发             5\"36 SHOOT CAKE PAPER           12/1     RM298.00",
    "image": "img/p/HB148.webp",
@@ -4608,11 +4755,12 @@
    "video_orientation": "vertical",
    "video_title": "5寸36发 纸筒 5036 PAPERTUBE",
    "video_source": "Hunter Boom CNY 2026 catalog p.23, link on product card",
-   "carton_price": 298.0,
+   "carton_price": 388.0,
    "piece_qty": 12,
-   "loose_price": 34.77,
+   "loose_price": 38.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 298.0
   },
   {
    "sku": "HB149",
@@ -4620,7 +4768,7 @@
    "title": "纸筒5寸49发",
    "name_en": "5\"49 SHOOT CAKE PAPER",
    "packing": "12/1",
-   "price": 625.0,
+   "price": 650.0,
    "category": "cake",
    "source_line": "纸筒5寸49发             5\"49 SHOOT CAKE PAPER           12/1     RM408.00",
    "image": "img/p/HB149.webp",
@@ -4640,11 +4788,12 @@
    "video_orientation": "vertical",
    "video_title": "5寸49发 纸筒 5049 PAPERTUBE",
    "video_source": "Hunter Boom CNY 2026 catalog p.23, link on product card",
-   "carton_price": 625.0,
+   "carton_price": 650.0,
    "piece_qty": 12,
-   "loose_price": 72.92,
+   "loose_price": 80.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 500.0
   },
   {
    "sku": "HB150",
@@ -4652,7 +4801,7 @@
    "title": "模压4寸25发盆花 - 金钛柳系列",
    "name_en": "4''25 SHOOT CAKE MOULD GOLD",
    "packing": "24/1",
-   "price": 415.0,
+   "price": 432.0,
    "category": "cake",
    "source_line": "模压4寸25发盆花 - 金钛柳系列     4''25 SHOOT CAKE MOULD GOLD        24/1     RM348.00",
    "image": "img/p/HB150.webp",
@@ -4672,11 +4821,12 @@
    "video_orientation": "vertical",
    "video_title": "4寸25发 金钛柳 GOLDEN EFFECT",
    "video_source": "Hunter Boom CNY 2026 catalog p.25, link on product card",
-   "carton_price": 415.0,
+   "carton_price": 432.0,
    "piece_qty": 24,
-   "loose_price": 24.21,
+   "loose_price": 27.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 332.0
   },
   {
    "sku": "HB151",
@@ -4684,7 +4834,7 @@
    "title": "模压4寸36发盆花 - 金钛柳系列",
    "name_en": "4''36 SHOOT CAKE MOULD GOLD",
    "packing": "16/1",
-   "price": 399.0,
+   "price": 415.0,
    "category": "cake",
    "source_line": "模压4寸36发盆花 - 金钛柳系列     4''36 SHOOT CAKE MOULD GOLD        16/1     RM338.00",
    "image": "img/p/HB151.webp",
@@ -4704,11 +4854,12 @@
    "video_orientation": "vertical",
    "video_title": "4寸36发 金钛柳 GOLDEN EFFECT",
    "video_source": "Hunter Boom CNY 2026 catalog p.25, link on product card",
-   "carton_price": 399.0,
+   "carton_price": 415.0,
    "piece_qty": 16,
-   "loose_price": 34.91,
+   "loose_price": 38.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 319.0
   },
   {
    "sku": "HB152",
@@ -4716,7 +4867,7 @@
    "title": "模压4寸49发盆花 - 金钛柳系列",
    "name_en": "4''49 SHOOT CAKE MOULD GOLD",
    "packing": "12/1",
-   "price": 415.0,
+   "price": 432.0,
    "category": "cake",
    "source_line": "模压4寸49发盆花 - 金钛柳系列     4''49 SHOOT CAKE MOULD GOLD        12/1     RM330.00",
    "image": "img/p/HB152.webp",
@@ -4736,11 +4887,12 @@
    "video_orientation": "vertical",
    "video_title": "4寸49发 金钛柳 GOLDEN EFFECT",
    "video_source": "Hunter Boom CNY 2026 catalog p.25, link on product card",
-   "carton_price": 415.0,
+   "carton_price": 432.0,
    "piece_qty": 12,
-   "loose_price": 48.42,
+   "loose_price": 53.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 332.0
   },
   {
    "sku": "HB153",
@@ -4748,7 +4900,7 @@
    "title": "模压4寸138发盆花 - 金钛柳系列",
    "name_en": "4''138 SHOOT CAKE MOULD GOLD",
    "packing": "4/1",
-   "price": 415.0,
+   "price": 432.0,
    "category": "cake",
    "source_line": "模压4寸138发盆花 - 金钛柳系列    4''138 SHOOT CAKE MOULD GOLD       4/1      RM318.00",
    "image": "img/p/HB153.webp",
@@ -4768,11 +4920,12 @@
    "video_orientation": "vertical",
    "video_title": "4寸138发 金钛柳 GOLDEN EFFECT",
    "video_source": "Hunter Boom CNY 2026 catalog p.25, link on product card",
-   "carton_price": 415.0,
+   "carton_price": 432.0,
    "piece_qty": 4,
-   "loose_price": 145.25,
+   "loose_price": 156.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 332.0
   },
   {
    "sku": "HB154",
@@ -4780,7 +4933,7 @@
    "title": "模压4寸16发盆花 - 万众一心",
    "name_en": "4''16 SHOOT CAKE MOULD",
    "packing": "40/1",
-   "price": 524.0,
+   "price": 545.0,
    "category": "cake",
    "source_line": "模压4寸16发盆花 - 万众一心         4''16 SHOOT CAKE MOULD          40/1     RM408.00",
    "image": "img/p/HB154.webp",
@@ -4800,11 +4953,12 @@
    "video_orientation": "vertical",
    "video_title": "模压4寸16发 4016 MOULD",
    "video_source": "Hunter Boom CNY 2026 catalog p.27, link on product card",
-   "carton_price": 524.0,
+   "carton_price": 545.0,
    "piece_qty": 40,
-   "loose_price": 18.34,
+   "loose_price": 21.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 419.0
   },
   {
    "sku": "HB155",
@@ -4812,7 +4966,7 @@
    "title": "模压4寸25发盆花 - 和气安康",
    "name_en": "4''25 SHOOT CAKE MOULD",
    "packing": "24/1",
-   "price": 375.0,
+   "price": 390.0,
    "category": "cake",
    "source_line": "模压4寸25发盆花 - 和气安康         4''25 SHOOT CAKE MOULD        24/1   RM318.00",
    "image": "img/p/HB155.webp",
@@ -4832,11 +4986,12 @@
    "video_orientation": "vertical",
    "video_title": "模压4寸25发 4025 MOULD",
    "video_source": "Hunter Boom CNY 2026 catalog p.27, link on product card",
-   "carton_price": 375.0,
+   "carton_price": 390.0,
    "piece_qty": 24,
-   "loose_price": 21.88,
+   "loose_price": 24.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 300.0
   },
   {
    "sku": "HB156",
@@ -4844,7 +4999,7 @@
    "title": "模压4寸36发盆花 - 步步高升",
    "name_en": "4''36 SHOOT CAKE MOULD",
    "packing": "16/1",
-   "price": 368.0,
+   "price": 383.0,
    "category": "cake",
    "source_line": "模压4寸36发盆花 - 步步高升         4''36 SHOOT CAKE MOULD        16/1   RM308.00",
    "image": "img/p/HB156.webp",
@@ -4864,11 +5019,12 @@
    "video_orientation": "vertical",
    "video_title": "模压4寸36发 4036 MOULD",
    "video_source": "Hunter Boom CNY 2026 catalog p.27, link on product card",
-   "carton_price": 368.0,
+   "carton_price": 383.0,
    "piece_qty": 16,
-   "loose_price": 32.2,
+   "loose_price": 35.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 294.0
   },
   {
    "sku": "HB157",
@@ -4876,7 +5032,7 @@
    "title": "模压4寸49发盆花 - 团结就是力量",
    "name_en": "4''49 SHOOT CAKE MOULD",
    "packing": "12/1",
-   "price": 368.0,
+   "price": 383.0,
    "category": "cake",
    "source_line": "模压4寸49发盆花 - 团结就是力量        4''49 SHOOT CAKE MOULD        12/1   RM308.00",
    "image": "img/p/HB157.webp",
@@ -4896,11 +5052,12 @@
    "video_orientation": "vertical",
    "video_title": "模压4寸49发 4049 MOULD",
    "video_source": "Hunter Boom CNY 2026 catalog p.27, link on product card",
-   "carton_price": 368.0,
+   "carton_price": 383.0,
    "piece_qty": 12,
-   "loose_price": 42.93,
+   "loose_price": 47.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 294.0
   },
   {
    "sku": "HB158",
@@ -4908,7 +5065,7 @@
    "title": "模压4寸138发盆花 - 爱国精神",
    "name_en": "4''138 SHOOT CAKE MOULD",
    "packing": "4/1",
-   "price": 353.0,
+   "price": 367.0,
    "category": "cake",
    "source_line": "模压4寸138发盆花 - 爱国精神        4''138 SHOOT CAKE MOULD       4/1    RM288.00",
    "image": "img/p/HB158.webp",
@@ -4928,11 +5085,12 @@
    "video_orientation": "vertical",
    "video_title": "模压4寸138发 4138 MOULD",
    "video_source": "Hunter Boom CNY 2026 catalog p.27, link on product card",
-   "carton_price": 353.0,
+   "carton_price": 367.0,
    "piece_qty": 4,
-   "loose_price": 123.55,
+   "loose_price": 134.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 282.0
   },
   {
    "sku": "HB159",
@@ -4940,7 +5098,7 @@
    "title": "模压5寸25发 - 吴国",
    "name_en": "5''25 SHOOT CAKE MOULD",
    "packing": "24/1",
-   "price": 353.0,
+   "price": 367.0,
    "category": "cake",
    "source_line": "模压5寸25发 - 吴国          5''25 SHOOT CAKE MOULD        24/1   RM328.00",
    "image": "img/p/HB159.webp",
@@ -4960,11 +5118,12 @@
    "video_orientation": "vertical",
    "video_title": "5寸高25发 吴国 - 5 inch H 25 Shots",
    "video_source": "Hunter Boom CNY 2026 catalog p.28, link on product card",
-   "carton_price": 353.0,
+   "carton_price": 367.0,
    "piece_qty": 24,
-   "loose_price": 20.59,
+   "loose_price": 23.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 282.0
   },
   {
    "sku": "HB160",
@@ -4972,7 +5131,7 @@
    "title": "模压5寸36发 - 魏国",
    "name_en": "5''36 SHOOT CAKE MOULD",
    "packing": "16/1",
-   "price": 337.0,
+   "price": 350.0,
    "category": "cake",
    "source_line": "模压5寸36发 - 魏国          5''36 SHOOT CAKE MOULD        16/1   RM320.00",
    "image": "img/p/HB160.webp",
@@ -4992,11 +5151,12 @@
    "video_orientation": "vertical",
    "video_title": "5寸高36发 魏国 - 5 inch H 36 Shots",
    "video_source": "Hunter Boom CNY 2026 catalog p.28, link on product card",
-   "carton_price": 337.0,
+   "carton_price": 350.0,
    "piece_qty": 16,
-   "loose_price": 29.49,
+   "loose_price": 33.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 269.0
   },
   {
    "sku": "HB161",
@@ -5004,7 +5164,7 @@
    "title": "模压5寸49发 - 蜀国",
    "name_en": "5''49 SHOOT CAKE MOULD",
    "packing": "12/1",
-   "price": 344.0,
+   "price": 358.0,
    "category": "cake",
    "source_line": "模压5寸49发 - 蜀国          5''49 SHOOT CAKE MOULD        12/1   RM320.00",
    "image": "img/p/HB161.webp",
@@ -5024,11 +5184,12 @@
    "video_orientation": "vertical",
    "video_title": "5寸高49发 蜀国 - 5 inch H 49 Shots",
    "video_source": "Hunter Boom CNY 2026 catalog p.28, link on product card",
-   "carton_price": 344.0,
+   "carton_price": 358.0,
    "piece_qty": 12,
-   "loose_price": 40.13,
+   "loose_price": 44.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 275.0
   },
   {
    "sku": "HB162",
@@ -5036,7 +5197,7 @@
    "title": "塑模 4寸25发盆花 - 和气安康",
    "name_en": "4''25 SHOOT CAKE PLASTIC",
    "packing": "24/1",
-   "price": 308.0,
+   "price": 401.0,
    "category": "cake",
    "source_line": "塑模 4寸25发盆花 - 和气安康        4''25 SHOOT CAKE PLASTIC      24/1   RM308.00",
    "image": "img/p/HB162.webp",
@@ -5056,11 +5217,12 @@
    "video_orientation": "vertical",
    "video_title": "塑模4寸25发 PLASTIC 4025",
    "video_source": "Hunter Boom CNY 2026 catalog p.29, link on product card",
-   "carton_price": 308.0,
+   "carton_price": 401.0,
    "piece_qty": 24,
-   "loose_price": 17.97,
+   "loose_price": 20.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 308.0
   },
   {
    "sku": "HB163",
@@ -5068,7 +5230,7 @@
    "title": "塑模 4寸36发盆花 - 步步高升",
    "name_en": "4''36 SHOOT CAKE PLASTIC",
    "packing": "16/1",
-   "price": 300.0,
+   "price": 390.0,
    "category": "cake",
    "source_line": "塑模 4寸36发盆花 - 步步高升        4''36 SHOOT CAKE PLASTIC      16/1   RM300.00",
    "image": "img/p/HB163.webp",
@@ -5088,11 +5250,12 @@
    "video_orientation": "vertical",
    "video_title": "塑模4寸36发 PLASTIC 4036",
    "video_source": "Hunter Boom CNY 2026 catalog p.29, link on product card",
-   "carton_price": 300.0,
+   "carton_price": 390.0,
    "piece_qty": 16,
-   "loose_price": 26.25,
+   "loose_price": 29.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 300.0
   },
   {
    "sku": "HB164",
@@ -5100,7 +5263,7 @@
    "title": "塑模 4寸49发盆花 - 团结就是力量",
    "name_en": "4''49 SHOOT CAKE PLASTIC",
    "packing": "12/1",
-   "price": 298.0,
+   "price": 388.0,
    "category": "cake",
    "source_line": "塑模 4寸49发盆花 - 团结就是力量       4''49 SHOOT CAKE PLASTIC      12/1   RM298.00",
    "image": "img/p/HB164.webp",
@@ -5120,11 +5283,12 @@
    "video_orientation": "vertical",
    "video_title": "塑模4寸49发 PLASTIC 4049",
    "video_source": "Hunter Boom CNY 2026 catalog p.29, link on product card",
-   "carton_price": 298.0,
+   "carton_price": 388.0,
    "piece_qty": 12,
-   "loose_price": 34.77,
+   "loose_price": 38.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 298.0
   },
   {
    "sku": "HB165",
@@ -5132,7 +5296,7 @@
    "title": "塑模 4寸138发盆花 - 爱国精神",
    "name_en": "4''138 SHOOT CAKE PLASTIC (HOT SELLING)",
    "packing": "4/1",
-   "price": 278.0,
+   "price": 362.0,
    "category": "cake",
    "source_line": "塑模 4寸138发盆花 - 爱国精神     4''138 SHOOT CAKE PLASTIC (HOT   4/1    RM278.00 | SELLING)",
    "image": "img/p/HB165.webp",
@@ -5152,11 +5316,12 @@
    "video_orientation": "vertical",
    "video_title": "塑模4寸138发 PLASTIC 4138",
    "video_source": "Hunter Boom CNY 2026 catalog p.29, link on product card",
-   "carton_price": 278.0,
+   "carton_price": 362.0,
    "piece_qty": 4,
-   "loose_price": 97.3,
+   "loose_price": 105.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 278.0
   },
   {
    "sku": "HB166",
@@ -5164,7 +5329,7 @@
    "title": "塑模 4寸138发盆花 - 全雷打",
    "name_en": "4''138 SHOOT CAKE (ONLY THUNDER KING)",
    "packing": "4/1",
-   "price": 278.0,
+   "price": 362.0,
    "category": "cake",
    "source_line": "塑模 4寸138发盆花 - 全雷打        4''138 SHOOT CAKE (ONLY       4/1    RM278.00 | THUNDER KING)",
    "image": "img/p/HB166.webp",
@@ -5184,11 +5349,12 @@
    "video_orientation": "vertical",
    "video_title": "4138 全雷打 （ONLY THUNDER KING）",
    "video_source": "Hunter Boom CNY 2026 catalog p.29, link on product card",
-   "carton_price": 278.0,
+   "carton_price": 362.0,
    "piece_qty": 4,
-   "loose_price": 97.3,
+   "loose_price": 105.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 278.0
   },
   {
    "sku": "HB167",
@@ -5196,15 +5362,16 @@
    "title": "5寸100发-百富齐放",
    "name_en": "5\"100 SHOOT CAKE",
    "packing": "6/1",
-   "price": 810.0,
+   "price": 1053.0,
    "category": "cake",
    "source_line": "5寸100发-百富齐放              5\"100 SHOOT CAKE           6/1    RM810.00",
    "image": null,
-   "carton_price": 810.0,
+   "carton_price": 1053.0,
    "piece_qty": 6,
-   "loose_price": 189.0,
+   "loose_price": 203.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 810.0
   },
   {
    "sku": "HB168",
@@ -5212,7 +5379,7 @@
    "title": "5寸552发盆花 - 猎人之花",
    "name_en": "5''552 SHOOT CAKE HUNTER FLOWER",
    "packing": "4/1",
-   "price": 678.0,
+   "price": 882.0,
    "category": "cake",
    "source_line": "5寸552发盆花 - 猎人之花        5''552 SHOOT CAKE HUNTER       4/1    RM678.00 | FLOWER",
    "image": "img/p/HB168.webp",
@@ -5232,11 +5399,12 @@
    "video_orientation": "horizontal",
    "video_title": "5寸552发 猎人之花 HUNTER FLOWER",
    "video_source": "Hunter Boom CNY 2026 catalog p.30, link on product card",
-   "carton_price": 678.0,
+   "carton_price": 882.0,
    "piece_qty": 4,
-   "loose_price": 237.3,
+   "loose_price": 255.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 678.0
   },
   {
    "sku": "HB169",
@@ -5244,7 +5412,7 @@
    "title": "5寸414发盆花 - 和A",
    "name_en": "5''414 SHOOT CAKE A",
    "packing": "3/1",
-   "price": 460.0,
+   "price": 598.0,
    "category": "cake",
    "source_line": "5寸414发盆花 - 和A           5''414 SHOOT CAKE A         3/1    RM460.00",
    "image": "img/p/HB169.webp",
@@ -5264,11 +5432,12 @@
    "video_orientation": "vertical",
    "video_title": "5寸138发 和天下 A1 A2 A3",
    "video_source": "Hunter Boom CNY 2026 catalog p.30, link on product card",
-   "carton_price": 460.0,
+   "carton_price": 598.0,
    "piece_qty": 3,
-   "loose_price": 214.67,
+   "loose_price": 230.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 460.0
   },
   {
    "sku": "HB170",
@@ -5276,7 +5445,7 @@
    "title": "5寸414发盆花 - 天B",
    "name_en": "5''414 SHOOT CAKE B",
    "packing": "3/1",
-   "price": 498.0,
+   "price": 648.0,
    "category": "cake",
    "source_line": "5寸414发盆花 - 天B           5''414 SHOOT CAKE B         3/1    RM498.00",
    "image": "img/p/HB170.webp",
@@ -5296,11 +5465,12 @@
    "video_orientation": "vertical",
    "video_title": "5寸138发 B 和天下 5138B",
    "video_source": "Hunter Boom CNY 2026 catalog p.30, link on product card",
-   "carton_price": 498.0,
+   "carton_price": 648.0,
    "piece_qty": 3,
-   "loose_price": 232.4,
+   "loose_price": 249.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 498.0
   },
   {
    "sku": "HB171",
@@ -5308,7 +5478,7 @@
    "title": "5寸414发盆花 - 下C",
    "name_en": "5''414 SHOOT CAKE C",
    "packing": "3/1",
-   "price": 498.0,
+   "price": 648.0,
    "category": "cake",
    "source_line": "5寸414发盆花 - 下C            5''414 SHOOT CAKE C        3/1    RM498.00",
    "image": "img/p/HB171.webp",
@@ -5328,11 +5498,12 @@
    "video_orientation": "vertical",
    "video_title": "5寸138发 C 和天下 5138C",
    "video_source": "Hunter Boom CNY 2026 catalog p.30, link on product card",
-   "carton_price": 498.0,
+   "carton_price": 648.0,
    "piece_qty": 3,
-   "loose_price": 232.4,
+   "loose_price": 249.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 498.0
   },
   {
    "sku": "HB172",
@@ -5340,7 +5511,7 @@
    "title": "7寸25发盆花 - 红尾钛雷",
    "name_en": "7\"25 SHOOT CAKE - THUNDER KING",
    "packing": "12/1",
-   "price": 462.0,
+   "price": 480.0,
    "category": "cake",
    "source_line": "7寸25发盆花 - 红尾钛雷       7\"25 SHOOT CAKE - THUNDER KING   12/1   RM388.00",
    "image": "img/p/HB172.webp",
@@ -5360,11 +5531,12 @@
    "video_orientation": "vertical",
    "video_title": "7寸25发 红尾钛雷",
    "video_source": "Hunter Boom CNY 2026 catalog p.30, link on product card",
-   "carton_price": 462.0,
+   "carton_price": 480.0,
    "piece_qty": 12,
-   "loose_price": 53.9,
+   "loose_price": 59.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 369.0
   },
   {
    "sku": "HB173",
@@ -5372,7 +5544,7 @@
    "title": "7寸49发盆花 - 七七四九",
    "name_en": "7\"49 SHOOT CAKE - 7749",
    "packing": "4/1",
-   "price": 447.0,
+   "price": 465.0,
    "category": "cake",
    "source_line": "7寸49发盆花 - 七七四九           7\"49 SHOOT CAKE - 7749       4/1    RM378.00",
    "image": "img/p/HB173.webp",
@@ -5392,11 +5564,12 @@
    "video_orientation": "vertical",
    "video_title": "7寸49发 7749",
    "video_source": "Hunter Boom CNY 2026 catalog p.30, link on product card",
-   "carton_price": 447.0,
+   "carton_price": 465.0,
    "piece_qty": 4,
-   "loose_price": 156.45,
+   "loose_price": 168.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 357.0
   },
   {
    "sku": "HB174",
@@ -5404,7 +5577,7 @@
    "title": "7寸276发盆花 - 速度&激情AB",
    "name_en": "7\"276 SHOOT CAKE A & B",
    "packing": "1/2",
-   "price": 680.0,
+   "price": 708.0,
    "category": "cake",
    "source_line": "7寸276发盆花 - 速度&激情AB        7\"276 SHOOT CAKE A & B       1/2    RM538.00",
    "image": "img/p/HB174.webp",
@@ -5424,11 +5597,12 @@
    "video_orientation": "vertical",
    "video_title": "7寸276发 速度与激情 FAST & FURIOUS 7‘276",
    "video_source": "Hunter Boom CNY 2026 catalog p.30, link on product card",
-   "carton_price": 680.0,
+   "carton_price": 708.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 544.0
   },
   {
    "sku": "HB175",
@@ -5436,7 +5610,7 @@
    "title": "8寸25发 - 八面威风 (金钛柳)",
    "name_en": "8\"25 SHOOT CAKE GOLD EFFECT",
    "packing": "4/1",
-   "price": 392.0,
+   "price": 407.0,
    "category": "cake",
    "source_line": "8寸25发 - 八面威风 (金钛柳)     8\"25 SHOOT CAKE GOLD EFFECT     4/1    RM328.00",
    "image": "img/p/HB175.webp",
@@ -5456,11 +5630,12 @@
    "video_orientation": "vertical",
    "video_title": "8寸25发 8025 八面威风",
    "video_source": "Hunter Boom CNY 2026 catalog p.31, link on product card",
-   "carton_price": 392.0,
+   "carton_price": 407.0,
    "piece_qty": 4,
-   "loose_price": 137.2,
+   "loose_price": 147.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 313.0
   },
   {
    "sku": "HB176",
@@ -5468,7 +5643,7 @@
    "title": "8寸49发盆花 - 八面玲珑 (金钛柳)",
    "name_en": "8\"49 SHOOT CAKE GOLD EFFECT",
    "packing": "2/1",
-   "price": 384.0,
+   "price": 400.0,
    "category": "cake",
    "source_line": "8寸49发盆花 - 八面玲珑 (金钛柳)    8\"49 SHOOT CAKE GOLD EFFECT     2/1    RM318.00",
    "image": "img/p/HB176.webp",
@@ -5488,11 +5663,12 @@
    "video_orientation": "vertical",
    "video_title": "8寸49发 8049 八面玲珑",
    "video_source": "Hunter Boom CNY 2026 catalog p.31, link on product card",
-   "carton_price": 384.0,
+   "carton_price": 400.0,
    "piece_qty": 2,
-   "loose_price": 268.8,
+   "loose_price": 288.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 307.0
   },
   {
    "sku": "HB177",
@@ -5500,7 +5676,7 @@
    "title": "8寸49发盆花-八面玲珑",
    "name_en": "8\"49 SHOOT CAKE",
    "packing": "4/1",
-   "price": 535.0,
+   "price": 696.0,
    "category": "cake",
    "source_line": "8寸49发盆花-八面玲珑               8\"49 SHOOT CAKE           4/1    RM535.00",
    "image": null,
@@ -5510,11 +5686,12 @@
    "video_orientation": "vertical",
    "video_title": "8寸高49发 八面玲珑 - 8 inch H 49 Shots",
    "video_source": "Hunter Boom official YouTube channel @HUNTERBOOMOFFICIAL, exact product title",
-   "carton_price": 535.0,
+   "carton_price": 696.0,
    "piece_qty": 4,
-   "loose_price": 187.25,
+   "loose_price": 201.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 535.0
   },
   {
    "sku": "HB178",
@@ -5522,15 +5699,16 @@
    "title": "精品1.2寸洞8寸49发",
    "name_en": "8\"49 SHOOT CAKE",
    "packing": "2/1",
-   "price": 498.0,
+   "price": 648.0,
    "category": "cake",
    "source_line": "精品1.2寸洞8寸49发              8\"49 SHOOT CAKE           2/1    RM498.00",
    "image": null,
-   "carton_price": 498.0,
+   "carton_price": 648.0,
    "piece_qty": 2,
-   "loose_price": 348.6,
+   "loose_price": 374.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 498.0
   },
   {
    "sku": "HB179",
@@ -5538,15 +5716,16 @@
    "title": "1寸洞49发-狼嚎天下",
    "name_en": "1\"49 SHOOT CAKE",
    "packing": "6/1",
-   "price": 847.5,
+   "price": 1102.0,
    "category": "cake",
    "source_line": "1寸洞49发-狼嚎天下                1\"49 SHOOT CAKE           6/1    RM847.50",
    "image": null,
-   "carton_price": 847.5,
+   "carton_price": 1102.0,
    "piece_qty": 6,
-   "loose_price": 197.75,
+   "loose_price": 212.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 847.5
   },
   {
    "sku": "HB180",
@@ -5554,7 +5733,7 @@
    "title": "8寸138发盆花 AB - 八方来财",
    "name_en": "8\"138 SHOOT CAKE AB",
    "packing": "2/1",
-   "price": 488.0,
+   "price": 635.0,
    "category": "cake",
    "source_line": "8寸138发盆花 AB - 八方来财         8\"138 SHOOT CAKE AB         2/1    RM488.00",
    "image": "img/p/HB180.webp",
@@ -5574,11 +5753,12 @@
    "video_orientation": "vertical",
    "video_title": "8寸138发 八方来财 AB",
    "video_source": "Hunter Boom CNY 2026 catalog p.31, link on product card",
-   "carton_price": 488.0,
+   "carton_price": 635.0,
    "piece_qty": 2,
-   "loose_price": 341.6,
+   "loose_price": 366.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 488.0
   },
   {
    "sku": "HB181",
@@ -5586,7 +5766,7 @@
    "title": "9寸高138发盆花 - 七彩筋斗云",
    "name_en": "9\"138 SHOOT CAKE - 7C JIN DOU CLOUD",
    "packing": "1/1",
-   "price": 578.0,
+   "price": 752.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 - 七彩筋斗云      9\"138 SHOOT CAKE - 7C JIN DOU   1/1    RM578.00 | CLOUD",
    "image": "img/p/HB181.webp",
@@ -5606,11 +5786,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 七彩筋斗云 7 COLOR FIREWORKS",
    "video_source": "Hunter Boom CNY 2026 catalog p.32, link on product card",
-   "carton_price": 578.0,
+   "carton_price": 752.0,
    "piece_qty": 1,
-   "loose_price": 809.2,
+   "loose_price": 752.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 578.0
   },
   {
    "sku": "HB182",
@@ -5618,7 +5799,7 @@
    "title": "9寸高138发盆花 - 萤火虫",
    "name_en": "9\"138 SHOOT CAKE - FIREFLY",
    "packing": "1/1",
-   "price": 488.0,
+   "price": 635.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 - 萤火虫        9\"138 SHOOT CAKE - FIREFLY     1/1    RM488.00",
    "image": "img/p/HB182.webp",
@@ -5638,11 +5819,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 萤火虫 FIREFLY",
    "video_source": "Hunter Boom CNY 2026 catalog p.32, link on product card",
-   "carton_price": 488.0,
+   "carton_price": 635.0,
    "piece_qty": 1,
-   "loose_price": 683.2,
+   "loose_price": 635.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 488.0
   },
   {
    "sku": "HB183",
@@ -5650,7 +5832,7 @@
    "title": "9寸高138发盆花 - 鸟巢烟花",
    "name_en": "9\"138 SHOOT CAKE - BIRDNEST",
    "packing": "1/1",
-   "price": 579.0,
+   "price": 602.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 - 鸟巢烟花       9\"138 SHOOT CAKE - BIRDNEST     1/1    RM558.00",
    "image": "img/p/HB183.webp",
@@ -5670,11 +5852,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 鸟巢 O SHAPE",
    "video_source": "Hunter Boom CNY 2026 catalog p.32, link on product card",
-   "carton_price": 579.0,
+   "carton_price": 602.0,
    "piece_qty": 1,
-   "loose_price": 810.6,
+   "loose_price": 602.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 463.0
   },
   {
    "sku": "HB184",
@@ -5682,7 +5865,7 @@
    "title": "9寸高138发盆花 - 王者金椰",
    "name_en": "9\"138 SHOOT CAKE - KING OF KELAPA",
    "packing": "1/1",
-   "price": 448.0,
+   "price": 583.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 - 王者金椰        9\"138 SHOOT CAKE - KING OF     1/1    RM448.00 | KELAPA",
    "image": "img/p/HB184.webp",
@@ -5702,11 +5885,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 王者金椰",
    "video_source": "Hunter Boom CNY 2026 catalog p.32, link on product card",
-   "carton_price": 448.0,
+   "carton_price": 583.0,
    "piece_qty": 1,
-   "loose_price": 627.2,
+   "loose_price": 583.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 448.0
   },
   {
    "sku": "HB185",
@@ -5714,7 +5898,7 @@
    "title": "9寸高138发盆花 - 笑傲江湖",
    "name_en": "9\"138 SHOOT CAKE - THE SMILING",
    "packing": "1/1",
-   "price": 478.0,
+   "price": 622.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 - 笑傲江湖      9\"138 SHOOT CAKE - THE SMILING   1/1    RM478.00",
    "image": "img/p/HB185.webp",
@@ -5734,11 +5918,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 VIP笑傲江湖",
    "video_source": "Hunter Boom CNY 2026 catalog p.33, link on product card",
-   "carton_price": 478.0,
+   "carton_price": 622.0,
    "piece_qty": 1,
-   "loose_price": 669.2,
+   "loose_price": 622.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 478.0
   },
   {
    "sku": "HB186",
@@ -5746,7 +5931,7 @@
    "title": "9寸高138发盆花 - 神雕侠侣",
    "name_en": "9\"138 SHOOT CAKE - CONDOR HERO",
    "packing": "1/1",
-   "price": 478.0,
+   "price": 622.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 - 神雕侠侣        9\"138 SHOOT CAKE - CONDOR         1/1   RM478.00 | HERO",
    "image": "img/p/HB186.webp",
@@ -5766,11 +5951,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 VIP 神雕侠侣",
    "video_source": "Hunter Boom CNY 2026 catalog p.33, link on product card",
-   "carton_price": 478.0,
+   "carton_price": 622.0,
    "piece_qty": 1,
-   "loose_price": 669.2,
+   "loose_price": 622.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 478.0
   },
   {
    "sku": "HB187",
@@ -5778,7 +5964,7 @@
    "title": "9寸高276发盆花 - 马上HUAT",
    "name_en": "9\"276 SHOOT CAKE - MONEY COME",
    "packing": "1/2",
-   "price": 660.0,
+   "price": 858.0,
    "category": "bigcake",
    "source_line": "9寸高276发盆花 - 马上HUAT    9\"276 SHOOT CAKE - MONEY COME       1/2   RM660.00",
    "image": "img/p/HB187.webp",
@@ -5798,11 +5984,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸276发 马上发AB 9‘276",
    "video_source": "Hunter Boom CNY 2026 catalog p.33, link on product card",
-   "carton_price": 660.0,
+   "carton_price": 858.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 660.0
   },
   {
    "sku": "HB188",
@@ -5810,7 +5997,7 @@
    "title": "10寸高138发盆花 - 盲盒烟花",
    "name_en": "10\"138 SHOOT CAKE - BLIND BOX",
    "packing": "1/1",
-   "price": 625.0,
+   "price": 650.0,
    "category": "bigcake",
    "source_line": "10寸高138发盆花 - 盲盒烟花      10\"138 SHOOT CAKE - BLIND BOX      1/1   RM508.00",
    "image": "img/p/HB188.webp",
@@ -5830,11 +6017,12 @@
    "video_orientation": "vertical",
    "video_title": "10寸138发 盲盒 BLIND BOX 10‘138",
    "video_source": "Hunter Boom CNY 2026 catalog p.33, link on product card",
-   "carton_price": 625.0,
+   "carton_price": 650.0,
    "piece_qty": 1,
-   "loose_price": 875.0,
+   "loose_price": 650.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 500.0
   },
   {
    "sku": "HB189",
@@ -5842,7 +6030,7 @@
    "title": "10寸高276发盆花 - 橙公子",
    "name_en": "10\"276 SHOOT CAKE - MR ORANGE",
    "packing": "1/2",
-   "price": 978.0,
+   "price": 1272.0,
    "category": "bigcake",
    "source_line": "10寸高276发盆花 - 橙公子      10\"276 SHOOT CAKE - MR ORANGE       1/2   RM978.00",
    "image": "img/p/HB189.webp",
@@ -5862,11 +6050,12 @@
    "video_orientation": "vertical",
    "video_title": "10寸276发 橙公子 10‘276",
    "video_source": "Hunter Boom CNY 2026 catalog p.51, link on product card",
-   "carton_price": 978.0,
+   "carton_price": 1272.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 978.0
   },
   {
    "sku": "HB190",
@@ -5874,7 +6063,7 @@
    "title": "10寸高 - 张家界之夜",
    "name_en": "10 INCH CAKE - ZHANG JIAJIE",
    "packing": "1/1",
-   "price": 408.0,
+   "price": 531.0,
    "category": "bigcake",
    "source_line": "10寸高 - 张家界之夜           10 INCH CAKE - ZHANG JIAJIE      1/1   RM408.00",
    "image": "img/p/HB190.webp",
@@ -5894,11 +6083,12 @@
    "video_orientation": "vertical",
    "video_title": "10寸92发 张家界之夜 ZHANG JIA JIE",
    "video_source": "Hunter Boom CNY 2026 catalog p.51, link on product card",
-   "carton_price": 408.0,
+   "carton_price": 531.0,
    "piece_qty": 1,
-   "loose_price": 571.2,
+   "loose_price": 531.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 408.0
   },
   {
    "sku": "HB191",
@@ -5906,7 +6096,7 @@
    "title": "10寸高 - 九寨沟之夜",
    "name_en": "10 INCH CAKE - JIU ZHAI GOU",
    "packing": "1/1",
-   "price": 428.0,
+   "price": 557.0,
    "category": "bigcake",
    "source_line": "10寸高 - 九寨沟之夜          10 INCH CAKE - JIU ZHAI GOU       1/1   RM428.00",
    "image": "img/p/HB191.webp",
@@ -5926,11 +6116,12 @@
    "video_orientation": "vertical",
    "video_title": "10寸99发 九寨沟 JIU ZHAI GOU",
    "video_source": "Hunter Boom CNY 2026 catalog p.51, link on product card",
-   "carton_price": 428.0,
+   "carton_price": 557.0,
    "piece_qty": 1,
-   "loose_price": 599.2,
+   "loose_price": 557.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 428.0
   },
   {
    "sku": "HB192",
@@ -5938,7 +6129,7 @@
    "title": "10寸高 - 万里长城之夜",
    "name_en": "10 INCH CAKE - THE GREAT WALL OF CHINA",
    "packing": "1/1",
-   "price": 430.0,
+   "price": 559.0,
    "category": "bigcake",
    "source_line": "10寸高 - 万里长城之夜         10 INCH CAKE - THE GREAT WALL      1/1   RM430.00 | OF CHINA",
    "image": "img/p/HB192.webp",
@@ -5958,11 +6149,12 @@
    "video_orientation": "vertical",
    "video_title": "10寸101发 万里长城 WAN LI CHANG CHENG",
    "video_source": "Hunter Boom CNY 2026 catalog p.51, link on product card",
-   "carton_price": 430.0,
+   "carton_price": 559.0,
    "piece_qty": 1,
-   "loose_price": 602.0,
+   "loose_price": 559.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 430.0
   },
   {
    "sku": "HB193",
@@ -5970,7 +6162,7 @@
    "title": "25发彩烟日景 - 六色混装",
    "name_en": "25 SHOOT CAKE COLOUR - 6 COLOR MIX",
    "packing": "6/1",
-   "price": 532.0,
+   "price": 553.0,
    "category": "cake",
    "source_line": "25发彩烟日景 - 六色混装       25 SHOOT CAKE COLOUR - 6 COLOR      6/1   RM430.00 | MIX",
    "image": "img/p/HB193.webp",
@@ -5990,11 +6182,12 @@
    "video_orientation": "vertical",
    "video_title": "25发 彩烟日景 6色 SIX COLOR",
    "video_source": "Hunter Boom CNY 2026 catalog p.34, link on product card",
-   "carton_price": 532.0,
+   "carton_price": 553.0,
    "piece_qty": 6,
-   "loose_price": 124.13,
+   "loose_price": 134.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 425.0
   },
   {
    "sku": "HB194",
@@ -6002,7 +6195,7 @@
    "title": "25发彩烟日景 - 蓝色",
    "name_en": "25 SHOOT CAKE COLOUR - BLUE",
    "packing": "6/1",
-   "price": 517.0,
+   "price": 537.0,
    "category": "cake",
    "source_line": "25发彩烟日景 - 蓝色         25 SHOOT CAKE COLOUR - BLUE        6/1   RM418.00",
    "image": "img/p/HB194.webp",
@@ -6022,11 +6215,12 @@
    "video_orientation": "vertical",
    "video_title": "25发 彩烟日景 蓝色 BLUE",
    "video_source": "Hunter Boom CNY 2026 catalog p.34, link on product card",
-   "carton_price": 517.0,
+   "carton_price": 537.0,
    "piece_qty": 6,
-   "loose_price": 120.63,
+   "loose_price": 131.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 413.0
   },
   {
    "sku": "HB195",
@@ -6034,7 +6228,7 @@
    "title": "25发彩烟日景 - 粉色",
    "name_en": "25 SHOOT CAKE COLOUR -PINK",
    "packing": "6/1",
-   "price": 517.0,
+   "price": 537.0,
    "category": "cake",
    "source_line": "25发彩烟日景 - 粉色          25 SHOOT CAKE COLOUR -PINK        6/1   RM418.00",
    "image": "img/p/HB195.webp",
@@ -6054,11 +6248,12 @@
    "video_orientation": "vertical",
    "video_title": "25发彩烟日景 粉色 PINK",
    "video_source": "Hunter Boom CNY 2026 catalog p.34, link on product card",
-   "carton_price": 517.0,
+   "carton_price": 537.0,
    "piece_qty": 6,
-   "loose_price": 120.63,
+   "loose_price": 131.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 413.0
   },
   {
    "sku": "HB196",
@@ -6066,7 +6261,7 @@
    "title": "9寸高138发盆花 A1 - 八仙过海 吕洞宾",
    "name_en": "9\"138 SHOOT CAKE A1 - LV DONG BIN",
    "packing": "1/1",
-   "price": 448.0,
+   "price": 583.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 A1 - 八仙过海 吕   9\"138 SHOOT CAKE A1 - LV DONG       1/1   RM448.00 | 洞宾                           BIN",
    "image": "img/p/HB196.webp",
@@ -6086,11 +6281,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 A1 八仙过海 吕洞宾",
    "video_source": "Hunter Boom CNY 2026 catalog p.36, link on product card",
-   "carton_price": 448.0,
+   "carton_price": 583.0,
    "piece_qty": 1,
-   "loose_price": 627.2,
+   "loose_price": 583.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 448.0
   },
   {
    "sku": "HB197",
@@ -6098,7 +6294,7 @@
    "title": "9寸高138发盆花 A2 - 八仙过海 铁拐李",
    "name_en": "9\"138 SHOOT CAKE A2 - TIE GUAI LI",
    "packing": "1/1",
-   "price": 448.0,
+   "price": 583.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 A2 - 八仙过海 铁   9\"138 SHOOT CAKE A2 - TIE GUAI LI   1/1   RM448.00 | 拐李",
    "image": "img/p/HB197.webp",
@@ -6118,11 +6314,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 A2 八仙过海 铁拐李",
    "video_source": "Hunter Boom CNY 2026 catalog p.36, link on product card",
-   "carton_price": 448.0,
+   "carton_price": 583.0,
    "piece_qty": 1,
-   "loose_price": 627.2,
+   "loose_price": 583.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 448.0
   },
   {
    "sku": "HB198",
@@ -6130,7 +6327,7 @@
    "title": "9寸高138发盆花 A3 - 八仙过海 何仙姑",
    "name_en": "9\"138 SHOOT CAKE A3 - HO XIAN GU",
    "packing": "1/1",
-   "price": 458.0,
+   "price": 596.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 A3 - 八仙过海 何    9\"138 SHOOT CAKE A3 - HO XIAN      1/1   RM458.00 | 仙姑                            GU",
    "image": "img/p/HB198.webp",
@@ -6150,11 +6347,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 A3 八仙过海 何仙姑",
    "video_source": "Hunter Boom CNY 2026 catalog p.36, link on product card",
-   "carton_price": 458.0,
+   "carton_price": 596.0,
    "piece_qty": 1,
-   "loose_price": 641.2,
+   "loose_price": 596.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 458.0
   },
   {
    "sku": "HB199",
@@ -6162,7 +6360,7 @@
    "title": "9寸高138发盆花 A4 - 八仙过海 曹国舅",
    "name_en": "9\"138 SHOOT CAKE A4 - CAO GUO JIU",
    "packing": "1/1",
-   "price": 458.0,
+   "price": 596.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 A4 - 八仙过海 曹   9\"138 SHOOT CAKE A4 - CAO GUO       1/1   RM458.00 | 国舅                           JIU",
    "image": "img/p/HB199.webp",
@@ -6182,11 +6380,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 A4 八仙过海 曹国舅",
    "video_source": "Hunter Boom CNY 2026 catalog p.36, link on product card",
-   "carton_price": 458.0,
+   "carton_price": 596.0,
    "piece_qty": 1,
-   "loose_price": 641.2,
+   "loose_price": 596.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 458.0
   },
   {
    "sku": "HB200",
@@ -6194,7 +6393,7 @@
    "title": "9寸高138发盆花 A5 - 八仙过海 张果老",
    "name_en": "9\"138 SHOOT CAKE A5 - ZHANG GUO LAO",
    "packing": "1/1",
-   "price": 460.0,
+   "price": 598.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 A5 - 八仙过海 张    9\"138 SHOOT CAKE A5 - ZHANG        1/1   RM460.00 | 果老                        GUO LAO",
    "image": "img/p/HB200.webp",
@@ -6214,11 +6413,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 A5 八仙过海 张果老",
    "video_source": "Hunter Boom CNY 2026 catalog p.36, link on product card",
-   "carton_price": 460.0,
+   "carton_price": 598.0,
    "piece_qty": 1,
-   "loose_price": 644.0,
+   "loose_price": 598.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 460.0
   },
   {
    "sku": "HB201",
@@ -6226,7 +6426,7 @@
    "title": "9寸高138发盆花 A6 - 八仙过海 蓝采和",
    "name_en": "9\"138 SHOOT CAKE A6 - LAN CAI HE",
    "packing": "1/1",
-   "price": 460.0,
+   "price": 598.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 A6 - 八仙过海 蓝   9\"138 SHOOT CAKE A6 - LAN CAI HE    1/1   RM460.00 | 采和",
    "image": "img/p/HB201.webp",
@@ -6246,11 +6446,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 A6 八仙过海 蓝采和",
    "video_source": "Hunter Boom CNY 2026 catalog p.36, link on product card",
-   "carton_price": 460.0,
+   "carton_price": 598.0,
    "piece_qty": 1,
-   "loose_price": 644.0,
+   "loose_price": 598.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 460.0
   },
   {
    "sku": "HB202",
@@ -6258,7 +6459,7 @@
    "title": "9寸高138发盆花 A7 - 八仙过海 韩湘子",
    "name_en": "9\"138 SHOOT CAKE A7 - HAN XIANG ZI",
    "packing": "1/1",
-   "price": 448.0,
+   "price": 583.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 A7 - 八仙过海 韩   9\"138 SHOOT CAKE A7 - HAN XIANG     1/1   RM448.00 | 湘子                            ZI",
    "image": "img/p/HB202.webp",
@@ -6278,11 +6479,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 A7 八仙过海 韩湘子",
    "video_source": "Hunter Boom CNY 2026 catalog p.36, link on product card",
-   "carton_price": 448.0,
+   "carton_price": 583.0,
    "piece_qty": 1,
-   "loose_price": 627.2,
+   "loose_price": 583.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 448.0
   },
   {
    "sku": "HB203",
@@ -6290,7 +6492,7 @@
    "title": "9寸高138发盆花 A8 - 八仙过海 汉钟离",
    "name_en": "9\"138 SHOOT CAKE A8 - ZHONG LI QUAN",
    "packing": "1/1",
-   "price": 458.0,
+   "price": 596.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 A8 - 八仙过海 汉   9\"138 SHOOT CAKE A8 - ZHONG LI      1/1   RM458.00 | 钟离                          QUAN",
    "image": "img/p/HB203.webp",
@@ -6310,11 +6512,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 A8 八仙过海 汉钟离",
    "video_source": "Hunter Boom CNY 2026 catalog p.36, link on product card",
-   "carton_price": 458.0,
+   "carton_price": 596.0,
    "piece_qty": 1,
-   "loose_price": 641.2,
+   "loose_price": 596.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 458.0
   },
   {
    "sku": "HB204",
@@ -6322,7 +6525,7 @@
    "title": "9寸高138发盆花 W - 封神榜 苏妲己",
    "name_en": "9\"138 SHOOT CAKE W - SU DA JI",
    "packing": "1/1",
-   "price": 328.0,
+   "price": 427.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 W - 封神榜 苏妲己    9\"138 SHOOT CAKE W - SU DA JI      1/1   RM328.00",
    "image": "img/p/HB204.webp",
@@ -6342,11 +6545,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 W 苏妲己",
    "video_source": "Hunter Boom CNY 2026 catalog p.38, link on product card",
-   "carton_price": 328.0,
+   "carton_price": 427.0,
    "piece_qty": 1,
-   "loose_price": 459.2,
+   "loose_price": 427.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 328.0
   },
   {
    "sku": "HB205",
@@ -6354,7 +6558,7 @@
    "title": "9寸高138发盆花 X - 封神榜 姜子牙",
    "name_en": "9\"138 SHOOT CAKE X - JIANG ZI YA",
    "packing": "1/1",
-   "price": 328.0,
+   "price": 427.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 X - 封神榜 姜子牙   9\"138 SHOOT CAKE X - JIANG ZI YA    1/1   RM328.00",
    "image": "img/p/HB205.webp",
@@ -6374,11 +6578,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 X 姜子牙",
    "video_source": "Hunter Boom CNY 2026 catalog p.38, link on product card",
-   "carton_price": 328.0,
+   "carton_price": 427.0,
    "piece_qty": 1,
-   "loose_price": 459.2,
+   "loose_price": 427.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 328.0
   },
   {
    "sku": "HB206",
@@ -6386,7 +6591,7 @@
    "title": "9寸高138发盆花 Y - 封神榜 哪吒",
    "name_en": "9\"138 SHOOT CAKE Y - NA ZA",
    "packing": "1/1",
-   "price": 348.0,
+   "price": 453.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 Y - 封神榜 哪吒      9\"138 SHOOT CAKE Y - NA ZA        1/1   RM348.00",
    "image": "img/p/HB206.webp",
@@ -6406,11 +6611,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 Y 哪吒",
    "video_source": "Hunter Boom CNY 2026 catalog p.38, link on product card",
-   "carton_price": 348.0,
+   "carton_price": 453.0,
    "piece_qty": 1,
-   "loose_price": 487.2,
+   "loose_price": 453.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 348.0
   },
   {
    "sku": "HB207",
@@ -6418,7 +6624,7 @@
    "title": "9寸高138发盆花 Z - 封神榜 申公豹",
    "name_en": "9\"138 SHOOT CAKE Z- SHEN GONG BAO",
    "packing": "1/1",
-   "price": 328.0,
+   "price": 427.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 Z - 封神榜 申公豹   9\"138 SHOOT CAKE Z- SHEN GONG       1/1   RM328.00 | BAO",
    "image": "img/p/HB207.webp",
@@ -6438,11 +6644,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 Z 申公豹",
    "video_source": "Hunter Boom CNY 2026 catalog p.38, link on product card",
-   "carton_price": 328.0,
+   "carton_price": 427.0,
    "piece_qty": 1,
-   "loose_price": 459.2,
+   "loose_price": 427.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 328.0
   },
   {
    "sku": "HB208",
@@ -6450,7 +6657,7 @@
    "title": "9寸高138发盆花 A - 五虎将 关羽",
    "name_en": "9\"138 SHOOT CAKE - A - GUAN YU",
    "packing": "1/1",
-   "price": 408.0,
+   "price": 531.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 A - 五虎将 关羽    9\"138 SHOOT CAKE - A - GUAN YU      1/1   RM408.00",
    "image": "img/p/HB208.webp",
@@ -6470,11 +6677,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发A 五虎将 关羽",
    "video_source": "Hunter Boom CNY 2026 catalog p.40, link on product card",
-   "carton_price": 408.0,
+   "carton_price": 531.0,
    "piece_qty": 1,
-   "loose_price": 571.2,
+   "loose_price": 531.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 408.0
   },
   {
    "sku": "HB209",
@@ -6482,7 +6690,7 @@
    "title": "9寸高138发盆花 B - 五虎将 张飞",
    "name_en": "9\"138 SHOOT CAKE - B - ZHANG FEI",
    "packing": "1/1",
-   "price": 460.0,
+   "price": 598.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 B - 五虎将 张飞    9\"138 SHOOT CAKE - B - ZHANG FEI    1/1   RM460.00",
    "image": "img/p/HB209.webp",
@@ -6502,11 +6710,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 B 五虎将 张飞",
    "video_source": "Hunter Boom CNY 2026 catalog p.40, link on product card",
-   "carton_price": 460.0,
+   "carton_price": 598.0,
    "piece_qty": 1,
-   "loose_price": 644.0,
+   "loose_price": 598.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 460.0
   },
   {
    "sku": "HB210",
@@ -6514,7 +6723,7 @@
    "title": "9寸高138发盆花 C - 五虎将 赵云",
    "name_en": "9\"138 SHOOT CAKE - C - ZHAO YUN",
    "packing": "1/1",
-   "price": 430.0,
+   "price": 559.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 C - 五虎将 赵云    9\"138 SHOOT CAKE - C - ZHAO YUN     1/1   RM430.00",
    "image": "img/p/HB210.webp",
@@ -6534,11 +6743,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 C 五虎将 赵云",
    "video_source": "Hunter Boom CNY 2026 catalog p.40, link on product card",
-   "carton_price": 430.0,
+   "carton_price": 559.0,
    "piece_qty": 1,
-   "loose_price": 602.0,
+   "loose_price": 559.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 430.0
   },
   {
    "sku": "HB211",
@@ -6546,7 +6756,7 @@
    "title": "9寸高138发盆花 D - 五虎将 马超",
    "name_en": "9\"138 SHOOT CAKE - D - MA CHAO",
    "packing": "1/1",
-   "price": 438.0,
+   "price": 570.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 D - 五虎将 马超    9\"138 SHOOT CAKE - D - MA CHAO      1/1   RM438.00",
    "image": "img/p/HB211.webp",
@@ -6566,11 +6776,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 D 五虎将 马超",
    "video_source": "Hunter Boom CNY 2026 catalog p.40, link on product card",
-   "carton_price": 438.0,
+   "carton_price": 570.0,
    "piece_qty": 1,
-   "loose_price": 613.2,
+   "loose_price": 570.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 438.0
   },
   {
    "sku": "HB212",
@@ -6578,7 +6789,7 @@
    "title": "9寸高138发盆花 E - 五虎将 黄忠",
    "name_en": "9\"138 SHOOT CAKE - E - HUANG ZHONG",
    "packing": "1/1",
-   "price": 420.0,
+   "price": 546.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 E - 五虎将 黄忠     9\"138 SHOOT CAKE - E - HUANG       1/1   RM420.00 | ZHONG",
    "image": "img/p/HB212.webp",
@@ -6598,11 +6809,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 E 五虎将 黄忠",
    "video_source": "Hunter Boom CNY 2026 catalog p.40, link on product card",
-   "carton_price": 420.0,
+   "carton_price": 546.0,
    "piece_qty": 1,
-   "loose_price": 588.0,
+   "loose_price": 546.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 420.0
   },
   {
    "sku": "HB213",
@@ -6610,7 +6822,7 @@
    "title": "9寸高138发盆花 F - 五大军师 周瑜",
    "name_en": "9\"138 SHOOT CAKE - F - ZHOU YU",
    "packing": "1/1",
-   "price": 438.0,
+   "price": 570.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 F - 五大军师 周瑜    9\"138 SHOOT CAKE - F - ZHOU YU     1/1   RM438.00",
    "image": "img/p/HB213.webp",
@@ -6630,11 +6842,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 军师系列：周瑜9138F",
    "video_source": "Hunter Boom CNY 2026 catalog p.42, link on product card",
-   "carton_price": 438.0,
+   "carton_price": 570.0,
    "piece_qty": 1,
-   "loose_price": 613.2,
+   "loose_price": 570.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 438.0
   },
   {
    "sku": "HB214",
@@ -6642,7 +6855,7 @@
    "title": "9寸高138发盆花 G - 五大军师 诸葛亮",
    "name_en": "9\"138 SHOOT CAKE - G - ZHU GE LIANG",
    "packing": "1/1",
-   "price": 420.0,
+   "price": 546.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 G - 五大军师 诸葛    9\"138 SHOOT CAKE - G - ZHU GE      1/1   RM420.00 | 亮                          LIANG",
    "image": "img/p/HB214.webp",
@@ -6662,11 +6875,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 军师系列：诸葛亮9138G",
    "video_source": "Hunter Boom CNY 2026 catalog p.42, link on product card",
-   "carton_price": 420.0,
+   "carton_price": 546.0,
    "piece_qty": 1,
-   "loose_price": 588.0,
+   "loose_price": 546.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 420.0
   },
   {
    "sku": "HB215",
@@ -6674,7 +6888,7 @@
    "title": "9寸高138发盆花 H - 五大军师 陆逊",
    "name_en": "9\"138 SHOOT CAKE - H - LU XUN",
    "packing": "1/1",
-   "price": 418.0,
+   "price": 544.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 H - 五大军师 陆逊     9\"138 SHOOT CAKE - H - LU XUN       1/1     RM418.00",
    "image": "img/p/HB215.webp",
@@ -6694,11 +6908,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 军师系列：陆逊9138H",
    "video_source": "Hunter Boom CNY 2026 catalog p.42, link on product card",
-   "carton_price": 418.0,
+   "carton_price": 544.0,
    "piece_qty": 1,
-   "loose_price": 585.2,
+   "loose_price": 544.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 418.0
   },
   {
    "sku": "HB216",
@@ -6706,7 +6921,7 @@
    "title": "9寸高138发盆花 I - 五大军师 庞统",
    "name_en": "9\"138 SHOOT CAKE - I - PANG TONG",
    "packing": "1/1",
-   "price": 408.0,
+   "price": 531.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 I - 五大军师 庞统      9\"138 SHOOT CAKE - I - PANG        1/1     RM408.00 | TONG",
    "image": "img/p/HB216.webp",
@@ -6726,11 +6941,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 军师系列：庞统9138I",
    "video_source": "Hunter Boom CNY 2026 catalog p.42, link on product card",
-   "carton_price": 408.0,
+   "carton_price": 531.0,
    "piece_qty": 1,
-   "loose_price": 571.2,
+   "loose_price": 531.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 408.0
   },
   {
    "sku": "HB217",
@@ -6738,7 +6954,7 @@
    "title": "9寸高138发盆花 J - 五大军师 司马懿",
    "name_en": "9\"138 SHOOT CAKE - J - SI MA Y",
    "packing": "1/1",
-   "price": 430.0,
+   "price": 559.0,
    "category": "bigcake",
    "source_line": "9寸高138发盆花 J - 五大军师 司马      9\"138 SHOOT CAKE - J - SI MA Y     1/1     RM430.00 | 懿",
    "image": "img/p/HB217.webp",
@@ -6758,11 +6974,12 @@
    "video_orientation": "vertical",
    "video_title": "9寸138发 军师系列： 司马懿9138J",
    "video_source": "Hunter Boom CNY 2026 catalog p.42, link on product card",
-   "carton_price": 430.0,
+   "carton_price": 559.0,
    "piece_qty": 1,
-   "loose_price": 602.0,
+   "loose_price": 559.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 430.0
   },
   {
    "sku": "HB218",
@@ -6770,15 +6987,16 @@
    "title": "9寸138发盆花-福星高照",
    "name_en": "9\"138 SHOOT CAKE",
    "packing": "1/1",
-   "price": 390.0,
+   "price": 507.0,
    "category": "bigcake",
    "source_line": "9寸138发盆花-福星高照                9\"138 SHOOT CAKE              1/1     RM390.00",
    "image": null,
-   "carton_price": 390.0,
+   "carton_price": 507.0,
    "piece_qty": 1,
-   "loose_price": 546.0,
+   "loose_price": 507.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 390.0
   },
   {
    "sku": "HB219",
@@ -6786,15 +7004,16 @@
    "title": "9寸138发盆花-大富大贵",
    "name_en": "9\"138 SHOOT CAKE - BESAR & MAHAL VIP",
    "packing": "1/1",
-   "price": 478.0,
+   "price": 622.0,
    "category": "bigcake",
    "source_line": "9寸138发盆花-大富大贵           9\"138 SHOOT CAKE - BESAR &         1/1     RM478.00 | MAHAL VIP",
    "image": null,
-   "carton_price": 478.0,
+   "carton_price": 622.0,
    "piece_qty": 1,
-   "loose_price": 669.2,
+   "loose_price": 622.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 478.0
   },
   {
    "sku": "HB220",
@@ -6802,15 +7021,16 @@
    "title": "10寸138发盆花-焰火传奇",
    "name_en": "10\"138 SHOOT CAKE",
    "packing": "1/1",
-   "price": 478.0,
+   "price": 622.0,
    "category": "bigcake",
    "source_line": "10寸138发盆花-焰火传奇              10\"138 SHOOT CAKE              1/1     RM478.00",
    "image": null,
-   "carton_price": 478.0,
+   "carton_price": 622.0,
    "piece_qty": 1,
-   "loose_price": 669.2,
+   "loose_price": 622.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 478.0
   },
   {
    "sku": "HB221",
@@ -6818,7 +7038,7 @@
    "title": "10寸高138发盆花 A - 东海龙王 敖广",
    "name_en": "10\"138 SHOOT CAKE A - EAST DRAGON",
    "packing": "1/1",
-   "price": 420.0,
+   "price": 546.0,
    "category": "bigcake",
    "source_line": "10寸高138发盆花 A - 东海龙王 敖      10\"138 SHOOT CAKE A - EAST         1/1     RM420.00 | 广                          DRAGON",
    "image": "img/p/HB221.webp",
@@ -6838,11 +7058,12 @@
    "video_orientation": "vertical",
    "video_title": "10寸138发A 东海龙王",
    "video_source": "Hunter Boom CNY 2026 catalog p.44, link on product card",
-   "carton_price": 420.0,
+   "carton_price": 546.0,
    "piece_qty": 1,
-   "loose_price": 588.0,
+   "loose_price": 546.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 420.0
   },
   {
    "sku": "HB222",
@@ -6850,7 +7071,7 @@
    "title": "10寸高138发盆花 B - 西海龙王 敖闰",
    "name_en": "10\"138 SHOOT CAKE B - WEST DRAGON 1",
    "packing": "1/1",
-   "price": 448.0,
+   "price": 583.0,
    "category": "bigcake",
    "source_line": "10寸高138发盆花 B - 西海龙王 敖闰     10\"138 SHOOT CAKE B - WEST         1/1     RM448.00 | DRAGON 1",
    "image": "img/p/HB222.webp",
@@ -6870,11 +7091,12 @@
    "video_orientation": "vertical",
    "video_title": "10寸138 B 西海龙王",
    "video_source": "Hunter Boom CNY 2026 catalog p.44, link on product card",
-   "carton_price": 448.0,
+   "carton_price": 583.0,
    "piece_qty": 1,
-   "loose_price": 627.2,
+   "loose_price": 583.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 448.0
   },
   {
    "sku": "HB223",
@@ -6882,7 +7104,7 @@
    "title": "10寸高138发盆花 C - 北海龙王 敖顺",
    "name_en": "10\"138 SHOOT CAKE C - NORTH DRAGON",
    "packing": "1/1",
-   "price": 448.0,
+   "price": 583.0,
    "category": "bigcake",
    "source_line": "10寸高138发盆花 C - 北海龙王 敖顺    10\"138 SHOOT CAKE C - NORTH         1/1     RM448.00 | DRAGON",
    "image": "img/p/HB223.webp",
@@ -6902,11 +7124,12 @@
    "video_orientation": "vertical",
    "video_title": "10寸138 C 北海龙王",
    "video_source": "Hunter Boom CNY 2026 catalog p.44, link on product card",
-   "carton_price": 448.0,
+   "carton_price": 583.0,
    "piece_qty": 1,
-   "loose_price": 627.2,
+   "loose_price": 583.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 448.0
   },
   {
    "sku": "HB224",
@@ -6914,7 +7137,7 @@
    "title": "10寸高138发盆花 D - 南海龙王 敖钦",
    "name_en": "10\"138 SHOOT CAKE D - SOUTH DRAGON",
    "packing": "1/1",
-   "price": 448.0,
+   "price": 583.0,
    "category": "bigcake",
    "source_line": "10寸高138发盆花 D - 南海龙王 敖     10\"138 SHOOT CAKE D - SOUTH         1/1     RM448.00 | 钦                          DRAGON",
    "image": "img/p/HB224.webp",
@@ -6934,11 +7157,12 @@
    "video_orientation": "vertical",
    "video_title": "10寸138 D 南海龙王",
    "video_source": "Hunter Boom CNY 2026 catalog p.44, link on product card",
-   "carton_price": 448.0,
+   "carton_price": 583.0,
    "piece_qty": 1,
-   "loose_price": 627.2,
+   "loose_price": 583.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 448.0
   },
   {
    "sku": "HB225",
@@ -6946,7 +7170,7 @@
    "title": "10寸高138发盆花 B1 - 金麒麟",
    "name_en": "10\"138 SHOOT CAKE B1 - GOLD KIRIN",
    "packing": "1/1",
-   "price": 528.0,
+   "price": 687.0,
    "category": "bigcake",
    "source_line": "10寸高138发盆花 B1 - 金麒麟      10\"138 SHOOT CAKE B1 - GOLD        1/1     RM528.00 | KIRIN",
    "image": "img/p/HB225.webp",
@@ -6966,11 +7190,12 @@
    "video_orientation": "vertical",
    "video_title": "10寸138发 B1 金麒麟 GOLD KIRIN",
    "video_source": "Hunter Boom CNY 2026 catalog p.46, link on product card",
-   "carton_price": 528.0,
+   "carton_price": 687.0,
    "piece_qty": 1,
-   "loose_price": 739.2,
+   "loose_price": 687.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 528.0
   },
   {
    "sku": "HB226",
@@ -6978,7 +7203,7 @@
    "title": "10寸高138发盆花 B2 - 木麒麟",
    "name_en": "10\"138 SHOOT CAKE B2 - WOOD KIRIN",
    "packing": "1/1",
-   "price": 528.0,
+   "price": 687.0,
    "category": "bigcake",
    "source_line": "10寸高138发盆花 B2 - 木麒麟     10\"138 SHOOT CAKE B2 - WOOD         1/1     RM528.00 | KIRIN",
    "image": "img/p/HB226.webp",
@@ -6998,11 +7223,12 @@
    "video_orientation": "vertical",
    "video_title": "10寸138发 B2 木麒麟 WOOD KIRIN",
    "video_source": "Hunter Boom CNY 2026 catalog p.46, link on product card",
-   "carton_price": 528.0,
+   "carton_price": 687.0,
    "piece_qty": 1,
-   "loose_price": 739.2,
+   "loose_price": 687.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 528.0
   },
   {
    "sku": "HB227",
@@ -7010,7 +7236,7 @@
    "title": "10寸高138发盆花 B3 - 水麒麟",
    "name_en": "10\"138 SHOOT CAKE B3 - AQUA KIRIN",
    "packing": "1/1",
-   "price": 520.0,
+   "price": 676.0,
    "category": "bigcake",
    "source_line": "10寸高138发盆花 B3 - 水麒麟     10\"138 SHOOT CAKE B3 - AQUA         1/1     RM520.00 | KIRIN",
    "image": "img/p/HB227.webp",
@@ -7030,11 +7256,12 @@
    "video_orientation": "vertical",
    "video_title": "10寸138发 B3 水麒麟 AQUA KIRIN",
    "video_source": "Hunter Boom CNY 2026 catalog p.46, link on product card",
-   "carton_price": 520.0,
+   "carton_price": 676.0,
    "piece_qty": 1,
-   "loose_price": 728.0,
+   "loose_price": 676.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 520.0
   },
   {
    "sku": "HB228",
@@ -7042,7 +7269,7 @@
    "title": "10寸高138发盆花 B4 - 火麒麟",
    "name_en": "10\"138 SHOOT CAKE B4 - FIRE KIRIN",
    "packing": "1/1",
-   "price": 518.0,
+   "price": 674.0,
    "category": "bigcake",
    "source_line": "10寸高138发盆花 B4 - 火麒麟    10\"138 SHOOT CAKE B4 - FIRE KIRIN    1/1     RM518.00",
    "image": "img/p/HB228.webp",
@@ -7062,11 +7289,12 @@
    "video_orientation": "vertical",
    "video_title": "10寸138发 B4 火麒麟 FIRE KIRIN",
    "video_source": "Hunter Boom CNY 2026 catalog p.46, link on product card",
-   "carton_price": 518.0,
+   "carton_price": 674.0,
    "piece_qty": 1,
-   "loose_price": 725.2,
+   "loose_price": 674.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 518.0
   },
   {
    "sku": "HB229",
@@ -7074,7 +7302,7 @@
    "title": "10寸高138发盆花 B5 - 土麒麟",
    "name_en": "10\"138 SHOOT CAKE B5 - SOIL KIRIN",
    "packing": "1/1",
-   "price": 528.0,
+   "price": 687.0,
    "category": "bigcake",
    "source_line": "10寸高138发盆花 B5 - 土麒麟      10\"138 SHOOT CAKE B5 - SOIL        1/1     RM528.00 | KIRIN",
    "image": "img/p/HB229.webp",
@@ -7094,11 +7322,12 @@
    "video_orientation": "vertical",
    "video_title": "10寸138发 B5 土麒麟 SOIL KIRIN",
    "video_source": "Hunter Boom CNY 2026 catalog p.46, link on product card",
-   "carton_price": 528.0,
+   "carton_price": 687.0,
    "piece_qty": 1,
-   "loose_price": 739.2,
+   "loose_price": 687.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 528.0
   },
   {
    "sku": "HB230",
@@ -7106,7 +7335,7 @@
    "title": "10寸高36发盆 - 红狼至尊",
    "name_en": "10\"36 SHOOT CAKE - RED WOLF",
    "packing": "4/1",
-   "price": 524.0,
+   "price": 545.0,
    "category": "bigcake",
    "source_line": "10寸高36发盆 - 红狼至尊        10\"36 SHOOT CAKE - RED WOLF         4/1     RM430.00",
    "image": "img/p/HB230.webp",
@@ -7126,11 +7355,12 @@
    "video_orientation": "vertical",
    "video_title": "10寸36发 狼嚎 红狼至尊1036",
    "video_source": "Hunter Boom CNY 2026 catalog p.48, link on product card",
-   "carton_price": 524.0,
+   "carton_price": 545.0,
    "piece_qty": 4,
-   "loose_price": 183.4,
+   "loose_price": 197.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 419.0
   },
   {
    "sku": "HB231",
@@ -7138,7 +7368,7 @@
    "title": "10寸高49发盆 - 狼嚎天下",
    "name_en": "10\"49 SHOOT CAKE - SILVER WOLF",
    "packing": "4/1",
-   "price": 603.0,
+   "price": 627.0,
    "category": "bigcake",
    "source_line": "10寸高49发盆 - 狼嚎天下       10\"49 SHOOT CAKE - SILVER WOLF       4/1     RM490.00",
    "image": "img/p/HB231.webp",
@@ -7158,11 +7388,12 @@
    "video_orientation": "vertical",
    "video_title": "10寸49发 狼嚎天下 1049",
    "video_source": "Hunter Boom CNY 2026 catalog p.48, link on product card",
-   "carton_price": 603.0,
+   "carton_price": 627.0,
    "piece_qty": 4,
-   "loose_price": 211.05,
+   "loose_price": 227.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 482.0
   },
   {
    "sku": "HB232",
@@ -7170,7 +7401,7 @@
    "title": "10寸高138发盆花 - 狼王",
    "name_en": "10\"138 SHOOT CAKE - WOLF KING",
    "packing": "1/1",
-   "price": 468.0,
+   "price": 609.0,
    "category": "bigcake",
    "source_line": "10寸高138发盆花 - 狼王       10\"138 SHOOT CAKE - WOLF KING        1/1     RM468.00",
    "image": "img/p/HB232.webp",
@@ -7190,11 +7421,12 @@
    "video_orientation": "vertical",
    "video_title": "10寸138发 狼王 10”138 Wolf King",
    "video_source": "Hunter Boom CNY 2026 catalog p.48, link on product card",
-   "carton_price": 468.0,
+   "carton_price": 609.0,
    "piece_qty": 1,
-   "loose_price": 655.2,
+   "loose_price": 609.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 468.0
   },
   {
    "sku": "HB233",
@@ -7202,7 +7434,7 @@
    "title": "精品 10寸高138发盆花 - 杀破狼",
    "name_en": "10\"138 SHOOT CAKE - WOLF KING VIP",
    "packing": "1/1",
-   "price": 594.0,
+   "price": 618.0,
    "category": "bigcake",
    "source_line": "精品 10寸高138发盆花 - 杀破狼     10\"138 SHOOT CAKE - WOLF KING        1/1     RM478.00 | VIP",
    "image": "img/p/HB233.webp",
@@ -7222,11 +7454,12 @@
    "video_orientation": "vertical",
    "video_title": "10寸138发 杀破狼 WOLF VVIP",
    "video_source": "Hunter Boom CNY 2026 catalog p.48, link on product card",
-   "carton_price": 594.0,
+   "carton_price": 618.0,
    "piece_qty": 1,
-   "loose_price": 831.6,
+   "loose_price": 618.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 475.0
   },
   {
    "sku": "HB234",
@@ -7234,7 +7467,7 @@
    "title": "11寸高138发盆花 A - 四大天王 魔礼青",
    "name_en": "11\"138 SHOOT CAKE A - MOLI QING (1.5)",
    "packing": "1/1",
-   "price": 568.0,
+   "price": 739.0,
    "category": "bigcake",
    "source_line": "11寸高138发盆花 A - 四大天王 魔    11\"138 SHOOT CAKE A - MOLI QING      1/1     RM568.00 | 礼青                           (1.5)",
    "image": "img/p/HB234.webp",
@@ -7254,11 +7487,12 @@
    "video_orientation": "vertical",
    "video_title": "11寸138A 四大天王魔家四将-魔礼青",
    "video_source": "Hunter Boom CNY 2026 catalog p.50, link on product card",
-   "carton_price": 568.0,
+   "carton_price": 739.0,
    "piece_qty": 1,
-   "loose_price": 795.2,
+   "loose_price": 739.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 568.0
   },
   {
    "sku": "HB235",
@@ -7266,7 +7500,7 @@
    "title": "11寸高138发盆花 B - 四大天王 魔礼红",
    "name_en": "11\"138 SHOOT CAKE B - MOLI HONG (1.5)",
    "packing": "1/1",
-   "price": 568.0,
+   "price": 739.0,
    "category": "bigcake",
    "source_line": "11寸高138发盆花 B - 四大天王 魔礼     11\"138 SHOOT CAKE B - MOLI         1/1     RM568.00 | 红                        HONG (1.5)",
    "image": "img/p/HB235.webp",
@@ -7286,11 +7520,12 @@
    "video_orientation": "vertical",
    "video_title": "11寸138B 四大天王魔家四将-魔礼红",
    "video_source": "Hunter Boom CNY 2026 catalog p.50, link on product card",
-   "carton_price": 568.0,
+   "carton_price": 739.0,
    "piece_qty": 1,
-   "loose_price": 795.2,
+   "loose_price": 739.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 568.0
   },
   {
    "sku": "HB236",
@@ -7298,7 +7533,7 @@
    "title": "11寸高138发盆花 C - 四大天王 魔礼海",
    "name_en": "11\"138 SHOOT CAKE C - MOLI HAI (1.5)",
    "packing": "1/1",
-   "price": 568.0,
+   "price": 739.0,
    "category": "bigcake",
    "source_line": "11寸高138发盆花 C - 四大天王 魔礼   11\"138 SHOOT CAKE C - MOLI HAI       1/1     RM568.00 | 海                          (1.5)",
    "image": "img/p/HB236.webp",
@@ -7318,11 +7553,12 @@
    "video_orientation": "vertical",
    "video_title": "11寸138C 四大天王魔家四将-魔礼海",
    "video_source": "Hunter Boom CNY 2026 catalog p.50, link on product card",
-   "carton_price": 568.0,
+   "carton_price": 739.0,
    "piece_qty": 1,
-   "loose_price": 795.2,
+   "loose_price": 739.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 568.0
   },
   {
    "sku": "HB237",
@@ -7330,7 +7566,7 @@
    "title": "11寸高138发盆花 D - 四大天王 魔礼寿",
    "name_en": "11\"138 SHOOT CAKE D - MOLI SOU (1.5)",
    "packing": "1/1",
-   "price": 568.0,
+   "price": 739.0,
    "category": "bigcake",
    "source_line": "11寸高138发盆花 D - 四大天王 魔    11\"138 SHOOT CAKE D - MOLI SOU       1/1     RM568.00 | 礼寿                           (1.5)",
    "image": "img/p/HB237.webp",
@@ -7350,11 +7586,12 @@
    "video_orientation": "vertical",
    "video_title": "11寸138D 四大天王魔家四将-魔礼寿",
    "video_source": "Hunter Boom CNY 2026 catalog p.50, link on product card",
-   "carton_price": 568.0,
+   "carton_price": 739.0,
    "piece_qty": 1,
-   "loose_price": 795.2,
+   "loose_price": 739.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 568.0
   },
   {
    "sku": "HB238",
@@ -7362,7 +7599,7 @@
    "title": "12寸高138发盆花 - 吉腾之花",
    "name_en": "12\"138 SHOOT CAKE - FLOWER OF JT",
    "packing": "1/1",
-   "price": 558.0,
+   "price": 726.0,
    "category": "bigcake",
    "source_line": "12寸高138发盆花 - 吉腾之花      12\"138 SHOOT CAKE - FLOWER OF        1/1     RM558.00 | JT",
    "image": "img/p/HB238.webp",
@@ -7382,11 +7619,12 @@
    "video_orientation": "vertical",
    "video_title": "12寸138发 吉腾之花 JT FLOWER",
    "video_source": "Hunter Boom CNY 2026 catalog p.52, link on product card",
-   "carton_price": 558.0,
+   "carton_price": 726.0,
    "piece_qty": 1,
-   "loose_price": 781.2,
+   "loose_price": 726.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 558.0
   },
   {
    "sku": "HB239",
@@ -7394,7 +7632,7 @@
    "title": "12寸高138发盆花 - 蓝色梦想",
    "name_en": "12\"138 SHOOT CAKE - BLUE DREAM",
    "packing": "1/1",
-   "price": 588.0,
+   "price": 765.0,
    "category": "bigcake",
    "source_line": "12寸高138发盆花 - 蓝色梦想      12\"138 SHOOT CAKE - BLUE DREAM       1/1     RM588.00",
    "image": "img/p/HB239.webp",
@@ -7414,11 +7652,12 @@
    "video_orientation": "vertical",
    "video_title": "12寸138发 蓝色梦想 BLUE DREAM 12‘138",
    "video_source": "Hunter Boom CNY 2026 catalog p.52, link on product card",
-   "carton_price": 588.0,
+   "carton_price": 765.0,
    "piece_qty": 1,
-   "loose_price": 823.2,
+   "loose_price": 765.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 588.0
   },
   {
    "sku": "HB240",
@@ -7426,7 +7665,7 @@
    "title": "超级彩雷王",
    "name_en": "SUPER CLOUD CAI LEI WANG",
    "packing": "100/20",
-   "price": 657.0,
+   "price": 683.0,
    "category": "sound",
    "source_line": "超级彩雷王                SUPER CLOUD CAI LEI WANG         100/20   RM530.00",
    "image": "img/p/HB240.webp",
@@ -7446,11 +7685,12 @@
    "video_orientation": "vertical",
    "video_title": "1) 超级彩雷王 - SUPER CLOUD CAI LEI WANG.mp4",
    "video_source": "TT Fireworks catalog p.2, link on product card",
-   "carton_price": 657.0,
+   "carton_price": 683.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 525.0
   },
   {
    "sku": "HB241",
@@ -7458,7 +7698,7 @@
    "title": "超级大地雷公",
    "name_en": "SUPER CLOUD DA DI LEI GONG",
    "packing": "50/20",
-   "price": 907.0,
+   "price": 943.0,
    "category": "sound",
    "source_line": "超级大地雷公              SUPER CLOUD DA DI LEI GONG        50/20    RM708.00",
    "image": "img/p/HB241.webp",
@@ -7478,11 +7718,12 @@
    "video_orientation": "vertical",
    "video_title": "2) 超级大地雷公 - SUPER CLOUD DA DI LEI GONG.mp4",
    "video_source": "TT Fireworks catalog p.2, link on product card",
-   "carton_price": 907.0,
+   "carton_price": 943.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 725.0
   },
   {
    "sku": "HB242",
@@ -7490,7 +7731,7 @@
    "title": "TT BOOM",
    "name_en": "",
    "packing": "80/10",
-   "price": 1008.0,
+   "price": 1311.0,
    "category": "sound",
    "source_line": "TT BOOM                      TT BOOM                 80/10    RM1,008.00",
    "image": "img/p/HB242.webp",
@@ -7510,11 +7751,12 @@
    "video_orientation": "vertical",
    "video_title": "3) TT BOOM.mp4",
    "video_source": "TT Fireworks catalog p.2, link on product card",
-   "carton_price": 1008.0,
+   "carton_price": 1311.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
-   "sale_mode": "carton"
+   "sale_mode": "carton",
+   "list_carton_price": 1008.0
   },
   {
    "sku": "HB243",
@@ -7522,7 +7764,7 @@
    "title": "4寸168发盆花 三军海",
    "name_en": "4\"168 SHOOT CAKE NAVY",
    "packing": "3/1",
-   "price": 688.0,
+   "price": 715.0,
    "category": "cake",
    "source_line": "4寸168发盆花 三军海             4\"168 SHOOT CAKE NAVY            3/1     RM548.00",
    "image": "img/p/HB243.webp",
@@ -7542,11 +7784,12 @@
    "video_orientation": "vertical",
    "video_title": "1) NAVY 海军.mov",
    "video_source": "TT Fireworks catalog p.3, link on product card",
-   "carton_price": 688.0,
+   "carton_price": 715.0,
    "piece_qty": 3,
-   "loose_price": 321.07,
+   "loose_price": 345.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 550.0
   },
   {
    "sku": "HB244",
@@ -7554,7 +7797,7 @@
    "title": "4寸268发盆花 三军陆",
    "name_en": "4\"268 SHOOT CAKE ARMY",
    "packing": "2/1",
-   "price": 750.0,
+   "price": 780.0,
    "category": "cake",
    "source_line": "4寸268发盆花 三军陆          4\"268 SHOOT CAKE ARMY        2/1   RM608.00",
    "image": "img/p/HB244.webp",
@@ -7574,11 +7817,12 @@
    "video_orientation": "vertical",
    "video_title": "2) ARMY 陆军.mov",
    "video_source": "TT Fireworks catalog p.3, link on product card",
-   "carton_price": 750.0,
+   "carton_price": 780.0,
    "piece_qty": 2,
-   "loose_price": 525.0,
+   "loose_price": 563.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 600.0
   },
   {
    "sku": "HB245",
@@ -7586,7 +7830,7 @@
    "title": "5寸299发盆花 三军空",
    "name_en": "5\"299 SHOOT CAKE AIRFORCE",
    "packing": "2/1",
-   "price": 844.0,
+   "price": 878.0,
    "category": "cake",
    "source_line": "5寸299发盆花 三军空         5\"299 SHOOT CAKE AIRFORCE     2/1   RM678.00",
    "image": "img/p/HB245.webp",
@@ -7606,11 +7850,12 @@
    "video_orientation": "vertical",
    "video_title": "3) AirForce 空军.mov",
    "video_source": "TT Fireworks catalog p.3, link on product card",
-   "carton_price": 844.0,
+   "carton_price": 878.0,
    "piece_qty": 2,
-   "loose_price": 590.8,
+   "loose_price": 633.0,
    "loose_qty_pending": false,
-   "sale_mode": "dual"
+   "sale_mode": "dual",
+   "list_carton_price": 675.0
   },
   {
    "sku": "HB246",
@@ -7618,7 +7863,7 @@
    "title": "6寸308发 百乐门 (第五代)",
    "name_en": "6\"308 SHOOT CAKE BAI LE MEN",
    "packing": "1/1",
-   "price": 719.0,
+   "price": 748.0,
    "category": "cake",
    "source_line": "6寸308发 百乐门 (第五代)     6\"308 SHOOT CAKE BAI LE MEN    1/1   RM558.00",
    "image": "img/p/HB246.webp",
@@ -7638,11 +7883,12 @@
    "video_orientation": "vertical",
    "video_title": "1) 百乐门 Bai Le Men.mp4",
    "video_source": "TT Fireworks catalog p.4, link on product card",
-   "carton_price": 719.0,
+   "carton_price": 748.0,
    "piece_qty": 1,
-   "loose_price": 1006.6,
+   "loose_price": 748.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 575.0
   },
   {
    "sku": "HB247",
@@ -7650,7 +7896,7 @@
    "title": "7寸388发 千禧门 (第五代)",
    "name_en": "7\"388 SHOOT CAKE QIAN XI MEN",
    "packing": "1/1",
-   "price": 767.0,
+   "price": 797.0,
    "category": "cake",
    "source_line": "7寸388发 千禧门 (第五代)    7\"388 SHOOT CAKE QIAN XI MEN    1/1   RM638.00",
    "image": "img/p/HB247.webp",
@@ -7670,11 +7916,12 @@
    "video_orientation": "vertical",
    "video_title": "2) 千禧门 Qian Xi Men.mp4",
    "video_source": "TT Fireworks catalog p.4, link on product card",
-   "carton_price": 767.0,
+   "carton_price": 797.0,
    "piece_qty": 1,
-   "loose_price": 1073.8,
+   "loose_price": 797.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 613.0
   },
   {
    "sku": "HB248",
@@ -7682,7 +7929,7 @@
    "title": "8寸200发 凯旋门 (全扇形)",
    "name_en": "8\"200 SHOOT CAKE KAI XUAN MEN",
    "packing": "1/1",
-   "price": 657.0,
+   "price": 683.0,
    "category": "cake",
    "source_line": "8寸200发 凯旋门 (全扇形)    8\"200 SHOOT CAKE KAI XUAN MEN   1/1   RM568.00",
    "image": "img/p/HB248.webp",
@@ -7702,11 +7949,12 @@
    "video_orientation": "vertical",
    "video_title": "3) 凯旋门 Kai Xuan Men.mp4",
    "video_source": "TT Fireworks catalog p.4, link on product card",
-   "carton_price": 657.0,
+   "carton_price": 683.0,
    "piece_qty": 1,
-   "loose_price": 919.8,
+   "loose_price": 683.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 525.0
   },
   {
    "sku": "HB249",
@@ -7714,7 +7962,7 @@
    "title": "9寸238发盆花 DEEPSEEK",
    "name_en": "9\"238 SHOOT CAKE DEEPSEEK",
    "packing": "1/1",
-   "price": 730.0,
+   "price": 949.0,
    "category": "bigcake",
    "source_line": "9寸238发盆花 DEEPSEEK     9\"238 SHOOT CAKE DEEPSEEK     1/1   RM730.00",
    "image": "img/p/HB249.webp",
@@ -7734,11 +7982,12 @@
    "video_orientation": "vertical",
    "video_title": "9238 - DEEPSEEK.mp4",
    "video_source": "TT Fireworks catalog p.5, link on product card",
-   "carton_price": 730.0,
+   "carton_price": 949.0,
    "piece_qty": 1,
-   "loose_price": 1022.0,
+   "loose_price": 949.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 730.0
   },
   {
    "sku": "HB250",
@@ -7746,7 +7995,7 @@
    "title": "9寸328发盆花 CHATGPT",
    "name_en": "9\"328 SHOOT CAKE CHATGPT",
    "packing": "1/1",
-   "price": 920.0,
+   "price": 1196.0,
    "category": "bigcake",
    "source_line": "9寸328发盆花 CHATGPT      9\"328 SHOOT CAKE CHATGPT      1/1   RM920.00",
    "image": "img/p/HB250.webp",
@@ -7766,11 +8015,12 @@
    "video_orientation": "vertical",
    "video_title": "9328 - CHATGPT.mp4",
    "video_source": "TT Fireworks catalog p.5, link on product card",
-   "carton_price": 920.0,
+   "carton_price": 1196.0,
    "piece_qty": 1,
-   "loose_price": 1288.0,
+   "loose_price": 1196.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 920.0
   },
   {
    "sku": "HB251",
@@ -7778,7 +8028,7 @@
    "title": "10寸488发大汉风歌MAX版",
    "name_en": "10\"488 SHOOT SUPER CAKE",
    "packing": "1/1",
-   "price": 3407.0,
+   "price": 3543.0,
    "category": "bigcake",
    "source_line": "10寸488发大汉风歌MAX版        10\"488 SHOOT SUPER CAKE      1/1   RM2,238.00",
    "image": "img/p/HB251.webp",
@@ -7798,11 +8048,12 @@
    "video_orientation": "vertical",
    "video_title": "10寸488发大汉风歌MAX版 - DA HAN.mp4",
    "video_source": "TT Fireworks catalog p.6, link on product card",
-   "carton_price": 3407.0,
+   "carton_price": 3543.0,
    "piece_qty": 1,
-   "loose_price": 4769.8,
+   "loose_price": 3543.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 2725.0
   },
   {
    "sku": "HB252",
@@ -7810,7 +8061,7 @@
    "title": "12寸588发大唐盛世MAX版",
    "name_en": "12\"588 SHOOT SUPER CAKE",
    "packing": "1/1",
-   "price": 3178.0,
+   "price": 4132.0,
    "category": "bigcake",
    "source_line": "12寸588发大唐盛世MAX版        12\"588 SHOOT SUPER CAKE      1/1   RM3,178.00",
    "image": "img/p/HB252.webp",
@@ -7830,11 +8081,12 @@
    "video_orientation": "vertical",
    "video_title": "12寸588发大唐盛世MAX版 - DA TANG.mp4",
    "video_source": "TT Fireworks catalog p.6, link on product card",
-   "carton_price": 3178.0,
+   "carton_price": 4132.0,
    "piece_qty": 1,
-   "loose_price": 4449.2,
+   "loose_price": 4132.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 3178.0
   },
   {
    "sku": "HB253",
@@ -7842,7 +8094,7 @@
    "title": "2寸洞25发 马皇后",
    "name_en": "2INCH 25 SHOT MA HUANG HOU",
    "packing": "1/1",
-   "price": 348.0,
+   "price": 453.0,
    "category": "shot",
    "source_line": "2寸洞25发 马皇后        2INCH 25 SHOT MA HUANG HOU      1/1   RM348.00",
    "image": "img/p/HB253.webp",
@@ -7862,11 +8114,12 @@
    "video_orientation": "vertical",
    "video_title": "1) 马皇后.mp4",
    "video_source": "TT Fireworks catalog p.7, link on product card",
-   "carton_price": 348.0,
+   "carton_price": 453.0,
    "piece_qty": 1,
-   "loose_price": 487.2,
+   "loose_price": 453.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 348.0
   },
   {
    "sku": "HB254",
@@ -7874,7 +8127,7 @@
    "title": "2寸洞36发 朱元璋",
    "name_en": "2INCH 36 SHOT ZHU YUAN ZHANG",
    "packing": "1/1",
-   "price": 448.0,
+   "price": 583.0,
    "category": "shot",
    "source_line": "2寸洞36发 朱元璋        2INCH 36 SHOT ZHU YUAN ZHANG    1/1   RM448.00",
    "image": "img/p/HB254.webp",
@@ -7894,11 +8147,12 @@
    "video_orientation": "vertical",
    "video_title": "2) 朱元璋.mp4",
    "video_source": "TT Fireworks catalog p.7, link on product card",
-   "carton_price": 448.0,
+   "carton_price": 583.0,
    "piece_qty": 1,
-   "loose_price": 627.2,
+   "loose_price": 583.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 448.0
   },
   {
    "sku": "HB255",
@@ -7906,7 +8160,7 @@
    "title": "2寸洞68发 环环相扣",
    "name_en": "2INCH 68 SHOT RING SHAPE",
    "packing": "1/1",
-   "price": 813.0,
+   "price": 845.0,
    "category": "shot",
    "source_line": "2寸洞68发 环环相扣          2INCH 68 SHOT RING SHAPE      1/1   RM688.00",
    "image": "img/p/HB255.webp",
@@ -7926,11 +8180,12 @@
    "video_orientation": "vertical",
    "video_title": "3) 环环相扣.mp4",
    "video_source": "TT Fireworks catalog p.7, link on product card",
-   "carton_price": 813.0,
+   "carton_price": 845.0,
    "piece_qty": 1,
-   "loose_price": 1138.2,
+   "loose_price": 845.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 650.0
   },
   {
    "sku": "HB256",
@@ -7938,7 +8193,7 @@
    "title": "2寸洞88发 刘伯温",
    "name_en": "2INCH 88 SHOT LIU BO WEN",
    "packing": "1/1",
-   "price": 788.0,
+   "price": 1025.0,
    "category": "shot",
    "source_line": "2寸洞88发 刘伯温          2INCH 88 SHOT LIU BO WEN      1/1   RM788.00",
    "image": "img/p/HB256.webp",
@@ -7958,11 +8213,12 @@
    "video_orientation": "vertical",
    "video_title": "2寸洞88发 刘伯温 2INCH 88 SHOT LIU BO WEN.mp4",
    "video_source": "TT Fireworks catalog p.7, card links to a public Drive folder; this is its only file",
-   "carton_price": 788.0,
+   "carton_price": 1025.0,
    "piece_qty": 1,
-   "loose_price": 1103.2,
+   "loose_price": 1025.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 788.0
   },
   {
    "sku": "HB257",
@@ -7970,7 +8226,7 @@
    "title": "3寸洞25发 赤壁之战",
    "name_en": "3\"25 SHOT CHI BI",
    "packing": "1/1",
-   "price": 860.0,
+   "price": 895.0,
    "category": "shot",
    "source_line": "3寸洞25发 赤壁之战               3\"25 SHOT CHI BI         1/1   RM848.00",
    "image": "img/p/HB257.webp",
@@ -7990,11 +8246,12 @@
    "video_orientation": "vertical",
    "video_title": "5) 3寸洞25发 赤壁之战.mp4",
    "video_source": "TT Fireworks catalog p.8, link on product card",
-   "carton_price": 860.0,
+   "carton_price": 895.0,
    "piece_qty": 1,
-   "loose_price": 1204.0,
+   "loose_price": 895.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 688.0
   },
   {
    "sku": "HB258",
@@ -8002,7 +8259,7 @@
    "title": "精品3寸洞25发 金意金钛柳",
    "name_en": "3\"25 SHOT JIN YI",
    "packing": "1/1",
-   "price": 948.0,
+   "price": 1233.0,
    "category": "shot",
    "source_line": "精品3寸洞25发 金意金钛柳             3\"25 SHOT JIN YI         1/1   RM948.00",
    "image": "img/p/HB258.webp",
@@ -8022,11 +8279,12 @@
    "video_orientation": "vertical",
    "video_title": "7) 精品3寸洞25发 金意金钛柳.mp4",
    "video_source": "TT Fireworks catalog p.9, link on product card",
-   "carton_price": 948.0,
+   "carton_price": 1233.0,
    "piece_qty": 1,
-   "loose_price": 1327.2,
+   "loose_price": 1233.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 948.0
   },
   {
    "sku": "HB259",
@@ -8034,7 +8292,7 @@
    "title": "4寸洞16发 龙腾盛世",
    "name_en": "4\"16 SHOT DRAGON",
    "packing": "1/1",
-   "price": 1148.0,
+   "price": 1493.0,
    "category": "shot",
    "source_line": "4寸洞16发 龙腾盛世              4\"16 SHOT DRAGON          1/1   RM1,148.00",
    "image": "img/p/HB259.webp",
@@ -8054,11 +8312,12 @@
    "video_orientation": "vertical",
    "video_title": "6) 4寸洞16发 龙腾盛世.mp4",
    "video_source": "TT Fireworks catalog p.8, link on product card",
-   "carton_price": 1148.0,
+   "carton_price": 1493.0,
    "piece_qty": 1,
-   "loose_price": 1607.2,
+   "loose_price": 1493.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 1148.0
   },
   {
    "sku": "HB260",
@@ -8066,7 +8325,7 @@
    "title": "精品4寸洞16发 金意金丝柳",
    "name_en": "4\"16 SHOT JIN YI",
    "packing": "1/1",
-   "price": 1348.0,
+   "price": 1753.0,
    "category": "shot",
    "source_line": "精品4寸洞16发 金意金丝柳             4\"16 SHOT JIN YI         1/1   RM1,348.00",
    "image": "img/p/HB260.webp",
@@ -8086,18 +8345,20 @@
    "video_orientation": "vertical",
    "video_title": "8) 精品4寸洞16发 金意金丝柳.mp4",
    "video_source": "TT Fireworks catalog p.9, link on product card",
-   "carton_price": 1348.0,
+   "carton_price": 1753.0,
    "piece_qty": 1,
-   "loose_price": 1887.2,
+   "loose_price": 1753.0,
    "loose_qty_pending": false,
-   "sale_mode": "single"
+   "sale_mode": "single",
+   "list_carton_price": 1348.0
   }
  ],
  "generated": "2026-11-12",
  "pricing_rule": {
-  "loose_markup": 1.4,
-  "rounding": "ROUND_HALF_UP 0.01",
-  "formula": "loose_price = carton_price / piece_qty * 1.40",
-  "set": "2026-11-13"
+  "carton_markup": 1.3,
+  "single_markup": 1.3,
+  "loose": "list LOOSE * 1.50",
+  "rounding": "ceil to whole RM",
+  "set": "2026-12-16 rule4 new 2027 list"
  }
 }

@@ -34,7 +34,7 @@ function hideOk(){var k=document.getElementById('dwok');if(k)k.hidden=true;if(!b
 function sv(a){try{localStorage.setItem(K,JSON.stringify(a))}catch(e){}hideOk();render()}
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function r2(n){return Math.round((Number(n)||0)*100)/100}
-function rm(n){return 'RM'+Number(n||0).toFixed(2).replace(/\B(?=(\d{3})+(?!\d))/g,',')}
+function rm(n){n=Number(n||0);return 'RM'+(n===Math.round(n)?n.toFixed(0):n.toFixed(2)).replace(/\B(?=(\d{3})+(?!\d))/g,',')}
 function total(a){return r2(a.reduce(function(s,x){return s+(x.p||0)*x.q},0))}
 function count(a){return a.reduce(function(s,x){return s+x.q},0)}
 function waUrl(t){return 'https://wa.me/'+WA+'?text='+encodeURIComponent(t)}
