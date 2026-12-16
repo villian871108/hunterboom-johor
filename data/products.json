@@ -1,7 +1,7 @@
 {
  "currency": "MYR",
- "source": "Hunter Boom supply/agent price list PDF (价目表)",
- "price_note": "整盒/整箱卖价 = 价目表箱价 × 1.30；散装卖价 = 价目表散装价（LOOSE）× 1.50；单件商品（包装 1/1）卖价 = 价目表箱价 × 1.30。所有卖价进位到整数令吉。其他包装规格只卖整盒（× 1.30）。实际价格与数量以 WhatsApp 店家确认为准。",
+ "source": "FINAL WWW -WWF 2027 agent price list (AGENT / LOOSE)",
+ "price_note": "整盒/整箱卖价 = 价目表代理价（AGENT）× 1.30；散装卖价 = 价目表散装价（LOOSE）× 1.50；单件商品（包装 1/1）卖价 = 价目表代理价 × 1.30。所有卖价进位到整数令吉。其他包装规格只卖整盒（× 1.30）。实际价格与数量以 WhatsApp 店家确认为准。",
  "categories": [
   {
    "id": "hongpao",
@@ -104,7 +104,7 @@
    "title": "8尺红炮 - 礼盒+彩箱",
    "name_en": "8 FT RED BOX",
    "packing": "40/1",
-   "price": 237.0,
+   "price": 270.0,
    "category": "hongpao",
    "source_line": "8尺红炮 - 礼盒+彩箱              8 FT RED BOX          40/1     RM238.00",
    "image": "img/p/HB002.webp",
@@ -124,12 +124,12 @@
    "video_orientation": "vertical",
    "video_title": "八尺红炮彩盒 8 KAKI BOX",
    "video_source": "Hunter Boom CNY 2026 catalog p.3, link on product card",
-   "carton_price": 237.0,
+   "carton_price": 270.0,
    "piece_qty": 40,
-   "loose_price": 9.0,
+   "loose_price": 11.0,
    "loose_qty_pending": false,
    "sale_mode": "dual",
-   "list_carton_price": 182.0
+   "list_carton_price": 207.0
   },
   {
    "sku": "HB003",
@@ -137,7 +137,7 @@
    "title": "8尺特红(1.0)",
    "name_en": "8 FT RED 1.0",
    "packing": "30/1",
-   "price": 375.0,
+   "price": 407.0,
    "category": "hongpao",
    "source_line": "8尺特红(1.0)               8 FT RED 1.0         30/1     RM348.00",
    "image": "img/p/HB003.webp",
@@ -157,12 +157,12 @@
    "video_orientation": "vertical",
    "video_title": "八尺特红1.0 - 8 kaki 1.0 Red",
    "video_source": "Hunter Boom CNY 2026 catalog p.3, link on product card",
-   "carton_price": 375.0,
+   "carton_price": 407.0,
    "piece_qty": 30,
-   "loose_price": 18.0,
+   "loose_price": 20.0,
    "loose_qty_pending": false,
    "sale_mode": "dual",
-   "list_carton_price": 288.0
+   "list_carton_price": 313.0
   },
   {
    "sku": "HB004",
@@ -170,7 +170,7 @@
    "title": "8尺玫瑰红(1.0)",
    "name_en": "8 FT ROSE 1.0",
    "packing": "30/1",
-   "price": 375.0,
+   "price": 407.0,
    "category": "hongpao",
    "source_line": "8尺玫瑰红(1.0)              8 FT ROSE 1.0         30/1     RM348.00",
    "image": "img/p/HB004.webp",
@@ -190,12 +190,12 @@
    "video_orientation": "horizontal",
    "video_title": "八尺玫瑰1.0 - 8 kaki 1.0 Rose",
    "video_source": "Hunter Boom CNY 2026 catalog p.3, link on product card",
-   "carton_price": 375.0,
+   "carton_price": 407.0,
    "piece_qty": 30,
-   "loose_price": 18.0,
+   "loose_price": 20.0,
    "loose_qty_pending": false,
    "sale_mode": "dual",
-   "list_carton_price": 288.0
+   "list_carton_price": 313.0
   },
   {
    "sku": "HB005",
@@ -203,7 +203,7 @@
    "title": "8尺满地黄金(1.0)",
    "name_en": "8 FT EMAS 1.0",
    "packing": "30/1",
-   "price": 390.0,
+   "price": 423.0,
    "category": "hongpao",
    "source_line": "8尺满地黄金(1.0)              8 FT EMAS 1.0         30/1     RM360.00",
    "image": "img/p/HB005.webp",
@@ -223,12 +223,12 @@
    "video_orientation": "vertical",
    "video_title": "八尺满地黄金1.0 - 8 kaki 1.0 Gold",
    "video_source": "Hunter Boom CNY 2026 catalog p.3, link on product card",
-   "carton_price": 390.0,
+   "carton_price": 423.0,
    "piece_qty": 30,
-   "loose_price": 20.0,
+   "loose_price": 21.0,
    "loose_qty_pending": false,
    "sale_mode": "dual",
-   "list_carton_price": 300.0
+   "list_carton_price": 325.0
   },
   {
    "sku": "HB006",
@@ -236,7 +236,7 @@
    "title": "8尺王红炮(2.0)",
    "name_en": "8 FT KING RED 2.0",
    "packing": "12/1",
-   "price": 455.0,
+   "price": 488.0,
    "category": "hongpao",
    "source_line": "8尺王红炮(2.0)            8 FT KING RED 2.0       12/1     RM368.00",
    "image": "img/p/HB006.webp",
@@ -256,12 +256,12 @@
    "video_orientation": "vertical",
    "video_title": "八尺王2.0 - 8 Kaki 2.0",
    "video_source": "Hunter Boom CNY 2026 catalog p.3, link on product card",
-   "carton_price": 455.0,
+   "carton_price": 488.0,
    "piece_qty": 12,
-   "loose_price": 56.0,
+   "loose_price": 59.0,
    "loose_qty_pending": false,
    "sale_mode": "dual",
-   "list_carton_price": 350.0
+   "list_carton_price": 375.0
   },
   {
    "sku": "HB007",
@@ -269,7 +269,7 @@
    "title": "8尺特红(1.0) - 礼盒",
    "name_en": "8 FT RED 1.0 BOX",
    "packing": "30/1",
-   "price": 400.0,
+   "price": 432.0,
    "category": "hongpao",
    "source_line": "8尺特红(1.0) - 礼盒          8 FT RED 1.0 BOX       30/1     RM360.00",
    "image": "img/p/HB007.webp",
@@ -289,12 +289,12 @@
    "video_orientation": "vertical",
    "video_title": "八尺特红1.0 - 8 kaki 1.0 Red",
    "video_source": "Hunter Boom CNY 2026 catalog p.3, link on product card",
-   "carton_price": 400.0,
+   "carton_price": 432.0,
    "piece_qty": 30,
-   "loose_price": 20.0,
+   "loose_price": 21.0,
    "loose_qty_pending": false,
    "sale_mode": "dual",
-   "list_carton_price": 307.0
+   "list_carton_price": 332.0
   },
   {
    "sku": "HB008",
@@ -302,7 +302,7 @@
    "title": "8尺玫瑰红(1.0) - 礼盒",
    "name_en": "8 FT ROSE 1.0 BOX",
    "packing": "30/1",
-   "price": 407.0,
+   "price": 440.0,
    "category": "hongpao",
    "source_line": "8尺玫瑰红(1.0) - 礼盒         8 FT ROSE 1.0 BOX       30/1     RM368.00",
    "image": "img/p/HB008.webp",
@@ -322,12 +322,12 @@
    "video_orientation": "horizontal",
    "video_title": "八尺玫瑰1.0 - 8 kaki 1.0 Rose",
    "video_source": "Hunter Boom CNY 2026 catalog p.3, link on product card",
-   "carton_price": 407.0,
+   "carton_price": 440.0,
    "piece_qty": 30,
    "loose_price": 21.0,
    "loose_qty_pending": false,
    "sale_mode": "dual",
-   "list_carton_price": 313.0
+   "list_carton_price": 338.0
   },
   {
    "sku": "HB009",
@@ -335,7 +335,7 @@
    "title": "8尺满地黄金(1.0) - 礼盒",
    "name_en": "8 FT EMAS 1.0 BOX",
    "packing": "30/1",
-   "price": 415.0,
+   "price": 448.0,
    "category": "hongpao",
    "source_line": "8尺满地黄金(1.0) - 礼盒         8 FT EMAS 1.0 BOX       30/1     RM378.00",
    "image": "img/p/HB009.webp",
@@ -355,12 +355,12 @@
    "video_orientation": "vertical",
    "video_title": "八尺满地黄金1.0 - 8 kaki 1.0 Gold",
    "video_source": "Hunter Boom CNY 2026 catalog p.3, link on product card",
-   "carton_price": 415.0,
+   "carton_price": 448.0,
    "piece_qty": 30,
-   "loose_price": 21.0,
+   "loose_price": 23.0,
    "loose_qty_pending": false,
    "sale_mode": "dual",
-   "list_carton_price": 319.0
+   "list_carton_price": 344.0
   },
   {
    "sku": "HB010",
@@ -368,7 +368,7 @@
    "title": "8尺(1.0) 五色混装 (蓝紫橙青红)",
    "name_en": "8FT 5 COLOUR",
    "packing": "30/1",
-   "price": 472.0,
+   "price": 505.0,
    "category": "hongpao",
    "source_line": "8尺(1.0) 五色混装 (蓝紫橙青红)         8FT 5 COLOUR          30/1     RM418.00",
    "image": "img/p/HB010.webp",
@@ -388,12 +388,12 @@
    "video_orientation": "vertical",
    "video_title": "8尺 1.0 五色混装",
    "video_source": "Hunter Boom CNY 2026 catalog p.4, link on product card",
-   "carton_price": 472.0,
+   "carton_price": 505.0,
    "piece_qty": 30,
-   "loose_price": 24.0,
+   "loose_price": 26.0,
    "loose_qty_pending": false,
    "sale_mode": "dual",
-   "list_carton_price": 363.0
+   "list_carton_price": 388.0
   },
   {
    "sku": "HB011",
@@ -621,7 +621,7 @@
    "video_source": "Hunter Boom CNY 2026 catalog p.4, link on product card",
    "carton_price": 488.0,
    "piece_qty": 18,
-   "loose_price": 41.0,
+   "loose_price": 39.0,
    "loose_qty_pending": false,
    "sale_mode": "dual",
    "list_carton_price": 375.0
@@ -951,7 +951,7 @@
    "video_source": "Hunter Boom CNY 2026 catalog p.5, link on product card",
    "carton_price": 488.0,
    "piece_qty": 5,
-   "loose_price": 141.0,
+   "loose_price": 140.0,
    "loose_qty_pending": false,
    "sale_mode": "dual",
    "list_carton_price": 375.0
@@ -1448,7 +1448,7 @@
    "loose_price": null,
    "loose_qty_pending": true,
    "sale_mode": "carton",
-   "list_carton_price": 363.0
+   "list_carton_price": 362.5
   },
   {
    "sku": "HB044",
@@ -1456,7 +1456,7 @@
    "title": "炸珠大地花开（包装 50/50）",
    "name_en": "GASING",
    "packing": "50/50",
-   "price": 635.0,
+   "price": 634.0,
    "category": "fountain",
    "source_line": "炸珠大地花开                GASING             50/50     RM498.00",
    "image": "img/p/HB044.webp",
@@ -1476,12 +1476,12 @@
    "video_orientation": "horizontal",
    "video_title": "炸珠大地花开 - Gasing",
    "video_source": "Hunter Boom CNY 2026 catalog p.9, link on product card",
-   "carton_price": 635.0,
+   "carton_price": 634.0,
    "piece_qty": null,
    "loose_price": null,
    "loose_qty_pending": true,
    "sale_mode": "carton",
-   "list_carton_price": 488.0
+   "list_carton_price": 487.5
   },
   {
    "sku": "HB045",
@@ -3102,7 +3102,7 @@
    "video_source": "Hunter Boom CNY 2026 catalog p.15, link on product card",
    "carton_price": 423.0,
    "piece_qty": 18,
-   "loose_price": 35.0,
+   "loose_price": 33.0,
    "loose_qty_pending": false,
    "sale_mode": "dual",
    "list_carton_price": 325.0
@@ -4619,7 +4619,7 @@
    "title": "纸筒4寸138发盆花 - 青龙翱翔",
    "name_en": "4''138 SHOOT CAKE PAPER",
    "packing": "4/1",
-   "price": 497.0,
+   "price": 496.0,
    "category": "cake",
    "source_line": "纸筒4寸138发盆花 - 青龙翱翔        4''138 SHOOT CAKE PAPER         4/1      RM360.00",
    "image": "img/p/HB144.webp",
@@ -4639,12 +4639,12 @@
    "video_orientation": "vertical",
    "video_title": "4寸高138发 青龙翱翔 - 4 inch H 138 Shots",
    "video_source": "Hunter Boom CNY 2026 catalog p.22, link on product card",
-   "carton_price": 497.0,
+   "carton_price": 496.0,
    "piece_qty": 4,
-   "loose_price": 180.0,
+   "loose_price": 179.0,
    "loose_qty_pending": false,
    "sale_mode": "dual",
-   "list_carton_price": 382.0
+   "list_carton_price": 381.0
   },
   {
    "sku": "HB145",
@@ -4790,7 +4790,7 @@
    "video_source": "Hunter Boom CNY 2026 catalog p.23, link on product card",
    "carton_price": 650.0,
    "piece_qty": 12,
-   "loose_price": 80.0,
+   "loose_price": 78.0,
    "loose_qty_pending": false,
    "sale_mode": "dual",
    "list_carton_price": 500.0
@@ -4955,7 +4955,7 @@
    "video_source": "Hunter Boom CNY 2026 catalog p.27, link on product card",
    "carton_price": 545.0,
    "piece_qty": 40,
-   "loose_price": 21.0,
+   "loose_price": 20.0,
    "loose_qty_pending": false,
    "sale_mode": "dual",
    "list_carton_price": 419.0
@@ -5087,7 +5087,7 @@
    "video_source": "Hunter Boom CNY 2026 catalog p.27, link on product card",
    "carton_price": 367.0,
    "piece_qty": 4,
-   "loose_price": 134.0,
+   "loose_price": 132.0,
    "loose_qty_pending": false,
    "sale_mode": "dual",
    "list_carton_price": 282.0
@@ -5153,7 +5153,7 @@
    "video_source": "Hunter Boom CNY 2026 catalog p.28, link on product card",
    "carton_price": 350.0,
    "piece_qty": 16,
-   "loose_price": 33.0,
+   "loose_price": 32.0,
    "loose_qty_pending": false,
    "sale_mode": "dual",
    "list_carton_price": 269.0
@@ -6217,7 +6217,7 @@
    "video_source": "Hunter Boom CNY 2026 catalog p.34, link on product card",
    "carton_price": 537.0,
    "piece_qty": 6,
-   "loose_price": 131.0,
+   "loose_price": 129.0,
    "loose_qty_pending": false,
    "sale_mode": "dual",
    "list_carton_price": 413.0
@@ -6250,7 +6250,7 @@
    "video_source": "Hunter Boom CNY 2026 catalog p.34, link on product card",
    "carton_price": 537.0,
    "piece_qty": 6,
-   "loose_price": 131.0,
+   "loose_price": 129.0,
    "loose_qty_pending": false,
    "sale_mode": "dual",
    "list_carton_price": 413.0
@@ -8359,6 +8359,6 @@
   "single_markup": 1.3,
   "loose": "list LOOSE * 1.50",
   "rounding": "ceil to whole RM",
-  "set": "2026-12-16 rule4 new 2027 list"
+  "set": "2026-12-16 FINAL agent list"
  }
 }
